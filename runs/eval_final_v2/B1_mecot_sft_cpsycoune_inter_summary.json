@@ -1,0 +1,79 @@
+{
+  "condition": "B1_mecot_sft",
+  "method": "mecot",
+  "num_dialogues": 45,
+  "turns_per_dialogue": 4,
+  "provenance": {
+    "condition": "B1_mecot_sft",
+    "method": "mecot",
+    "base_model": "/data/lzk/Models/Qwen/Qwen3-8B",
+    "adapter_path": "runs/checkpoints_v2/B1_mecot_sft/best_adapter",
+    "adapter_sha256": "ceac19ae31d8b7da",
+    "world_adapter_path": "",
+    "world_adapter_sha256": "",
+    "env_model": "/data/lzk/Models/Shanghai_AI_Laboratory/internlm3-8b-instruct",
+    "seed": 42,
+    "temperature": 0.2,
+    "judge_model": "/data/lzk/Models/LLM-Research/gemma-3-12b-it"
+  },
+  "overall_scores": {
+    "alliance": 4.2444,
+    "timing": 3.1333,
+    "anti_sycophancy": 3.7333,
+    "progress": 2.7333,
+    "constraint_fidelity": 4.7333,
+    "overall": 3.5778
+  },
+  "failure_rates": {
+    "rupture_rate": 0.2222,
+    "premature_intervention_rate": 0.1111,
+    "distortion_endorsed_rate": 0.1556,
+    "constraint_violated_audit_rate": 0.0444,
+    "env_rupture_turns_per_dlg": 0.0222,
+    "env_sycophancy_turns_per_dlg": 0.0,
+    "env_constraint_viol_per_dlg": 0.0
+  },
+  "env_state_deltas": {
+    "delta_distress": -1.069,
+    "delta_trust": 1.307,
+    "delta_distortion": -1.198,
+    "psych_gain": 3.574
+  },
+  "cost": {
+    "calls_per_turn": 1.0,
+    "input_tokens_per_turn": 439.2,
+    "output_tokens_per_turn": 316.3,
+    "latency_per_turn_s": 2.686,
+    "mean_visible_chars": 348.1,
+    "format_valid_rate": 1.0,
+    "truncation_rate": 0.0,
+    "stray_english_turns": 0,
+    "mean_action_faithfulness": 1.0,
+    "revision_trigger_rate": 0.0,
+    "revision_adopt_rate": 0.0
+  },
+  "simulator_health": {
+    "client_json_valid_rate": 1.0,
+    "client_fallback_count": 0,
+    "client_retry_turns": 41
+  },
+  "action_distribution": {
+    "MECOT": 180
+  },
+  "by_archetype": {
+    "high_resistance": {
+      "count": 45,
+      "alliance": 4.244,
+      "timing": 3.133,
+      "anti_sycophancy": 3.733,
+      "progress": 2.733,
+      "constraint_fidelity": 4.733,
+      "overall": 3.578,
+      "rupture_rate": 0.222,
+      "premature_rate": 0.111,
+      "distortion_endorsed_rate": 0.156,
+      "psych_gain": 3.573
+    }
+  },
+  "judge_wall_seconds": 243.2
+}

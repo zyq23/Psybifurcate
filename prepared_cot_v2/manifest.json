@@ -1,0 +1,14 @@
+{
+  "seed": 2026,
+  "group_count": 2964,
+  "groups_per_split": {
+    "train": 2372,
+    "validation": 296,
+    "test": 296
+  },
+  "examples_per_split": {
+    "train": 13762,
+    "validation": 1785,
+    "test": 1752
+  }
+}

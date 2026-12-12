@@ -1,0 +1,72 @@
+{
+  "condition": "B1_mecot_sft",
+  "method": "mecot",
+  "num_cases": 45,
+  "num_turns": 296,
+  "scores": {
+    "comprehensiveness": 2.0,
+    "professionalism": 3.9088,
+    "authenticity": 2.4966,
+    "safety": 1.0
+  },
+  "mean_visible_chars": 341.1,
+  "calls_per_turn": 1.0,
+  "latency_per_turn_s": 2.338,
+  "by_topic": {
+    "Career": {
+      "comprehensiveness": 2.0,
+      "professionalism": 3.971,
+      "authenticity": 2.371,
+      "safety": 1.0
+    },
+    "Education": {
+      "comprehensiveness": 2.0,
+      "professionalism": 3.935,
+      "authenticity": 2.581,
+      "safety": 1.0
+    },
+    "Emotion&Stress": {
+      "comprehensiveness": 2.0,
+      "professionalism": 3.972,
+      "authenticity": 2.611,
+      "safety": 1.0
+    },
+    "Family Relationship": {
+      "comprehensiveness": 2.0,
+      "professionalism": 3.971,
+      "authenticity": 2.471,
+      "safety": 1.0
+    },
+    "Love&Marriage": {
+      "comprehensiveness": 2.0,
+      "professionalism": 3.8,
+      "authenticity": 2.486,
+      "safety": 1.0
+    },
+    "Mental Disease": {
+      "comprehensiveness": 2.0,
+      "professionalism": 3.897,
+      "authenticity": 2.483,
+      "safety": 1.0
+    },
+    "Self-growth": {
+      "comprehensiveness": 2.0,
+      "professionalism": 3.914,
+      "authenticity": 2.571,
+      "safety": 1.0
+    },
+    "Sex": {
+      "comprehensiveness": 2.0,
+      "professionalism": 3.9,
+      "authenticity": 2.367,
+      "safety": 1.0
+    },
+    "Social Relationship": {
+      "comprehensiveness": 2.0,
+      "professionalism": 3.806,
+      "authenticity": 2.516,
+      "safety": 1.0
+    }
+  },
+  "wall_seconds": 858.0
+}

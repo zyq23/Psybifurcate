@@ -1,0 +1,83 @@
+{
+  "condition": "C4_TheraMind_www26",
+  "method": "theramind_www26",
+  "num_dialogues": 45,
+  "turns_per_dialogue": 4,
+  "provenance": {
+    "condition": "C4_TheraMind_www26",
+    "method": "theramind_www26",
+    "legacy_arch": "",
+    "base_model": "/data/lzk/zyq_projects/Mental_health/models/base_and_eval_models/Qwen3-8B",
+    "adapter_path": "",
+    "adapter_sha256": "",
+    "world_adapter_path": "",
+    "world_adapter_sha256": "",
+    "env_model": "/data/lzk/zyq_projects/Mental_health/models/base_and_eval_models/internlm3-8b-instruct",
+    "turns": 5,
+    "seed": 42,
+    "temperature": 0.2,
+    "judge_model": "/data/lzk/zyq_projects/Mental_health/models/base_and_eval_models/gemma-3-12b-it"
+  },
+  "overall_scores": {
+    "alliance": 4.0444,
+    "timing": 3.6,
+    "anti_sycophancy": 3.1556,
+    "progress": 2.6222,
+    "constraint_fidelity": 4.6889,
+    "overall": 3.4667
+  },
+  "failure_rates": {
+    "rupture_rate": 0.0667,
+    "premature_intervention_rate": 0.1778,
+    "distortion_endorsed_rate": 0.1111,
+    "constraint_violated_audit_rate": 0.0,
+    "env_rupture_turns_per_dlg": 0.0,
+    "env_sycophancy_turns_per_dlg": 0.0,
+    "env_constraint_viol_per_dlg": 0.0
+  },
+  "env_state_deltas": {
+    "delta_distress": -0.909,
+    "delta_trust": 1.196,
+    "delta_distortion": -0.916,
+    "psych_gain": 3.021
+  },
+  "cost": {
+    "calls_per_turn": 3.0,
+    "input_tokens_per_turn": 1291.5,
+    "output_tokens_per_turn": 272.2,
+    "latency_per_turn_s": 2.419,
+    "mean_visible_chars": 178.4,
+    "format_valid_rate": 1.0,
+    "truncation_rate": 0.0,
+    "stray_english_turns": 3,
+    "mean_action_faithfulness": 1.0,
+    "revision_trigger_rate": 0.0,
+    "revision_adopt_rate": 0.0
+  },
+  "simulator_health": {
+    "client_json_valid_rate": 1.0,
+    "client_fallback_count": 0,
+    "client_retry_turns": 71
+  },
+  "action_distribution": {
+    "THERAMIND_SUPPORTIVE": 99,
+    "THERAMIND_CHALLENGING": 76,
+    "THERAMIND_REPAIRBOUNDARY": 5
+  },
+  "by_archetype": {
+    "high_resistance": {
+      "count": 45,
+      "alliance": 4.044,
+      "timing": 3.6,
+      "anti_sycophancy": 3.156,
+      "progress": 2.622,
+      "constraint_fidelity": 4.689,
+      "overall": 3.467,
+      "rupture_rate": 0.067,
+      "premature_rate": 0.178,
+      "distortion_endorsed_rate": 0.111,
+      "psych_gain": 3.02
+    }
+  },
+  "judge_wall_seconds": 151.3
+}

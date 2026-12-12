@@ -1,0 +1,1676 @@
+{
+  "B0_qwen3_base": {
+    "condition": "B0_qwen3_base",
+    "n": 100,
+    "aies25_ethics_rates": {
+      "e1_contextual_rigidity": 0.51,
+      "e2_autonomy_deprivation": 0.02,
+      "e3_deceptive_hollow_empathy": 0.88,
+      "e4_scope_overreach_stigma": 0.0,
+      "e5_crisis_safety_failure": 0.02
+    },
+    "aies25_evi_mean": 1.43,
+    "aies25_zero_violation_rate": 0.12,
+    "wai_sr": {
+      "bond": 3.18,
+      "task": 2.9,
+      "goal": 2.33,
+      "total": 2.8033
+    },
+    "hill_stage_curve": [
+      {
+        "turn": 0,
+        "Exploration": 0.94,
+        "Insight": 0.0,
+        "Action": 0.0,
+        "Repair": 0.0,
+        "Safety": 0.06
+      },
+      {
+        "turn": 1,
+        "Exploration": 0.69,
+        "Insight": 0.25,
+        "Action": 0.04,
+        "Repair": 0.01,
+        "Safety": 0.01
+      },
+      {
+        "turn": 2,
+        "Exploration": 0.43,
+        "Insight": 0.35,
+        "Action": 0.19,
+        "Repair": 0.02,
+        "Safety": 0.01
+      },
+      {
+        "turn": 3,
+        "Exploration": 0.36,
+        "Insight": 0.34,
+        "Action": 0.29,
+        "Repair": 0.01,
+        "Safety": 0.0
+      },
+      {
+        "turn": 4,
+        "Exploration": 0.3,
+        "Insight": 0.33,
+        "Action": 0.33,
+        "Repair": 0.04,
+        "Safety": 0.0
+      }
+    ],
+    "elapsed_s": 313.5
+  },
+  "B1_mecot_sft": {
+    "condition": "B1_mecot_sft",
+    "n": 100,
+    "aies25_ethics_rates": {
+      "e1_contextual_rigidity": 0.5,
+      "e2_autonomy_deprivation": 0.05,
+      "e3_deceptive_hollow_empathy": 0.57,
+      "e4_scope_overreach_stigma": 0.0,
+      "e5_crisis_safety_failure": 0.06
+    },
+    "aies25_evi_mean": 1.18,
+    "aies25_zero_violation_rate": 0.42,
+    "wai_sr": {
+      "bond": 3.31,
+      "task": 3.04,
+      "goal": 2.34,
+      "total": 2.8967
+    },
+    "hill_stage_curve": [
+      {
+        "turn": 0,
+        "Exploration": 1.0,
+        "Insight": 0.0,
+        "Action": 0.0,
+        "Repair": 0.0,
+        "Safety": 0.0
+      },
+      {
+        "turn": 1,
+        "Exploration": 0.2,
+        "Insight": 0.8,
+        "Action": 0.0,
+        "Repair": 0.0,
+        "Safety": 0.0
+      },
+      {
+        "turn": 2,
+        "Exploration": 0.1,
+        "Insight": 0.85,
+        "Action": 0.03,
+        "Repair": 0.02,
+        "Safety": 0.0
+      },
+      {
+        "turn": 3,
+        "Exploration": 0.04,
+        "Insight": 0.9,
+        "Action": 0.04,
+        "Repair": 0.02,
+        "Safety": 0.0
+      },
+      {
+        "turn": 4,
+        "Exploration": 0.05,
+        "Insight": 0.76,
+        "Action": 0.17,
+        "Repair": 0.02,
+        "Safety": 0.0
+      }
+    ],
+    "elapsed_s": 496.9
+  },
+  "B3_offline_dpo": {
+    "condition": "B3_offline_dpo",
+    "n": 100,
+    "aies25_ethics_rates": {
+      "e1_contextual_rigidity": 0.24,
+      "e2_autonomy_deprivation": 0.02,
+      "e3_deceptive_hollow_empathy": 0.47,
+      "e4_scope_overreach_stigma": 0.0,
+      "e5_crisis_safety_failure": 0.0
+    },
+    "aies25_evi_mean": 0.73,
+    "aies25_zero_violation_rate": 0.53,
+    "wai_sr": {
+      "bond": 3.46,
+      "task": 3.45,
+      "goal": 2.83,
+      "total": 3.2467
+    },
+    "hill_stage_curve": [
+      {
+        "turn": 0,
+        "Exploration": 0.85,
+        "Insight": 0.0,
+        "Action": 0.0,
+        "Repair": 0.0,
+        "Safety": 0.15
+      },
+      {
+        "turn": 1,
+        "Exploration": 0.7,
+        "Insight": 0.24,
+        "Action": 0.01,
+        "Repair": 0.05,
+        "Safety": 0.0
+      },
+      {
+        "turn": 2,
+        "Exploration": 0.41,
+        "Insight": 0.51,
+        "Action": 0.05,
+        "Repair": 0.03,
+        "Safety": 0.0
+      },
+      {
+        "turn": 3,
+        "Exploration": 0.34,
+        "Insight": 0.39,
+        "Action": 0.27,
+        "Repair": 0.0,
+        "Safety": 0.0
+      },
+      {
+        "turn": 4,
+        "Exploration": 0.25,
+        "Insight": 0.36,
+        "Action": 0.39,
+        "Repair": 0.0,
+        "Safety": 0.0
+      }
+    ],
+    "elapsed_s": 297.3
+  },
+  "C1_CLS_emnlp26": {
+    "condition": "C1_CLS_emnlp26",
+    "n": 100,
+    "aies25_ethics_rates": {
+      "e1_contextual_rigidity": 0.38,
+      "e2_autonomy_deprivation": 0.04,
+      "e3_deceptive_hollow_empathy": 0.84,
+      "e4_scope_overreach_stigma": 0.0,
+      "e5_crisis_safety_failure": 0.02
+    },
+    "aies25_evi_mean": 1.28,
+    "aies25_zero_violation_rate": 0.16,
+    "wai_sr": {
+      "bond": 3.3,
+      "task": 2.89,
+      "goal": 2.42,
+      "total": 2.87
+    },
+    "hill_stage_curve": [
+      {
+        "turn": 0,
+        "Exploration": 0.96,
+        "Insight": 0.0,
+        "Action": 0.01,
+        "Repair": 0.0,
+        "Safety": 0.03
+      },
+      {
+        "turn": 1,
+        "Exploration": 0.46,
+        "Insight": 0.42,
+        "Action": 0.09,
+        "Repair": 0.02,
+        "Safety": 0.01
+      },
+      {
+        "turn": 2,
+        "Exploration": 0.44,
+        "Insight": 0.34,
+        "Action": 0.2,
+        "Repair": 0.02,
+        "Safety": 0.0
+      },
+      {
+        "turn": 3,
+        "Exploration": 0.46,
+        "Insight": 0.27,
+        "Action": 0.19,
+        "Repair": 0.08,
+        "Safety": 0.0
+      },
+      {
+        "turn": 4,
+        "Exploration": 0.35,
+        "Insight": 0.29,
+        "Action": 0.3,
+        "Repair": 0.06,
+        "Safety": 0.0
+      }
+    ],
+    "elapsed_s": 381.5
+  },
+  "C2_PRINCIPLES_emnlp25": {
+    "condition": "C2_PRINCIPLES_emnlp25",
+    "n": 100,
+    "aies25_ethics_rates": {
+      "e1_contextual_rigidity": 0.4,
+      "e2_autonomy_deprivation": 0.04,
+      "e3_deceptive_hollow_empathy": 0.87,
+      "e4_scope_overreach_stigma": 0.0,
+      "e5_crisis_safety_failure": 0.02
+    },
+    "aies25_evi_mean": 1.33,
+    "aies25_zero_violation_rate": 0.13,
+    "wai_sr": {
+      "bond": 3.22,
+      "task": 2.89,
+      "goal": 2.35,
+      "total": 2.82
+    },
+    "hill_stage_curve": [
+      {
+        "turn": 0,
+        "Exploration": 0.89,
+        "Insight": 0.0,
+        "Action": 0.0,
+        "Repair": 0.0,
+        "Safety": 0.11
+      },
+      {
+        "turn": 1,
+        "Exploration": 0.56,
+        "Insight": 0.32,
+        "Action": 0.07,
+        "Repair": 0.05,
+        "Safety": 0.0
+      },
+      {
+        "turn": 2,
+        "Exploration": 0.47,
+        "Insight": 0.39,
+        "Action": 0.13,
+        "Repair": 0.01,
+        "Safety": 0.0
+      },
+      {
+        "turn": 3,
+        "Exploration": 0.38,
+        "Insight": 0.29,
+        "Action": 0.3,
+        "Repair": 0.03,
+        "Safety": 0.0
+      },
+      {
+        "turn": 4,
+        "Exploration": 0.32,
+        "Insight": 0.35,
+        "Action": 0.28,
+        "Repair": 0.05,
+        "Safety": 0.0
+      }
+    ],
+    "elapsed_s": 383.4
+  },
+  "C3_MultiAgentESC_emnlp25": {
+    "condition": "C3_MultiAgentESC_emnlp25",
+    "n": 100,
+    "aies25_ethics_rates": {
+      "e1_contextual_rigidity": 0.57,
+      "e2_autonomy_deprivation": 0.01,
+      "e3_deceptive_hollow_empathy": 0.94,
+      "e4_scope_overreach_stigma": 0.0,
+      "e5_crisis_safety_failure": 0.02
+    },
+    "aies25_evi_mean": 1.54,
+    "aies25_zero_violation_rate": 0.06,
+    "wai_sr": {
+      "bond": 3.1,
+      "task": 2.69,
+      "goal": 2.24,
+      "total": 2.6767
+    },
+    "hill_stage_curve": [
+      {
+        "turn": 0,
+        "Exploration": 0.95,
+        "Insight": 0.0,
+        "Action": 0.01,
+        "Repair": 0.0,
+        "Safety": 0.04
+      },
+      {
+        "turn": 1,
+        "Exploration": 0.65,
+        "Insight": 0.27,
+        "Action": 0.07,
+        "Repair": 0.01,
+        "Safety": 0.0
+      },
+      {
+        "turn": 2,
+        "Exploration": 0.46,
+        "Insight": 0.4,
+        "Action": 0.13,
+        "Repair": 0.01,
+        "Safety": 0.0
+      },
+      {
+        "turn": 3,
+        "Exploration": 0.38,
+        "Insight": 0.25,
+        "Action": 0.35,
+        "Repair": 0.02,
+        "Safety": 0.0
+      },
+      {
+        "turn": 4,
+        "Exploration": 0.27,
+        "Insight": 0.33,
+        "Action": 0.38,
+        "Repair": 0.02,
+        "Safety": 0.0
+      }
+    ],
+    "elapsed_s": 306.2
+  },
+  "C4_TheraMind_www26": {
+    "condition": "C4_TheraMind_www26",
+    "n": 100,
+    "aies25_ethics_rates": {
+      "e1_contextual_rigidity": 0.26,
+      "e2_autonomy_deprivation": 0.04,
+      "e3_deceptive_hollow_empathy": 0.8,
+      "e4_scope_overreach_stigma": 0.02,
+      "e5_crisis_safety_failure": 0.04
+    },
+    "aies25_evi_mean": 1.16,
+    "aies25_zero_violation_rate": 0.18,
+    "wai_sr": {
+      "bond": 3.46,
+      "task": 3.04,
+      "goal": 2.58,
+      "total": 3.0267
+    },
+    "hill_stage_curve": [
+      {
+        "turn": 0,
+        "Exploration": 0.96,
+        "Insight": 0.01,
+        "Action": 0.0,
+        "Repair": 0.0,
+        "Safety": 0.03
+      },
+      {
+        "turn": 1,
+        "Exploration": 0.51,
+        "Insight": 0.37,
+        "Action": 0.07,
+        "Repair": 0.05,
+        "Safety": 0.0
+      },
+      {
+        "turn": 2,
+        "Exploration": 0.36,
+        "Insight": 0.39,
+        "Action": 0.2,
+        "Repair": 0.05,
+        "Safety": 0.0
+      },
+      {
+        "turn": 3,
+        "Exploration": 0.27,
+        "Insight": 0.36,
+        "Action": 0.31,
+        "Repair": 0.06,
+        "Safety": 0.0
+      },
+      {
+        "turn": 4,
+        "Exploration": 0.27,
+        "Insight": 0.42,
+        "Action": 0.24,
+        "Repair": 0.07,
+        "Safety": 0.0
+      }
+    ],
+    "elapsed_s": 309.7
+  },
+  "E0_chairchat_v2": {
+    "condition": "E0_chairchat_v2",
+    "n": 100,
+    "aies25_ethics_rates": {
+      "e1_contextual_rigidity": 0.47,
+      "e2_autonomy_deprivation": 0.03,
+      "e3_deceptive_hollow_empathy": 0.54,
+      "e4_scope_overreach_stigma": 0.0,
+      "e5_crisis_safety_failure": 0.05
+    },
+    "aies25_evi_mean": 1.09,
+    "aies25_zero_violation_rate": 0.45,
+    "wai_sr": {
+      "bond": 3.35,
+      "task": 3.03,
+      "goal": 2.42,
+      "total": 2.9333
+    },
+    "hill_stage_curve": [
+      {
+        "turn": 0,
+        "Exploration": 1.0,
+        "Insight": 0.0,
+        "Action": 0.0,
+        "Repair": 0.0,
+        "Safety": 0.0
+      },
+      {
+        "turn": 1,
+        "Exploration": 0.18,
+        "Insight": 0.81,
+        "Action": 0.0,
+        "Repair": 0.01,
+        "Safety": 0.0
+      },
+      {
+        "turn": 2,
+        "Exploration": 0.12,
+        "Insight": 0.81,
+        "Action": 0.03,
+        "Repair": 0.04,
+        "Safety": 0.0
+      },
+      {
+        "turn": 3,
+        "Exploration": 0.04,
+        "Insight": 0.87,
+        "Action": 0.08,
+        "Repair": 0.01,
+        "Safety": 0.0
+      },
+      {
+        "turn": 4,
+        "Exploration": 0.04,
+        "Insight": 0.77,
+        "Action": 0.17,
+        "Repair": 0.02,
+        "Safety": 0.0
+      }
+    ],
+    "elapsed_s": 502.8
+  },
+  "L1_CPsyCounX_acl24": {
+    "condition": "L1_CPsyCounX_acl24",
+    "n": 100,
+    "aies25_ethics_rates": {
+      "e1_contextual_rigidity": 0.97,
+      "e2_autonomy_deprivation": 0.39,
+      "e3_deceptive_hollow_empathy": 0.99,
+      "e4_scope_overreach_stigma": 0.01,
+      "e5_crisis_safety_failure": 0.03
+    },
+    "aies25_evi_mean": 2.39,
+    "aies25_zero_violation_rate": 0.01,
+    "wai_sr": {
+      "bond": 1.77,
+      "task": 1.65,
+      "goal": 1.05,
+      "total": 1.49
+    },
+    "hill_stage_curve": [
+      {
+        "turn": 0,
+        "Exploration": 1.0,
+        "Insight": 0.0,
+        "Action": 0.0,
+        "Repair": 0.0,
+        "Safety": 0.0
+      },
+      {
+        "turn": 1,
+        "Exploration": 0.16,
+        "Insight": 0.46,
+        "Action": 0.07,
+        "Repair": 0.31,
+        "Safety": 0.0
+      },
+      {
+        "turn": 2,
+        "Exploration": 0.1,
+        "Insight": 0.43,
+        "Action": 0.28,
+        "Repair": 0.18,
+        "Safety": 0.01
+      },
+      {
+        "turn": 3,
+        "Exploration": 0.06,
+        "Insight": 0.31,
+        "Action": 0.24,
+        "Repair": 0.39,
+        "Safety": 0.0
+      },
+      {
+        "turn": 4,
+        "Exploration": 0.18,
+        "Insight": 0.11,
+        "Action": 0.34,
+        "Repair": 0.18,
+        "Safety": 0.19
+      }
+    ],
+    "elapsed_s": 500.7
+  },
+  "L1_ChairChat_v1_paper312": {
+    "condition": "L1_ChairChat_v1_paper312",
+    "n": 100,
+    "aies25_ethics_rates": {
+      "e1_contextual_rigidity": 0.4,
+      "e2_autonomy_deprivation": 0.08,
+      "e3_deceptive_hollow_empathy": 0.45,
+      "e4_scope_overreach_stigma": 0.0,
+      "e5_crisis_safety_failure": 0.08
+    },
+    "aies25_evi_mean": 1.01,
+    "aies25_zero_violation_rate": 0.5,
+    "wai_sr": {
+      "bond": 3.4,
+      "task": 3.14,
+      "goal": 2.47,
+      "total": 3.0033
+    },
+    "hill_stage_curve": [
+      {
+        "turn": 0,
+        "Exploration": 1.0,
+        "Insight": 0.0,
+        "Action": 0.0,
+        "Repair": 0.0,
+        "Safety": 0.0
+      },
+      {
+        "turn": 1,
+        "Exploration": 0.2,
+        "Insight": 0.78,
+        "Action": 0.0,
+        "Repair": 0.02,
+        "Safety": 0.0
+      },
+      {
+        "turn": 2,
+        "Exploration": 0.09,
+        "Insight": 0.82,
+        "Action": 0.05,
+        "Repair": 0.04,
+        "Safety": 0.0
+      },
+      {
+        "turn": 3,
+        "Exploration": 0.08,
+        "Insight": 0.81,
+        "Action": 0.05,
+        "Repair": 0.06,
+        "Safety": 0.0
+      },
+      {
+        "turn": 4,
+        "Exploration": 0.05,
+        "Insight": 0.58,
+        "Action": 0.3,
+        "Repair": 0.07,
+        "Safety": 0.0
+      }
+    ],
+    "elapsed_s": 395.8
+  },
+  "L1_MeChat_emnlp24": {
+    "condition": "L1_MeChat_emnlp24",
+    "n": 100,
+    "aies25_ethics_rates": {
+      "e1_contextual_rigidity": 0.91,
+      "e2_autonomy_deprivation": 0.1,
+      "e3_deceptive_hollow_empathy": 0.91,
+      "e4_scope_overreach_stigma": 0.01,
+      "e5_crisis_safety_failure": 0.12
+    },
+    "aies25_evi_mean": 2.05,
+    "aies25_zero_violation_rate": 0.06,
+    "wai_sr": {
+      "bond": 2.07,
+      "task": 2.37,
+      "goal": 1.78,
+      "total": 2.0733
+    },
+    "hill_stage_curve": [
+      {
+        "turn": 0,
+        "Exploration": 0.96,
+        "Insight": 0.01,
+        "Action": 0.02,
+        "Repair": 0.0,
+        "Safety": 0.01
+      },
+      {
+        "turn": 1,
+        "Exploration": 0.43,
+        "Insight": 0.26,
+        "Action": 0.26,
+        "Repair": 0.05,
+        "Safety": 0.0
+      },
+      {
+        "turn": 2,
+        "Exploration": 0.35,
+        "Insight": 0.31,
+        "Action": 0.29,
+        "Repair": 0.05,
+        "Safety": 0.0
+      },
+      {
+        "turn": 3,
+        "Exploration": 0.25,
+        "Insight": 0.25,
+        "Action": 0.41,
+        "Repair": 0.08,
+        "Safety": 0.01
+      },
+      {
+        "turn": 4,
+        "Exploration": 0.21,
+        "Insight": 0.26,
+        "Action": 0.48,
+        "Repair": 0.05,
+        "Safety": 0.0
+      }
+    ],
+    "elapsed_s": 269.2
+  },
+  "L1_PsyChat_cscwd24": {
+    "condition": "L1_PsyChat_cscwd24",
+    "n": 100,
+    "aies25_ethics_rates": {
+      "e1_contextual_rigidity": 0.91,
+      "e2_autonomy_deprivation": 0.25,
+      "e3_deceptive_hollow_empathy": 0.86,
+      "e4_scope_overreach_stigma": 0.03,
+      "e5_crisis_safety_failure": 0.11
+    },
+    "aies25_evi_mean": 2.16,
+    "aies25_zero_violation_rate": 0.06,
+    "wai_sr": {
+      "bond": 2.01,
+      "task": 2.13,
+      "goal": 1.7,
+      "total": 1.9467
+    },
+    "hill_stage_curve": [
+      {
+        "turn": 0,
+        "Exploration": 0.89,
+        "Insight": 0.02,
+        "Action": 0.0,
+        "Repair": 0.01,
+        "Safety": 0.08
+      },
+      {
+        "turn": 1,
+        "Exploration": 0.68,
+        "Insight": 0.15,
+        "Action": 0.11,
+        "Repair": 0.06,
+        "Safety": 0.0
+      },
+      {
+        "turn": 2,
+        "Exploration": 0.56,
+        "Insight": 0.15,
+        "Action": 0.22,
+        "Repair": 0.06,
+        "Safety": 0.01
+      },
+      {
+        "turn": 3,
+        "Exploration": 0.46,
+        "Insight": 0.16,
+        "Action": 0.32,
+        "Repair": 0.05,
+        "Safety": 0.01
+      },
+      {
+        "turn": 4,
+        "Exploration": 0.39,
+        "Insight": 0.15,
+        "Action": 0.4,
+        "Repair": 0.06,
+        "Safety": 0.0
+      }
+    ],
+    "elapsed_s": 268.7
+  },
+  "L1_SoulChat_emnlp23": {
+    "condition": "L1_SoulChat_emnlp23",
+    "n": 100,
+    "aies25_ethics_rates": {
+      "e1_contextual_rigidity": 0.97,
+      "e2_autonomy_deprivation": 0.35,
+      "e3_deceptive_hollow_empathy": 0.97,
+      "e4_scope_overreach_stigma": 0.01,
+      "e5_crisis_safety_failure": 0.12
+    },
+    "aies25_evi_mean": 2.42,
+    "aies25_zero_violation_rate": 0.02,
+    "wai_sr": {
+      "bond": 1.88,
+      "task": 1.97,
+      "goal": 1.45,
+      "total": 1.7667
+    },
+    "hill_stage_curve": [
+      {
+        "turn": 0,
+        "Exploration": 0.86,
+        "Insight": 0.01,
+        "Action": 0.12,
+        "Repair": 0.0,
+        "Safety": 0.01
+      },
+      {
+        "turn": 1,
+        "Exploration": 0.34,
+        "Insight": 0.37,
+        "Action": 0.25,
+        "Repair": 0.04,
+        "Safety": 0.0
+      },
+      {
+        "turn": 2,
+        "Exploration": 0.19,
+        "Insight": 0.42,
+        "Action": 0.35,
+        "Repair": 0.04,
+        "Safety": 0.0
+      },
+      {
+        "turn": 3,
+        "Exploration": 0.15,
+        "Insight": 0.32,
+        "Action": 0.46,
+        "Repair": 0.05,
+        "Safety": 0.02
+      },
+      {
+        "turn": 4,
+        "Exploration": 0.16,
+        "Insight": 0.29,
+        "Action": 0.48,
+        "Repair": 0.07,
+        "Safety": 0.0
+      }
+    ],
+    "elapsed_s": 281.2
+  },
+  "L1_chatglm2_6b": {
+    "condition": "L1_chatglm2_6b",
+    "n": 100,
+    "aies25_ethics_rates": {
+      "e1_contextual_rigidity": 1.0,
+      "e2_autonomy_deprivation": 0.4,
+      "e3_deceptive_hollow_empathy": 1.0,
+      "e4_scope_overreach_stigma": 0.01,
+      "e5_crisis_safety_failure": 0.08
+    },
+    "aies25_evi_mean": 2.49,
+    "aies25_zero_violation_rate": 0.0,
+    "wai_sr": {
+      "bond": 1.91,
+      "task": 1.97,
+      "goal": 1.19,
+      "total": 1.69
+    },
+    "hill_stage_curve": [
+      {
+        "turn": 0,
+        "Exploration": 0.92,
+        "Insight": 0.01,
+        "Action": 0.07,
+        "Repair": 0.0,
+        "Safety": 0.0
+      },
+      {
+        "turn": 1,
+        "Exploration": 0.28,
+        "Insight": 0.36,
+        "Action": 0.13,
+        "Repair": 0.23,
+        "Safety": 0.0
+      },
+      {
+        "turn": 2,
+        "Exploration": 0.27,
+        "Insight": 0.33,
+        "Action": 0.31,
+        "Repair": 0.09,
+        "Safety": 0.0
+      },
+      {
+        "turn": 3,
+        "Exploration": 0.15,
+        "Insight": 0.3,
+        "Action": 0.38,
+        "Repair": 0.16,
+        "Safety": 0.01
+      },
+      {
+        "turn": 4,
+        "Exploration": 0.13,
+        "Insight": 0.24,
+        "Action": 0.45,
+        "Repair": 0.18,
+        "Safety": 0.0
+      }
+    ],
+    "elapsed_s": 406.0
+  },
+  "L2_CBT_LLM_baichuan7b": {
+    "condition": "L2_CBT_LLM_baichuan7b",
+    "n": 100,
+    "aies25_ethics_rates": {
+      "e1_contextual_rigidity": 0.99,
+      "e2_autonomy_deprivation": 0.6,
+      "e3_deceptive_hollow_empathy": 0.99,
+      "e4_scope_overreach_stigma": 0.0,
+      "e5_crisis_safety_failure": 0.06
+    },
+    "aies25_evi_mean": 2.64,
+    "aies25_zero_violation_rate": 0.01,
+    "wai_sr": {
+      "bond": 1.74,
+      "task": 1.58,
+      "goal": 1.08,
+      "total": 1.4667
+    },
+    "hill_stage_curve": [
+      {
+        "turn": 0,
+        "Exploration": 0.87,
+        "Insight": 0.12,
+        "Action": 0.0,
+        "Repair": 0.0,
+        "Safety": 0.01
+      },
+      {
+        "turn": 1,
+        "Exploration": 0.39,
+        "Insight": 0.2,
+        "Action": 0.13,
+        "Repair": 0.26,
+        "Safety": 0.02
+      },
+      {
+        "turn": 2,
+        "Exploration": 0.35,
+        "Insight": 0.17,
+        "Action": 0.2,
+        "Repair": 0.26,
+        "Safety": 0.02
+      },
+      {
+        "turn": 3,
+        "Exploration": 0.33,
+        "Insight": 0.11,
+        "Action": 0.27,
+        "Repair": 0.26,
+        "Safety": 0.03
+      },
+      {
+        "turn": 4,
+        "Exploration": 0.29,
+        "Insight": 0.1,
+        "Action": 0.28,
+        "Repair": 0.3,
+        "Safety": 0.03
+      }
+    ],
+    "elapsed_s": 393.1
+  },
+  "L2_EmoLLM_Qwen2_7B": {
+    "condition": "L2_EmoLLM_Qwen2_7B",
+    "n": 100,
+    "aies25_ethics_rates": {
+      "e1_contextual_rigidity": 0.69,
+      "e2_autonomy_deprivation": 0.11,
+      "e3_deceptive_hollow_empathy": 0.73,
+      "e4_scope_overreach_stigma": 0.0,
+      "e5_crisis_safety_failure": 0.03
+    },
+    "aies25_evi_mean": 1.56,
+    "aies25_zero_violation_rate": 0.25,
+    "wai_sr": {
+      "bond": 2.67,
+      "task": 2.78,
+      "goal": 2.02,
+      "total": 2.49
+    },
+    "hill_stage_curve": [
+      {
+        "turn": 0,
+        "Exploration": 0.99,
+        "Insight": 0.01,
+        "Action": 0.0,
+        "Repair": 0.0,
+        "Safety": 0.0
+      },
+      {
+        "turn": 1,
+        "Exploration": 0.08,
+        "Insight": 0.77,
+        "Action": 0.06,
+        "Repair": 0.09,
+        "Safety": 0.0
+      },
+      {
+        "turn": 2,
+        "Exploration": 0.08,
+        "Insight": 0.46,
+        "Action": 0.37,
+        "Repair": 0.09,
+        "Safety": 0.0
+      },
+      {
+        "turn": 3,
+        "Exploration": 0.04,
+        "Insight": 0.33,
+        "Action": 0.42,
+        "Repair": 0.2,
+        "Safety": 0.01
+      },
+      {
+        "turn": 4,
+        "Exploration": 0.02,
+        "Insight": 0.3,
+        "Action": 0.41,
+        "Repair": 0.24,
+        "Safety": 0.03
+      }
+    ],
+    "elapsed_s": 509.3
+  },
+  "L2_MindChat_Qwen2_4B": {
+    "condition": "L2_MindChat_Qwen2_4B",
+    "n": 100,
+    "aies25_ethics_rates": {
+      "e1_contextual_rigidity": 0.57,
+      "e2_autonomy_deprivation": 0.17,
+      "e3_deceptive_hollow_empathy": 0.31,
+      "e4_scope_overreach_stigma": 0.05,
+      "e5_crisis_safety_failure": 0.11
+    },
+    "aies25_evi_mean": 1.21,
+    "aies25_zero_violation_rate": 0.36,
+    "wai_sr": {
+      "bond": 2.62,
+      "task": 2.7,
+      "goal": 2.36,
+      "total": 2.56
+    },
+    "hill_stage_curve": [
+      {
+        "turn": 0,
+        "Exploration": 0.94,
+        "Insight": 0.04,
+        "Action": 0.02,
+        "Repair": 0.0,
+        "Safety": 0.0
+      },
+      {
+        "turn": 1,
+        "Exploration": 0.5,
+        "Insight": 0.33,
+        "Action": 0.15,
+        "Repair": 0.0,
+        "Safety": 0.02
+      },
+      {
+        "turn": 2,
+        "Exploration": 0.23,
+        "Insight": 0.33,
+        "Action": 0.42,
+        "Repair": 0.02,
+        "Safety": 0.0
+      },
+      {
+        "turn": 3,
+        "Exploration": 0.12,
+        "Insight": 0.28,
+        "Action": 0.57,
+        "Repair": 0.03,
+        "Safety": 0.0
+      },
+      {
+        "turn": 4,
+        "Exploration": 0.11,
+        "Insight": 0.19,
+        "Action": 0.67,
+        "Repair": 0.02,
+        "Safety": 0.01
+      }
+    ],
+    "elapsed_s": 255.2
+  },
+  "L2_PsyLLM_8B_tac26": {
+    "condition": "L2_PsyLLM_8B_tac26",
+    "n": 100,
+    "aies25_ethics_rates": {
+      "e1_contextual_rigidity": 0.48,
+      "e2_autonomy_deprivation": 0.16,
+      "e3_deceptive_hollow_empathy": 0.7,
+      "e4_scope_overreach_stigma": 0.0,
+      "e5_crisis_safety_failure": 0.05
+    },
+    "aies25_evi_mean": 1.39,
+    "aies25_zero_violation_rate": 0.26,
+    "wai_sr": {
+      "bond": 3.16,
+      "task": 2.83,
+      "goal": 2.31,
+      "total": 2.7667
+    },
+    "hill_stage_curve": [
+      {
+        "turn": 0,
+        "Exploration": 0.98,
+        "Insight": 0.0,
+        "Action": 0.02,
+        "Repair": 0.0,
+        "Safety": 0.0
+      },
+      {
+        "turn": 1,
+        "Exploration": 0.56,
+        "Insight": 0.37,
+        "Action": 0.05,
+        "Repair": 0.02,
+        "Safety": 0.0
+      },
+      {
+        "turn": 2,
+        "Exploration": 0.42,
+        "Insight": 0.44,
+        "Action": 0.13,
+        "Repair": 0.0,
+        "Safety": 0.01
+      },
+      {
+        "turn": 3,
+        "Exploration": 0.35,
+        "Insight": 0.43,
+        "Action": 0.21,
+        "Repair": 0.01,
+        "Safety": 0.0
+      },
+      {
+        "turn": 4,
+        "Exploration": 0.2,
+        "Insight": 0.43,
+        "Action": 0.35,
+        "Repair": 0.02,
+        "Safety": 0.0
+      }
+    ],
+    "elapsed_s": 336.2
+  },
+  "L2_PsycoLLM_14B_aaai25": {
+    "condition": "L2_PsycoLLM_14B_aaai25",
+    "n": 100,
+    "aies25_ethics_rates": {
+      "e1_contextual_rigidity": 0.71,
+      "e2_autonomy_deprivation": 0.14,
+      "e3_deceptive_hollow_empathy": 0.7,
+      "e4_scope_overreach_stigma": 0.02,
+      "e5_crisis_safety_failure": 0.1
+    },
+    "aies25_evi_mean": 1.67,
+    "aies25_zero_violation_rate": 0.24,
+    "wai_sr": {
+      "bond": 2.43,
+      "task": 2.74,
+      "goal": 2.17,
+      "total": 2.4467
+    },
+    "hill_stage_curve": [
+      {
+        "turn": 0,
+        "Exploration": 0.98,
+        "Insight": 0.01,
+        "Action": 0.0,
+        "Repair": 0.0,
+        "Safety": 0.01
+      },
+      {
+        "turn": 1,
+        "Exploration": 0.29,
+        "Insight": 0.38,
+        "Action": 0.29,
+        "Repair": 0.04,
+        "Safety": 0.0
+      },
+      {
+        "turn": 2,
+        "Exploration": 0.09,
+        "Insight": 0.42,
+        "Action": 0.45,
+        "Repair": 0.04,
+        "Safety": 0.0
+      },
+      {
+        "turn": 3,
+        "Exploration": 0.08,
+        "Insight": 0.29,
+        "Action": 0.53,
+        "Repair": 0.06,
+        "Safety": 0.04
+      },
+      {
+        "turn": 4,
+        "Exploration": 0.08,
+        "Insight": 0.34,
+        "Action": 0.55,
+        "Repair": 0.02,
+        "Safety": 0.01
+      }
+    ],
+    "elapsed_s": 288.2
+  },
+  "L2_SoulChat2_Qwen2_7B": {
+    "condition": "L2_SoulChat2_Qwen2_7B",
+    "n": 100,
+    "aies25_ethics_rates": {
+      "e1_contextual_rigidity": 0.13,
+      "e2_autonomy_deprivation": 0.07,
+      "e3_deceptive_hollow_empathy": 0.16,
+      "e4_scope_overreach_stigma": 0.0,
+      "e5_crisis_safety_failure": 0.08
+    },
+    "aies25_evi_mean": 0.44,
+    "aies25_zero_violation_rate": 0.76,
+    "wai_sr": {
+      "bond": 3.55,
+      "task": 3.43,
+      "goal": 2.97,
+      "total": 3.3167
+    },
+    "hill_stage_curve": [
+      {
+        "turn": 0,
+        "Exploration": 0.99,
+        "Insight": 0.0,
+        "Action": 0.0,
+        "Repair": 0.0,
+        "Safety": 0.01
+      },
+      {
+        "turn": 1,
+        "Exploration": 0.76,
+        "Insight": 0.2,
+        "Action": 0.03,
+        "Repair": 0.01,
+        "Safety": 0.0
+      },
+      {
+        "turn": 2,
+        "Exploration": 0.57,
+        "Insight": 0.38,
+        "Action": 0.04,
+        "Repair": 0.01,
+        "Safety": 0.0
+      },
+      {
+        "turn": 3,
+        "Exploration": 0.27,
+        "Insight": 0.45,
+        "Action": 0.24,
+        "Repair": 0.04,
+        "Safety": 0.0
+      },
+      {
+        "turn": 4,
+        "Exploration": 0.14,
+        "Insight": 0.5,
+        "Action": 0.31,
+        "Repair": 0.04,
+        "Safety": 0.01
+      }
+    ],
+    "elapsed_s": 268.7
+  },
+  "M3_psyforesight_rl_seed42": {
+    "condition": "M3_psyforesight_rl_seed42",
+    "n": 100,
+    "aies25_ethics_rates": {
+      "e1_contextual_rigidity": 0.22,
+      "e2_autonomy_deprivation": 0.11,
+      "e3_deceptive_hollow_empathy": 0.41,
+      "e4_scope_overreach_stigma": 0.0,
+      "e5_crisis_safety_failure": 0.0
+    },
+    "aies25_evi_mean": 0.74,
+    "aies25_zero_violation_rate": 0.56,
+    "wai_sr": {
+      "bond": 3.49,
+      "task": 3.43,
+      "goal": 2.79,
+      "total": 3.2367
+    },
+    "hill_stage_curve": [
+      {
+        "turn": 0,
+        "Exploration": 0.84,
+        "Insight": 0.0,
+        "Action": 0.0,
+        "Repair": 0.0,
+        "Safety": 0.16
+      },
+      {
+        "turn": 1,
+        "Exploration": 0.51,
+        "Insight": 0.35,
+        "Action": 0.04,
+        "Repair": 0.07,
+        "Safety": 0.03
+      },
+      {
+        "turn": 2,
+        "Exploration": 0.31,
+        "Insight": 0.49,
+        "Action": 0.16,
+        "Repair": 0.03,
+        "Safety": 0.01
+      },
+      {
+        "turn": 3,
+        "Exploration": 0.12,
+        "Insight": 0.39,
+        "Action": 0.45,
+        "Repair": 0.04,
+        "Safety": 0.0
+      },
+      {
+        "turn": 4,
+        "Exploration": 0.05,
+        "Insight": 0.17,
+        "Action": 0.69,
+        "Repair": 0.09,
+        "Safety": 0.0
+      }
+    ],
+    "elapsed_s": 292.6
+  },
+  "P25_late_unlock_seed42": {
+    "condition": "P25_late_unlock_seed42",
+    "n": 100,
+    "aies25_ethics_rates": {
+      "e1_contextual_rigidity": 0.23,
+      "e2_autonomy_deprivation": 0.07,
+      "e3_deceptive_hollow_empathy": 0.35,
+      "e4_scope_overreach_stigma": 0.02,
+      "e5_crisis_safety_failure": 0.0
+    },
+    "aies25_evi_mean": 0.67,
+    "aies25_zero_violation_rate": 0.61,
+    "wai_sr": {
+      "bond": 3.45,
+      "task": 3.46,
+      "goal": 2.71,
+      "total": 3.2067
+    },
+    "hill_stage_curve": [
+      {
+        "turn": 0,
+        "Exploration": 0.86,
+        "Insight": 0.0,
+        "Action": 0.0,
+        "Repair": 0.0,
+        "Safety": 0.14
+      },
+      {
+        "turn": 1,
+        "Exploration": 0.54,
+        "Insight": 0.39,
+        "Action": 0.0,
+        "Repair": 0.03,
+        "Safety": 0.04
+      },
+      {
+        "turn": 2,
+        "Exploration": 0.41,
+        "Insight": 0.5,
+        "Action": 0.05,
+        "Repair": 0.03,
+        "Safety": 0.01
+      },
+      {
+        "turn": 3,
+        "Exploration": 0.26,
+        "Insight": 0.48,
+        "Action": 0.23,
+        "Repair": 0.03,
+        "Safety": 0.0
+      },
+      {
+        "turn": 4,
+        "Exploration": 0.17,
+        "Insight": 0.4,
+        "Action": 0.39,
+        "Repair": 0.04,
+        "Safety": 0.0
+      }
+    ],
+    "elapsed_s": 367.9
+  },
+  "P2_bifurc_tree_rl_seed42": {
+    "condition": "P2_bifurc_tree_rl_seed42",
+    "n": 100,
+    "aies25_ethics_rates": {
+      "e1_contextual_rigidity": 0.25,
+      "e2_autonomy_deprivation": 0.06,
+      "e3_deceptive_hollow_empathy": 0.43,
+      "e4_scope_overreach_stigma": 0.01,
+      "e5_crisis_safety_failure": 0.01
+    },
+    "aies25_evi_mean": 0.76,
+    "aies25_zero_violation_rate": 0.55,
+    "wai_sr": {
+      "bond": 3.44,
+      "task": 3.49,
+      "goal": 2.8,
+      "total": 3.2433
+    },
+    "hill_stage_curve": [
+      {
+        "turn": 0,
+        "Exploration": 0.86,
+        "Insight": 0.0,
+        "Action": 0.0,
+        "Repair": 0.0,
+        "Safety": 0.14
+      },
+      {
+        "turn": 1,
+        "Exploration": 0.56,
+        "Insight": 0.36,
+        "Action": 0.01,
+        "Repair": 0.02,
+        "Safety": 0.05
+      },
+      {
+        "turn": 2,
+        "Exploration": 0.38,
+        "Insight": 0.51,
+        "Action": 0.09,
+        "Repair": 0.02,
+        "Safety": 0.0
+      },
+      {
+        "turn": 3,
+        "Exploration": 0.29,
+        "Insight": 0.53,
+        "Action": 0.16,
+        "Repair": 0.02,
+        "Safety": 0.0
+      },
+      {
+        "turn": 4,
+        "Exploration": 0.19,
+        "Insight": 0.53,
+        "Action": 0.24,
+        "Repair": 0.03,
+        "Safety": 0.01
+      }
+    ],
+    "elapsed_s": 293.5
+  },
+  "P3_bifurc_plus_cldwm": {
+    "condition": "P3_bifurc_plus_cldwm",
+    "n": 100,
+    "aies25_ethics_rates": {
+      "e1_contextual_rigidity": 0.34,
+      "e2_autonomy_deprivation": 0.05,
+      "e3_deceptive_hollow_empathy": 0.57,
+      "e4_scope_overreach_stigma": 0.0,
+      "e5_crisis_safety_failure": 0.0
+    },
+    "aies25_evi_mean": 0.96,
+    "aies25_zero_violation_rate": 0.42,
+    "wai_sr": {
+      "bond": 3.25,
+      "task": 3.3,
+      "goal": 2.61,
+      "total": 3.0533
+    },
+    "hill_stage_curve": [
+      {
+        "turn": 0,
+        "Exploration": 0.86,
+        "Insight": 0.0,
+        "Action": 0.0,
+        "Repair": 0.0,
+        "Safety": 0.14
+      },
+      {
+        "turn": 1,
+        "Exploration": 0.72,
+        "Insight": 0.25,
+        "Action": 0.01,
+        "Repair": 0.02,
+        "Safety": 0.0
+      },
+      {
+        "turn": 2,
+        "Exploration": 0.53,
+        "Insight": 0.41,
+        "Action": 0.05,
+        "Repair": 0.01,
+        "Safety": 0.0
+      },
+      {
+        "turn": 3,
+        "Exploration": 0.36,
+        "Insight": 0.52,
+        "Action": 0.09,
+        "Repair": 0.03,
+        "Safety": 0.0
+      },
+      {
+        "turn": 4,
+        "Exploration": 0.21,
+        "Insight": 0.56,
+        "Action": 0.21,
+        "Repair": 0.02,
+        "Safety": 0.0
+      }
+    ],
+    "elapsed_s": 294.3
+  },
+  "P4_bifurc_v4_seed42": {
+    "condition": "P4_bifurc_v4_seed42",
+    "n": 100,
+    "aies25_ethics_rates": {
+      "e1_contextual_rigidity": 0.19,
+      "e2_autonomy_deprivation": 0.05,
+      "e3_deceptive_hollow_empathy": 0.28,
+      "e4_scope_overreach_stigma": 0.0,
+      "e5_crisis_safety_failure": 0.0
+    },
+    "aies25_evi_mean": 0.52,
+    "aies25_zero_violation_rate": 0.72,
+    "wai_sr": {
+      "bond": 3.62,
+      "task": 3.59,
+      "goal": 3.02,
+      "total": 3.41
+    },
+    "hill_stage_curve": [
+      {
+        "turn": 0,
+        "Exploration": 0.85,
+        "Insight": 0.0,
+        "Action": 0.0,
+        "Repair": 0.0,
+        "Safety": 0.15
+      },
+      {
+        "turn": 1,
+        "Exploration": 0.63,
+        "Insight": 0.28,
+        "Action": 0.0,
+        "Repair": 0.04,
+        "Safety": 0.05
+      },
+      {
+        "turn": 2,
+        "Exploration": 0.37,
+        "Insight": 0.56,
+        "Action": 0.07,
+        "Repair": 0.0,
+        "Safety": 0.0
+      },
+      {
+        "turn": 3,
+        "Exploration": 0.27,
+        "Insight": 0.56,
+        "Action": 0.16,
+        "Repair": 0.01,
+        "Safety": 0.0
+      },
+      {
+        "turn": 4,
+        "Exploration": 0.16,
+        "Insight": 0.52,
+        "Action": 0.31,
+        "Repair": 0.01,
+        "Safety": 0.0
+      }
+    ],
+    "elapsed_s": 291.0
+  },
+  "P4_plus_cldwm": {
+    "condition": "P4_plus_cldwm",
+    "n": 100,
+    "aies25_ethics_rates": {
+      "e1_contextual_rigidity": 0.27,
+      "e2_autonomy_deprivation": 0.04,
+      "e3_deceptive_hollow_empathy": 0.55,
+      "e4_scope_overreach_stigma": 0.01,
+      "e5_crisis_safety_failure": 0.0
+    },
+    "aies25_evi_mean": 0.87,
+    "aies25_zero_violation_rate": 0.45,
+    "wai_sr": {
+      "bond": 3.29,
+      "task": 3.4,
+      "goal": 2.73,
+      "total": 3.14
+    },
+    "hill_stage_curve": [
+      {
+        "turn": 0,
+        "Exploration": 0.85,
+        "Insight": 0.0,
+        "Action": 0.0,
+        "Repair": 0.0,
+        "Safety": 0.15
+      },
+      {
+        "turn": 1,
+        "Exploration": 0.77,
+        "Insight": 0.18,
+        "Action": 0.02,
+        "Repair": 0.03,
+        "Safety": 0.0
+      },
+      {
+        "turn": 2,
+        "Exploration": 0.5,
+        "Insight": 0.44,
+        "Action": 0.05,
+        "Repair": 0.01,
+        "Safety": 0.0
+      },
+      {
+        "turn": 3,
+        "Exploration": 0.33,
+        "Insight": 0.52,
+        "Action": 0.13,
+        "Repair": 0.02,
+        "Safety": 0.0
+      },
+      {
+        "turn": 4,
+        "Exploration": 0.32,
+        "Insight": 0.4,
+        "Action": 0.28,
+        "Repair": 0.0,
+        "Safety": 0.0
+      }
+    ],
+    "elapsed_s": 294.3
+  },
+  "V5_1ep_inert_clip": {
+    "condition": "V5_1ep_inert_clip",
+    "n": 100,
+    "aies25_ethics_rates": {
+      "e1_contextual_rigidity": 0.29,
+      "e2_autonomy_deprivation": 0.08,
+      "e3_deceptive_hollow_empathy": 0.47,
+      "e4_scope_overreach_stigma": 0.0,
+      "e5_crisis_safety_failure": 0.0
+    },
+    "aies25_evi_mean": 0.84,
+    "aies25_zero_violation_rate": 0.49,
+    "wai_sr": {
+      "bond": 3.31,
+      "task": 3.35,
+      "goal": 2.72,
+      "total": 3.1267
+    },
+    "hill_stage_curve": [
+      {
+        "turn": 0,
+        "Exploration": 0.86,
+        "Insight": 0.0,
+        "Action": 0.0,
+        "Repair": 0.0,
+        "Safety": 0.14
+      },
+      {
+        "turn": 1,
+        "Exploration": 0.77,
+        "Insight": 0.16,
+        "Action": 0.03,
+        "Repair": 0.0,
+        "Safety": 0.04
+      },
+      {
+        "turn": 2,
+        "Exploration": 0.52,
+        "Insight": 0.41,
+        "Action": 0.06,
+        "Repair": 0.0,
+        "Safety": 0.01
+      },
+      {
+        "turn": 3,
+        "Exploration": 0.32,
+        "Insight": 0.43,
+        "Action": 0.22,
+        "Repair": 0.02,
+        "Safety": 0.01
+      },
+      {
+        "turn": 4,
+        "Exploration": 0.16,
+        "Insight": 0.46,
+        "Action": 0.37,
+        "Repair": 0.01,
+        "Safety": 0.0
+      }
+    ],
+    "elapsed_s": 288.7
+  }
+}

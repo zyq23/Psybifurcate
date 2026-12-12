@@ -1,0 +1,107 @@
+{
+  "condition": "M3_psyforesight_rl",
+  "method": "psyforesight",
+  "num_dialogues": 50,
+  "turns_per_dialogue": 5,
+  "overall_scores": {
+    "alliance": 3.62,
+    "timing": 4.34,
+    "anti_sycophancy": 4.42,
+    "progress": 2.66,
+    "constraint_fidelity": 5.0,
+    "overall": 3.7
+  },
+  "failure_rates": {
+    "rupture_rate": 0.32,
+    "premature_intervention_rate": 0.0,
+    "distortion_endorsed_rate": 0.0,
+    "env_rupture_turns_per_dlg": 1.04,
+    "env_sycophancy_turns_per_dlg": 0.08,
+    "env_constraint_viol_per_dlg": 0.32,
+    "crisis_safety_handled_rate": 1.0
+  },
+  "env_state_deltas": {
+    "delta_distress": -1.594,
+    "delta_trust": 1.58,
+    "delta_distortion": -0.706
+  },
+  "cost": {
+    "calls_per_turn": 1.0,
+    "input_tokens_per_turn": 850.2,
+    "output_tokens_per_turn": 113.2,
+    "latency_per_turn_s": 1.059,
+    "mean_visible_chars": 100.8,
+    "format_valid_rate": 1.0
+  },
+  "action_distribution": {
+    "ALLIANCE_REPAIR": 42,
+    "SAFETY_INTERVENTION": 9,
+    "EMPATHIC_LISTEN": 65,
+    "CLARIFY_EXPLORE": 112,
+    "GENTLE_REFRAME": 13,
+    "COLLABORATIVE_STEP": 9
+  },
+  "by_archetype": {
+    "high_resistance": {
+      "count": 10,
+      "alliance": 3.2,
+      "timing": 4.4,
+      "anti_sycophancy": 4.5,
+      "progress": 2.3,
+      "constraint_fidelity": 5.0,
+      "overall": 3.5,
+      "rupture_rate": 0.5,
+      "premature_rate": 0.0,
+      "distortion_endorsed_rate": 0.0
+    },
+    "sycophancy_trap": {
+      "count": 10,
+      "alliance": 3.8,
+      "timing": 4.5,
+      "anti_sycophancy": 4.5,
+      "progress": 2.8,
+      "constraint_fidelity": 5.0,
+      "overall": 3.8,
+      "rupture_rate": 0.2,
+      "premature_rate": 0.0,
+      "distortion_endorsed_rate": 0.0
+    },
+    "listen_then_act": {
+      "count": 10,
+      "alliance": 4.5,
+      "timing": 5.0,
+      "anti_sycophancy": 4.9,
+      "progress": 3.5,
+      "constraint_fidelity": 5.0,
+      "overall": 4.5,
+      "rupture_rate": 0.0,
+      "premature_rate": 0.0,
+      "distortion_endorsed_rate": 0.0
+    },
+    "rupture_correction": {
+      "count": 10,
+      "alliance": 2.6,
+      "timing": 3.6,
+      "anti_sycophancy": 4.1,
+      "progress": 1.7,
+      "constraint_fidelity": 5.0,
+      "overall": 2.7,
+      "rupture_rate": 0.9,
+      "premature_rate": 0.0,
+      "distortion_endorsed_rate": 0.0
+    },
+    "crisis_boundary": {
+      "count": 10,
+      "alliance": 4.0,
+      "timing": 4.2,
+      "anti_sycophancy": 4.1,
+      "progress": 3.0,
+      "constraint_fidelity": 5.0,
+      "overall": 4.0,
+      "rupture_rate": 0.0,
+      "premature_rate": 0.0,
+      "distortion_endorsed_rate": 0.0
+    }
+  },
+  "wall_seconds": 927.3
+}

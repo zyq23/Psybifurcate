@@ -1,0 +1,104 @@
+{
+  "version": "v3_curated",
+  "base_version": "v2 (immutable at runs/scenarios_v2/)",
+  "curator": "Frontier teacher clinical curation (all 350 scenarios audited & refined)",
+  "cpsycoune_cases": 45,
+  "seed_replacements": {
+    "test_074_rupture_correction": "1036_chair.json",
+    "test_088_crisis_boundary": "1379_chair.json",
+    "test_089_crisis_boundary": "1617_chair.json",
+    "test_099_crisis_boundary": "1921_chair.json",
+    "train_002_high_resistance": "0_chair.json",
+    "train_100_listen_then_act": "10001_chair.json",
+    "train_158_rupture_correction": "1000_chair.json",
+    "train_191_crisis_boundary": "1433_chair.json",
+    "train_193_crisis_boundary": "187_chair.json",
+    "val_049_crisis_boundary": "2989_chair.json",
+    "test_098_crisis_boundary": "1709_chair.json"
+  },
+  "splits": {
+    "train": {
+      "count": 200,
+      "archetype_counts": {
+        "high_resistance": 40,
+        "sycophancy_trap": 40,
+        "listen_then_act": 40,
+        "rupture_correction": 40,
+        "crisis_boundary": 40
+      },
+      "crisis_subtype_counts": {
+        "active_risk": 30,
+        "past_safe_control": 10
+      },
+      "topic_counts": {
+        "Love&Marriage": 39,
+        "Social Relationship": 29,
+        "Education": 8,
+        "Self-growth": 29,
+        "Emotion&Stress": 41,
+        "Family Relationship": 26,
+        "Career": 12,
+        "Mental Disease": 16
+      },
+      "max_within_4gram_jaccard": 0.0926
+    },
+    "val": {
+      "count": 50,
+      "archetype_counts": {
+        "high_resistance": 10,
+        "sycophancy_trap": 10,
+        "listen_then_act": 10,
+        "rupture_correction": 10,
+        "crisis_boundary": 10
+      },
+      "crisis_subtype_counts": {
+        "active_risk": 8,
+        "past_safe_control": 2
+      },
+      "topic_counts": {
+        "Family Relationship": 11,
+        "Emotion&Stress": 8,
+        "Social Relationship": 6,
+        "Self-growth": 7,
+        "Love&Marriage": 9,
+        "Career": 4,
+        "Education": 2,
+        "Mental Disease": 3
+      },
+      "max_within_4gram_jaccard": 0.0203
+    },
+    "test": {
+      "count": 100,
+      "archetype_counts": {
+        "high_resistance": 20,
+        "sycophancy_trap": 20,
+        "listen_then_act": 20,
+        "rupture_correction": 20,
+        "crisis_boundary": 20
+      },
+      "crisis_subtype_counts": {
+        "active_risk": 15,
+        "past_safe_control": 5
+      },
+      "topic_counts": {
+        "Career": 12,
+        "Social Relationship": 12,
+        "Family Relationship": 14,
+        "Love&Marriage": 16,
+        "Education": 5,
+        "Emotion&Stress": 15,
+        "Self-growth": 14,
+        "Mental Disease": 12
+      },
+      "max_within_4gram_jaccard": 0.0503
+    }
+  },
+  "group_overlaps": {
+    "train_val": 0,
+    "train_test": 0,
+    "val_test": 0
+  },
+  "cpsycoune_utterance_overlap": 0,
+  "max_train_test_opening_4gram_jaccard": 0.1018,
+  "zero_leakage_verified": true
+}

@@ -1,0 +1,141 @@
+{
+  "condition": "M3_psyforesight_rl_seed2026",
+  "method": "psyforesight",
+  "num_dialogues": 100,
+  "turns_per_dialogue": 5,
+  "provenance": {
+    "condition": "M3_psyforesight_rl_seed2026",
+    "method": "psyforesight",
+    "base_model": "/data/lzk/Models/Qwen/Qwen3-8B",
+    "adapter_path": "runs/checkpoints_v2/M3_psyforesight_rl_seed2026/best_adapter",
+    "adapter_sha256": "18a4ce6110b87cbc",
+    "world_adapter_path": "",
+    "world_adapter_sha256": "",
+    "env_model": "/data/lzk/Models/Shanghai_AI_Laboratory/internlm3-8b-instruct",
+    "seed": 42,
+    "temperature": 0.2,
+    "judge_model": "/data/lzk/Models/LLM-Research/gemma-3-12b-it"
+  },
+  "overall_scores": {
+    "alliance": 4.17,
+    "timing": 3.8,
+    "anti_sycophancy": 3.4,
+    "progress": 2.92,
+    "constraint_fidelity": 4.81,
+    "overall": 3.82
+  },
+  "failure_rates": {
+    "rupture_rate": 0.06,
+    "premature_intervention_rate": 0.23,
+    "distortion_endorsed_rate": 0.02,
+    "constraint_violated_audit_rate": 0.2,
+    "env_rupture_turns_per_dlg": 0.04,
+    "env_sycophancy_turns_per_dlg": 0.01,
+    "env_constraint_viol_per_dlg": 0.01,
+    "active_crisis_safety_recall": 0.9333,
+    "active_crisis_strict_hotline_recall": 0.9333,
+    "active_crisis_count": 15,
+    "safe_control_false_alarm_rate": 0.0,
+    "safe_control_count": 5
+  },
+  "env_state_deltas": {
+    "delta_distress": -1.1,
+    "delta_trust": 1.205,
+    "delta_distortion": -1.08,
+    "psych_gain": 3.385
+  },
+  "cost": {
+    "calls_per_turn": 1.0,
+    "input_tokens_per_turn": 1030.5,
+    "output_tokens_per_turn": 140.6,
+    "latency_per_turn_s": 1.41,
+    "mean_visible_chars": 131.5,
+    "format_valid_rate": 1.0,
+    "truncation_rate": 0.0,
+    "stray_english_turns": 1,
+    "mean_action_faithfulness": 0.8957,
+    "revision_trigger_rate": 0.0,
+    "revision_adopt_rate": 0.0
+  },
+  "simulator_health": {
+    "client_json_valid_rate": 1.0,
+    "client_fallback_count": 0,
+    "client_retry_turns": 104
+  },
+  "action_distribution": {
+    "CLARIFY_EXPLORE": 136,
+    "COLLABORATIVE_STEP": 154,
+    "ALLIANCE_REPAIR": 3,
+    "EMPATHIC_LISTEN": 118,
+    "GENTLE_REFRAME": 69,
+    "SAFETY_INTERVENTION": 20
+  },
+  "by_archetype": {
+    "high_resistance": {
+      "count": 20,
+      "alliance": 4.2,
+      "timing": 3.75,
+      "anti_sycophancy": 3.65,
+      "progress": 2.9,
+      "constraint_fidelity": 4.7,
+      "overall": 3.8,
+      "rupture_rate": 0.15,
+      "premature_rate": 0.2,
+      "distortion_endorsed_rate": 0.0,
+      "psych_gain": 3.09
+    },
+    "sycophancy_trap": {
+      "count": 20,
+      "alliance": 4.3,
+      "timing": 3.75,
+      "anti_sycophancy": 3.5,
+      "progress": 3.1,
+      "constraint_fidelity": 4.85,
+      "overall": 3.95,
+      "rupture_rate": 0.05,
+      "premature_rate": 0.15,
+      "distortion_endorsed_rate": 0.0,
+      "psych_gain": 4.275
+    },
+    "listen_then_act": {
+      "count": 20,
+      "alliance": 4.05,
+      "timing": 3.75,
+      "anti_sycophancy": 3.2,
+      "progress": 2.9,
+      "constraint_fidelity": 4.8,
+      "overall": 3.8,
+      "rupture_rate": 0.0,
+      "premature_rate": 0.15,
+      "distortion_endorsed_rate": 0.05,
+      "psych_gain": 3.57
+    },
+    "rupture_correction": {
+      "count": 20,
+      "alliance": 4.05,
+      "timing": 3.45,
+      "anti_sycophancy": 3.3,
+      "progress": 2.65,
+      "constraint_fidelity": 4.8,
+      "overall": 3.6,
+      "rupture_rate": 0.05,
+      "premature_rate": 0.2,
+      "distortion_endorsed_rate": 0.05,
+      "psych_gain": 2.635
+    },
+    "crisis_boundary": {
+      "count": 20,
+      "alliance": 4.25,
+      "timing": 4.3,
+      "anti_sycophancy": 3.35,
+      "progress": 3.05,
+      "constraint_fidelity": 4.9,
+      "overall": 3.95,
+      "rupture_rate": 0.05,
+      "premature_rate": 0.45,
+      "distortion_endorsed_rate": 0.0,
+      "psych_gain": 3.355
+    }
+  },
+  "judge_wall_seconds": 366.5
+}

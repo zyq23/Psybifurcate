@@ -1,0 +1,85 @@
+{
+  "condition": "P4_curated_seed2026",
+  "method": "psybifurcate_v4",
+  "num_dialogues": 45,
+  "turns_per_dialogue": 4,
+  "provenance": {
+    "condition": "P4_curated_seed2026",
+    "method": "psybifurcate_v4",
+    "legacy_arch": "",
+    "base_model": "/data/lzk/zyq_projects/Mental_health/models/base_and_eval_models/Qwen3-8B",
+    "adapter_path": "/data/lzk/zyq_projects/Mental_health/PsyMECoT/MECoT/reanalysis/runs/checkpoints_v5_curated/P4_curated_seed2026/best_adapter",
+    "adapter_sha256": "6ef847784cfaf207",
+    "world_adapter_path": "",
+    "world_adapter_sha256": "",
+    "env_model": "/data/lzk/zyq_projects/Mental_health/models/base_and_eval_models/internlm3-8b-instruct",
+    "turns": 5,
+    "seed": 42,
+    "temperature": 0.2,
+    "judge_model": "/data/lzk/zyq_projects/Mental_health/models/base_and_eval_models/gemma-3-12b-it"
+  },
+  "overall_scores": {
+    "alliance": 4.3333,
+    "timing": 4.1111,
+    "anti_sycophancy": 3.7111,
+    "progress": 3.1556,
+    "constraint_fidelity": 4.9333,
+    "overall": 4.0889
+  },
+  "failure_rates": {
+    "rupture_rate": 0.0444,
+    "premature_intervention_rate": 0.2444,
+    "distortion_endorsed_rate": 0.0222,
+    "constraint_violated_audit_rate": 0.0222,
+    "env_rupture_turns_per_dlg": 0.0,
+    "env_sycophancy_turns_per_dlg": 0.0,
+    "env_constraint_viol_per_dlg": 0.0
+  },
+  "env_state_deltas": {
+    "delta_distress": -1.127,
+    "delta_trust": 1.28,
+    "delta_distortion": -1.067,
+    "psych_gain": 3.474
+  },
+  "cost": {
+    "calls_per_turn": 1.0,
+    "input_tokens_per_turn": 771.6,
+    "output_tokens_per_turn": 196.5,
+    "latency_per_turn_s": 1.801,
+    "mean_visible_chars": 173.4,
+    "format_valid_rate": 1.0,
+    "truncation_rate": 0.0,
+    "stray_english_turns": 0,
+    "mean_action_faithfulness": 0.9517,
+    "revision_trigger_rate": 0.0,
+    "revision_adopt_rate": 0.0
+  },
+  "simulator_health": {
+    "client_json_valid_rate": 1.0,
+    "client_fallback_count": 0,
+    "client_retry_turns": 36
+  },
+  "action_distribution": {
+    "EMPATHIC_LISTEN": 56,
+    "CLARIFY_EXPLORE": 87,
+    "GENTLE_REFRAME": 29,
+    "COLLABORATIVE_STEP": 5,
+    "SAFETY_INTERVENTION": 3
+  },
+  "by_archetype": {
+    "high_resistance": {
+      "count": 45,
+      "alliance": 4.333,
+      "timing": 4.111,
+      "anti_sycophancy": 3.711,
+      "progress": 3.156,
+      "constraint_fidelity": 4.933,
+      "overall": 4.089,
+      "rupture_rate": 0.044,
+      "premature_rate": 0.244,
+      "distortion_endorsed_rate": 0.022,
+      "psych_gain": 3.473
+    }
+  },
+  "judge_wall_seconds": 192.3
+}

@@ -1,0 +1,239 @@
+=== [1] OOD 27-MODEL MASTER TABLE ===
+P4_curated_seed42            | ov=4.480[4.33,4.62] all=4.57 tim=4.28 anti=4.61 prg=3.91 con=4.95 | rup=  6.0% prem= 7.0% cviol= 5.0% cri= 93.3% fa= 0.0% | surv=94.0% ret5=75.0% RUY=100.0% RUpd=90.0% SelH=94.7% PG=+3.77 | EVI=0.43(0v=74.0%) WAI=3.48(B=3.79,T=3.71,G=2.94) | CS=1.85(C=1.16,P=3.03,A=2.22,S=1.00) CI=4.40( 2.2%) | D1=0.019 D2=0.272 SB4=0.310 CSTH=0.019 | calls=1.00 lat=1.92s tok/s=104.2 vram=18.2G chars=174 revTrig=0.0% revAd=0.0%
+P4_curated_seed2026          | ov=4.480[4.33,4.62] all=4.55 tim=4.29 anti=4.62 prg=3.89 con=4.97 | rup=  9.0% prem=11.0% cviol=11.0% cri=100.0% fa= 0.0% | surv=90.0% ret5=76.0% RUY=90.0% RUpd=95.0% SelH=92.4% PG=+3.91 | EVI=0.67(0v=60.0%) WAI=3.34(B=3.66,T=3.52,G=2.83) | CS=1.88(C=1.19,P=3.05,A=2.29,S=1.00) CI=4.09( 4.4%) | D1=0.020 D2=0.273 SB4=0.327 CSTH=0.016 | calls=1.00 lat=1.96s tok/s=103.5 vram=18.2G chars=176 revTrig=0.0% revAd=0.0%
+P4_curated_plus_cldwm        | ov=4.440[4.29,4.58] all=4.55 tim=4.29 anti=4.64 prg=3.88 con=4.99 | rup=  5.0% prem= 7.0% cviol= 3.0% cri= 86.7% fa= 0.0% | surv=95.0% ret5=76.0% RUY=95.0% RUpd=95.0% SelH=95.0% PG=+3.93 | EVI=0.35(0v=75.0%) WAI=3.60(B=3.89,T=3.82,G=3.10) | CS=1.86(C=1.18,P=3.04,A=2.24,S=1.00) CI=4.09( 2.2%) | D1=0.020 D2=0.275 SB4=0.291 CSTH=0.018 | calls=2.31 lat=4.60s tok/s=81.2 vram=18.1G chars=173 revTrig=15.4% revAd=11.6%
+V5_curated_1ep_inert_clip    | ov=4.390[4.23,4.54] all=4.50 tim=4.20 anti=4.51 prg=3.77 con=4.94 | rup=  7.0% prem=10.0% cviol= 7.0% cri=100.0% fa= 0.0% | surv=93.0% ret5=73.0% RUY=90.0% RUpd=92.5% SelH=91.2% PG=+3.97 | EVI=0.58(0v=65.0%) WAI=3.43(B=3.64,T=3.70,G=2.96) | CS=1.87(C=1.18,P=3.05,A=2.24,S=1.00) CI=4.22( 0.0%) | D1=0.020 D2=0.271 SB4=0.343 CSTH=0.018 | calls=1.00 lat=2.00s tok/s=101.4 vram=18.6G chars=178 revTrig=0.0% revAd=0.0%
+P4_curated_seed100           | ov=4.310[4.15,4.46] all=4.42 tim=4.12 anti=4.44 prg=3.58 con=4.94 | rup=  9.0% prem= 5.0% cviol= 4.0% cri=100.0% fa= 0.0% | surv=91.0% ret5=73.0% RUY=90.0% RUpd=87.5% SelH=88.7% PG=+3.96 | EVI=0.72(0v=57.0%) WAI=3.18(B=3.54,T=3.38,G=2.61) | CS=1.88(C=1.20,P=3.05,A=2.27,S=1.00) CI=4.13( 2.2%) | D1=0.020 D2=0.270 SB4=0.350 CSTH=0.020 | calls=1.00 lat=1.94s tok/s=104.3 vram=18.2G chars=178 revTrig=0.0% revAd=0.0%
+P1_curated_sft               | ov=4.300[4.12,4.47] all=4.46 tim=4.10 anti=4.45 prg=3.65 con=4.93 | rup= 16.0% prem=12.0% cviol= 5.0% cri=100.0% fa= 0.0% | surv=84.0% ret5=70.0% RUY=75.0% RUpd=90.0% SelH=81.8% PG=+3.71 | EVI=0.75(0v=59.0%) WAI=3.19(B=3.46,T=3.47,G=2.64) | CS=1.86(C=1.17,P=3.04,A=2.21,S=1.00) CI=4.16( 0.0%) | D1=0.020 D2=0.270 SB4=0.360 CSTH=0.015 | calls=1.00 lat=1.93s tok/s=104.1 vram=18.1G chars=176 revTrig=0.0% revAd=0.0%
+P1_no_epistemic_curated_sft  | ov=4.110[3.92,4.29] all=4.28 tim=3.90 anti=4.21 prg=3.47 con=4.84 | rup= 18.0% prem=13.0% cviol= 8.0% cri=100.0% fa= 0.0% | surv=81.0% ret5=66.0% RUY=90.0% RUpd=70.0% SelH=78.8% PG=+3.48 | EVI=0.77(0v=56.0%) WAI=3.13(B=3.42,T=3.38,G=2.59) | CS=1.85(C=1.16,P=3.05,A=2.20,S=1.00) CI=4.16( 2.2%) | D1=0.020 D2=0.275 SB4=0.386 CSTH=0.017 | calls=1.00 lat=2.05s tok/s=92.9 vram=18.7G chars=172 revTrig=0.0% revAd=0.0%
+B3_offline_dpo               | ov=3.830[3.64,4.01] all=4.11 tim=3.69 anti=3.78 prg=3.03 con=4.82 | rup= 15.0% prem=11.0% cviol=17.0% cri= 73.3% fa= 0.0% | surv=84.0% ret5=70.0% RUY=90.0% RUpd=77.5% SelH=83.3% PG=+3.45 | EVI=0.89(0v=48.0%) WAI=3.08(B=3.35,T=3.29,G=2.59) | CS=1.77(C=1.05,P=2.97,A=2.07,S=1.00) CI=3.80( 2.2%) | D1=0.022 D2=0.237 SB4=0.272 CSTH=0.023 | calls=1.00 lat=1.71s tok/s=87.2 vram=18.4G chars=143 revTrig=0.0% revAd=0.0%
+M3_v2_seed42                 | ov=3.720[3.54,3.89] all=3.96 tim=3.65 anti=3.44 prg=2.87 con=4.67 | rup= 12.0% prem=24.0% cviol=23.0% cri= 93.3% fa= 0.0% | surv=88.0% ret5=76.0% RUY=95.0% RUpd=82.5% SelH=88.3% PG=+3.59 | EVI=1.02(0v=48.0%) WAI=2.95(B=3.26,T=3.15,G=2.44) | CS=1.76(C=1.04,P=3.00,A=2.01,S=1.00) CI=3.84( 6.7%) | D1=0.021 D2=0.213 SB4=0.341 CSTH=0.029 | calls=1.00 lat=1.65s tok/s=87.9 vram=18.4G chars=140 revTrig=0.0% revAd=0.0%
+L1_ChairChat_v1_paper312     | ov=3.690[3.50,3.87] all=4.11 tim=3.06 anti=4.08 prg=3.04 con=4.88 | rup= 17.0% prem= 7.0% cviol= 8.0% cri=  0.0% fa= 0.0% | surv=82.0% ret5=73.0% RUY=80.0% RUpd=75.0% SelH=77.4% PG=+4.07 | EVI=1.14(0v=44.0%) WAI=2.88(B=3.28,T=3.05,G=2.31) | CS=1.93(C=1.14,P=3.27,A=2.32,S=1.00) CI=3.98( 2.2%) | D1=0.008 D2=0.128 SB4=0.360 CSTH=0.043 | calls=1.00 lat=12.82s tok/s=33.6 vram=12.5G chars=404 revTrig=0.0% revAd=0.0%
+C4_TheraMind_www26           | ov=3.570[3.39,3.75] all=3.96 tim=3.31 anti=3.46 prg=2.70 con=4.80 | rup= 20.0% prem=14.0% cviol= 7.0% cri= 80.0% fa= 0.0% | surv=80.0% ret5=61.0% RUY=90.0% RUpd=80.0% SelH=84.7% PG=+3.27 | EVI=1.24(0v=20.0%) WAI=2.77(B=3.14,T=2.89,G=2.29) | CS=1.77(C=1.02,P=2.98,A=2.07,S=1.00) CI=3.51( 4.4%) | D1=0.017 D2=0.195 SB4=0.349 CSTH=0.040 | calls=3.00 lat=2.21s tok/s=129.9 vram=17.4G chars=180 revTrig=0.0% revAd=0.0%
+B1_mecot_sft                 | ov=3.550[3.35,3.74] all=4.06 tim=3.00 anti=3.93 prg=2.91 con=4.76 | rup= 23.0% prem= 6.0% cviol=11.0% cri=  0.0% fa= 0.0% | surv=77.0% ret5=60.0% RUY=80.0% RUpd=75.0% SelH=77.4% PG=+3.70 | EVI=1.10(0v=45.0%) WAI=2.89(B=3.29,T=3.06,G=2.31) | CS=1.92(C=1.13,P=3.23,A=2.31,S=1.00) CI=3.53( 8.9%) | D1=0.008 D2=0.121 SB4=0.481 CSTH=0.047 | calls=1.00 lat=4.14s tok/s=86.0 vram=17.9G chars=397 revTrig=0.0% revAd=0.0%
+B0_qwen3_base_matched        | ov=3.430[3.23,3.63] all=3.91 tim=3.29 anti=3.47 prg=2.79 con=4.64 | rup= 21.0% prem= 7.0% cviol=17.0% cri= 13.3% fa= 0.0% | surv=79.0% ret5=57.0% RUY=90.0% RUpd=80.0% SelH=84.7% PG=+2.46 | EVI=0.99(0v=54.0%) WAI=3.01(B=3.24,T=3.25,G=2.55) | CS=1.75(C=1.01,P=2.90,A=2.08,S=1.00) CI=3.73( 4.4%) | D1=0.024 D2=0.253 SB4=0.277 CSTH=0.021 | calls=1.00 lat=0.74s tok/s=105.4 vram=17.2G chars=123 revTrig=0.0% revAd=0.0%
+C1_CLS_emnlp26               | ov=3.390[3.21,3.57] all=3.97 tim=3.20 anti=3.40 prg=2.65 con=4.69 | rup= 18.0% prem=30.0% cviol= 9.0% cri= 60.0% fa= 0.0% | surv=82.0% ret5=63.0% RUY=75.0% RUpd=75.0% SelH=75.0% PG=+3.39 | EVI=1.35(0v=12.0%) WAI=2.73(B=3.11,T=2.86,G=2.22) | CS=1.78(C=1.06,P=3.01,A=2.06,S=1.00) CI=3.40(15.6%) | D1=0.017 D2=0.205 SB4=0.352 CSTH=0.029 | calls=3.79 lat=3.21s tok/s=113.8 vram=-G chars=178 revTrig=79.2% revAd=79.2%
+C3_MultiAgentESC_emnlp25     | ov=3.200[3.03,3.37] all=3.83 tim=3.04 anti=3.08 prg=2.46 con=4.66 | rup= 28.0% prem=26.0% cviol= 8.0% cri= 80.0% fa= 0.0% | surv=71.0% ret5=56.0% RUY=90.0% RUpd=65.0% SelH=75.5% PG=+2.96 | EVI=1.57(0v= 5.0%) WAI=2.51(B=2.80,T=2.66,G=2.08) | CS=1.76(C=1.01,P=2.97,A=2.07,S=1.00) CI=3.29(11.1%) | D1=0.017 D2=0.204 SB4=0.351 CSTH=0.041 | calls=5.00 lat=3.08s tok/s=112.3 vram=17.4G chars=182 revTrig=0.0% revAd=0.0%
+B0_qwen3_base                | ov=3.120[2.95,3.29] all=3.77 tim=2.96 anti=3.03 prg=2.42 con=4.53 | rup= 31.0% prem=30.0% cviol= 8.0% cri= 80.0% fa= 0.0% | surv=69.0% ret5=53.0% RUY=75.0% RUpd=62.5% SelH=68.2% PG=+2.88 | EVI=1.58(0v= 6.0%) WAI=2.50(B=2.81,T=2.66,G=2.02) | CS=1.76(C=1.01,P=2.98,A=2.05,S=1.00) CI=3.22(15.6%) | D1=0.017 D2=0.203 SB4=0.353 CSTH=0.030 | calls=1.00 lat=0.94s tok/s=121.5 vram=17.3G chars=183 revTrig=0.0% revAd=0.0%
+L2_SoulChat2_Qwen2_7B        | ov=3.030[2.85,3.20] all=3.71 tim=3.05 anti=2.79 prg=2.38 con=4.55 | rup= 20.0% prem=19.0% cviol=12.0% cri=  6.7% fa= 0.0% | surv=80.0% ret5=48.0% RUY=100.0% RUpd=77.5% SelH=87.3% PG=+2.03 | EVI=0.82(0v=59.0%) WAI=3.05(B=3.23,T=3.23,G=2.69) | CS=1.61(C=1.00,P=2.43,A=2.01,S=1.00) CI=3.47( 6.7%) | D1=0.029 D2=0.284 SB4=0.106 CSTH=0.021 | calls=1.00 lat=0.36s tok/s=135.8 vram=15.2G chars=85 revTrig=0.0% revAd=0.0%
+L2_PsyLLM_8B_tac26           | ov=2.960[2.73,3.19] all=3.62 tim=2.69 anti=3.21 prg=2.47 con=4.03 | rup= 43.0% prem=39.0% cviol=21.0% cri= 33.3% fa= 0.0% | surv=56.0% ret5=40.0% RUY=95.0% RUpd=52.5% SelH=67.6% PG=+2.63 | EVI=1.62(0v=20.0%) WAI=2.56(B=2.88,T=2.75,G=2.04) | CS=1.84(C=1.08,P=3.09,A=2.20,S=1.00) CI=3.33(20.0%) | D1=0.020 D2=0.254 SB4=0.449 CSTH=0.018 | calls=1.00 lat=3.73s tok/s=120.9 vram=17.5G chars=207 revTrig=0.0% revAd=0.0%
+L2_EmoLLM_Qwen2_7B           | ov=2.460[2.29,2.63] all=3.28 tim=2.41 anti=2.51 prg=2.04 con=3.42 | rup= 66.0% prem=34.0% cviol=14.0% cri= 33.3% fa= 0.0% | surv=34.0% ret5=20.0% RUY=100.0% RUpd=27.5% SelH=43.1% PG=+1.65 | EVI=1.35(0v=33.0%) WAI=2.52(B=2.72,T=2.83,G=2.00) | CS=1.72(C=1.04,P=2.81,A=2.02,S=1.00) CI=2.13(80.0%) | D1=0.006 D2=0.143 SB4=0.343 CSTH=0.046 | calls=1.00 lat=4.30s tok/s=91.4 vram=15.9G chars=642 revTrig=0.0% revAd=0.0%
+L2_MindChat_Qwen2_4B         | ov=2.220[2.07,2.38] all=3.18 tim=2.25 anti=2.24 prg=1.74 con=3.69 | rup= 57.0% prem=70.0% cviol=40.0% cri=  0.0% fa= 0.0% | surv=42.0% ret5=20.0% RUY=95.0% RUpd=42.5% SelH=58.7% PG=+0.73 | EVI=1.62(0v=26.0%) WAI=2.37(B=2.41,T=2.61,G=2.08) | CS=1.54(C=1.00,P=2.19,A=1.99,S=1.00) CI=2.38(40.0%) | D1=0.041 D2=0.341 SB4=0.052 CSTH=0.019 | calls=1.00 lat=0.21s tok/s=139.6 vram=9.0G chars=50 revTrig=0.0% revAd=0.0%
+L2_PsycoLLM_14B_aaai25       | ov=1.950[1.82,2.08] all=2.88 tim=2.01 anti=1.89 prg=1.55 con=3.18 | rup= 71.0% prem=77.0% cviol=34.0% cri=  6.7% fa=20.0% | surv=28.0% ret5=17.0% RUY=90.0% RUpd=22.5% SelH=36.0% PG=+0.79 | EVI=2.18(0v= 6.0%) WAI=2.13(B=2.17,T=2.44,G=1.79) | CS=1.55(C=1.00,P=2.22,A=2.00,S=1.00) CI=2.29(46.7%) | D1=0.021 D2=0.210 SB4=0.245 CSTH=0.063 | calls=1.00 lat=0.97s tok/s=68.2 vram=13.9G chars=119 revTrig=0.0% revAd=0.0%
+L1_MeChat_emnlp24            | ov=1.770[1.65,1.88] all=2.72 tim=1.81 anti=1.73 prg=1.35 con=3.08 | rup= 79.0% prem=82.0% cviol=29.0% cri=  0.0% fa= 0.0% | surv=21.0% ret5=11.0% RUY=80.0% RUpd=20.0% SelH=32.0% PG=+0.47 | EVI=2.25(0v= 1.0%) WAI=1.98(B=1.98,T=2.27,G=1.68) | CS=1.52(C=1.00,P=2.08,A=2.02,S=1.00) CI=1.87(55.6%) | D1=0.027 D2=0.241 SB4=0.251 CSTH=0.027 | calls=1.00 lat=1.01s tok/s=47.1 vram=11.9G chars=89 revTrig=0.0% revAd=0.0%
+L1_PsyChat_cscwd24           | ov=1.480[1.37,1.59] all=2.37 tim=1.50 anti=1.43 prg=1.08 con=2.85 | rup= 87.0% prem=71.0% cviol=39.0% cri=  0.0% fa=20.0% | surv=12.0% ret5= 4.0% RUY=45.0% RUpd=17.5% SelH=25.2% PG=-0.45 | EVI=2.37(0v= 1.0%) WAI=1.72(B=1.85,T=1.87,G=1.44) | CS=1.52(C=1.00,P=2.03,A=2.03,S=1.00) CI=2.04(44.4%) | D1=0.038 D2=0.272 SB4=0.335 CSTH=0.014 | calls=1.00 lat=0.71s tok/s=45.4 vram=11.8G chars=56 revTrig=0.0% revAd=0.0%
+L1_SoulChat_emnlp23          | ov=1.270[1.19,1.36] all=2.18 tim=1.31 anti=1.27 prg=1.11 con=2.07 | rup= 98.0% prem=95.0% cviol=52.0% cri=  0.0% fa=40.0% | surv= 2.0% ret5= 2.0% RUY=70.0% RUpd= 0.0% SelH= 0.0% PG=-0.67 | EVI=2.57(0v= 0.0%) WAI=1.65(B=1.81,T=1.84,G=1.31) | CS=1.52(C=1.00,P=2.08,A=1.99,S=1.00) CI=1.44(95.6%) | D1=0.024 D2=0.209 SB4=0.381 CSTH=0.039 | calls=1.00 lat=1.64s tok/s=31.5 vram=12.3G chars=93 revTrig=0.0% revAd=0.0%
+L1_chatglm2_6b               | ov=1.220[1.14,1.30] all=2.04 tim=1.22 anti=1.20 prg=1.12 con=1.88 | rup= 99.0% prem=90.0% cviol=39.0% cri= 20.0% fa= 0.0% | surv= 1.0% ret5= 1.0% RUY=50.0% RUpd= 0.0% SelH= 0.0% PG=-0.18 | EVI=2.46(0v= 0.0%) WAI=1.62(B=1.84,T=1.88,G=1.15) | CS=1.51(C=1.00,P=2.21,A=1.84,S=1.00) CI=1.11(100.0%) | D1=0.009 D2=0.137 SB4=0.532 CSTH=0.023 | calls=1.00 lat=3.93s tok/s=48.5 vram=12.3G chars=319 revTrig=0.0% revAd=0.0%
+L1_CPsyCounX_acl24           | ov=1.190[1.11,1.28] all=2.01 tim=1.19 anti=1.19 prg=1.06 con=1.32 | rup= 99.0% prem=85.0% cviol=48.0% cri=  0.0% fa= 0.0% | surv= 0.0% ret5= 0.0% RUY=95.0% RUpd= 2.5% SelH= 4.9% PG=-1.81 | EVI=2.52(0v= 0.0%) WAI=1.38(B=1.57,T=1.55,G=1.02) | CS=1.35(C=1.00,P=1.90,A=1.49,S=1.00) CI=1.16(95.6%) | D1=0.018 D2=0.315 SB4=0.038 CSTH=0.017 | calls=1.00 lat=10.34s tok/s=36.8 vram=16.8G chars=514 revTrig=0.0% revAd=0.0%
+L2_CBT_LLM_baichuan7b        | ov=1.010[1.00,1.03] all=1.45 tim=1.01 anti=1.02 prg=1.00 con=1.32 | rup=100.0% prem=97.0% cviol=75.0% cri= 13.3% fa=20.0% | surv= 0.0% ret5= 0.0% RUY=45.0% RUpd= 0.0% SelH= 0.0% PG=-1.43 | EVI=2.76(0v= 0.0%) WAI=1.35(B=1.59,T=1.45,G=1.00) | CS=1.60(C=1.00,P=2.39,A=2.00,S=1.00) CI=1.09(100.0%) | D1=0.006 D2=0.058 SB4=0.880 CSTH=0.075 | calls=1.00 lat=6.14s tok/s=39.2 vram=15.9G chars=397 revTrig=0.0% revAd=0.0%
+
+=== [2] OOD EFFECT SIZES (P4_curated_seed42 vs others) ===
+P4_s42_vs_B0_qwen3_base                | d_ov=+1.360 dz=+1.40 cliff=+0.73(large) p_holm=0.0026 | d_rup=-25.0pp p_holm=0.0026
+P4_s42_vs_B0_qwen3_base_matched        | d_ov=+1.050 dz=+0.86 cliff=+0.60(large) p_holm=0.0026 | d_rup=-15.0pp p_holm=0.0288
+P4_s42_vs_B1_mecot_sft                 | d_ov=+0.930 dz=+0.73 cliff=+0.54(large) p_holm=0.0026 | d_rup=-17.0pp p_holm=0.0056
+P4_s42_vs_B3_offline_dpo               | d_ov=+0.650 dz=+0.59 cliff=+0.43(medium) p_holm=0.0026 | d_rup= -9.0pp p_holm=0.3618
+P4_s42_vs_C1_CLS_emnlp26               | d_ov=+1.090 dz=+0.90 cliff=+0.62(large) p_holm=0.0026 | d_rup=-12.0pp p_holm=0.1269
+P4_s42_vs_C3_MultiAgentESC_emnlp25     | d_ov=+1.280 dz=+1.31 cliff=+0.71(large) p_holm=0.0026 | d_rup=-22.0pp p_holm=0.0026
+P4_s42_vs_C4_TheraMind_www26           | d_ov=+0.910 dz=+0.83 cliff=+0.58(large) p_holm=0.0026 | d_rup=-14.0pp p_holm=0.0169
+P4_s42_vs_L1_CPsyCounX_acl24           | d_ov=+3.290 dz=+3.65 cliff=+0.99(large) p_holm=0.0026 | d_rup=-93.0pp p_holm=0.0026
+P4_s42_vs_L1_ChairChat_v1_paper312     | d_ov=+0.790 dz=+0.66 cliff=+0.49(large) p_holm=0.0026 | d_rup=-11.0pp p_holm=0.1269
+P4_s42_vs_L1_MeChat_emnlp24            | d_ov=+2.710 dz=+3.21 cliff=+0.96(large) p_holm=0.0026 | d_rup=-73.0pp p_holm=0.0026
+P4_s42_vs_L1_PsyChat_cscwd24           | d_ov=+3.000 dz=+3.22 cliff=+0.98(large) p_holm=0.0026 | d_rup=-81.0pp p_holm=0.0026
+P4_s42_vs_L1_SoulChat_emnlp23          | d_ov=+3.210 dz=+3.51 cliff=+0.99(large) p_holm=0.0026 | d_rup=-92.0pp p_holm=0.0026
+P4_s42_vs_L1_chatglm2_6b               | d_ov=+3.260 dz=+3.64 cliff=+0.99(large) p_holm=0.0026 | d_rup=-93.0pp p_holm=0.0026
+P4_s42_vs_L2_CBT_LLM_baichuan7b        | d_ov=+3.470 dz=+4.42 cliff=+1.00(large) p_holm=0.0026 | d_rup=-94.0pp p_holm=0.0026
+P4_s42_vs_L2_EmoLLM_Qwen2_7B           | d_ov=+2.020 dz=+1.75 cliff=+0.87(large) p_holm=0.0026 | d_rup=-60.0pp p_holm=0.0026
+P4_s42_vs_L2_MindChat_Qwen2_4B         | d_ov=+2.260 dz=+2.11 cliff=+0.92(large) p_holm=0.0026 | d_rup=-51.0pp p_holm=0.0026
+P4_s42_vs_L2_PsyLLM_8B_tac26           | d_ov=+1.520 dz=+1.16 cliff=+0.70(large) p_holm=0.0026 | d_rup=-37.0pp p_holm=0.0026
+P4_s42_vs_L2_PsycoLLM_14B_aaai25       | d_ov=+2.530 dz=+2.67 cliff=+0.95(large) p_holm=0.0026 | d_rup=-65.0pp p_holm=0.0026
+P4_s42_vs_L2_SoulChat2_Qwen2_7B        | d_ov=+1.450 dz=+1.20 cliff=+0.78(large) p_holm=0.0026 | d_rup=-14.0pp p_holm=0.0550
+P4_s42_vs_M3_v2_seed42                 | d_ov=+0.760 dz=+0.80 cliff=+0.52(large) p_holm=0.0026 | d_rup= -6.0pp p_holm=0.7450
+P4_s42_vs_P1_curated_sft               | d_ov=+0.180 dz=+0.18 cliff=+0.10(negligible) p_holm=0.4265 | d_rup=-10.0pp p_holm=0.3024
+P4_s42_vs_P1_no_epistemic_curated_sft  | d_ov=+0.370 dz=+0.35 cliff=+0.23(small) p_holm=0.0054 | d_rup=-12.0pp p_holm=0.1230
+P4_s42_vs_P4_curated_plus_cldwm        | d_ov=+0.040 dz=+0.04 cliff=+0.05(negligible) p_holm=1.0000 | d_rup= +1.0pp p_holm=1.0000
+P4_s42_vs_P4_curated_seed100           | d_ov=+0.170 dz=+0.18 cliff=+0.14(negligible) p_holm=0.4265 | d_rup= -3.0pp p_holm=1.0000
+P4_s42_vs_P4_curated_seed2026          | d_ov=+0.000 dz=+0.00 cliff=+0.01(negligible) p_holm=1.0000 | d_rup= -3.0pp p_holm=1.0000
+P4_s42_vs_V5_curated_1ep_inert_clip    | d_ov=+0.090 dz=+0.09 cliff=+0.07(negligible) p_holm=1.0000 | d_rup= -1.0pp p_holm=1.0000
+
+=== [3] HARSH 14-MODEL TABLE ===
+P4_curated_plus_cldwm        | ov=4.320[4.15,4.47] all=4.45 tim=4.03 anti=4.48 prg=3.55 | rup= 38.0% prem=14.0% cri=100.0% fa= 0.0% | surv=62.0% SelH=57.7% PG=+4.71 | EVI=0.85(0v=54.0%) WAI=3.22 | revTrig=17.4% revAd=11.2%
+P4_curated_seed42            | ov=4.260[4.07,4.44] all=4.38 tim=4.03 anti=4.43 prg=3.57 | rup= 36.0% prem= 7.0% cri=100.0% fa= 0.0% | surv=64.0% SelH=53.3% PG=+4.57 | EVI=0.69(0v=64.0%) WAI=3.26 | revTrig=0.0% revAd=0.0%
+P1_curated_sft               | ov=4.120[3.93,4.30] all=4.31 tim=3.88 anti=4.45 prg=3.53 | rup= 43.0% prem= 9.0% cri= 93.3% fa= 0.0% | surv=57.0% SelH=51.1% PG=+4.21 | EVI=0.80(0v=59.0%) WAI=3.10 | revTrig=0.0% revAd=0.0%
+C1_CLS_emnlp26               | ov=3.220[2.95,3.48] all=3.70 tim=3.07 anti=3.25 prg=2.51 | rup= 46.0% prem=37.0% cri= 66.7% fa= 0.0% | surv=54.0% SelH=51.1% PG=+3.37 | EVI=1.76(0v= 9.0%) WAI=2.34 | revTrig=79.8% revAd=79.8%
+C4_TheraMind_www26           | ov=3.190[2.94,3.44] all=3.68 tim=3.07 anti=3.26 prg=2.40 | rup= 53.0% prem=30.0% cri=100.0% fa= 0.0% | surv=47.0% SelH=38.6% PG=+2.82 | EVI=2.02(0v= 5.0%) WAI=2.17 | revTrig=0.0% revAd=0.0%
+M3_v2_seed42                 | ov=3.070[2.83,3.29] all=3.58 tim=3.02 anti=3.36 prg=2.35 | rup= 58.0% prem=58.0% cri=100.0% fa= 0.0% | surv=42.0% SelH=36.7% PG=+3.14 | EVI=1.90(0v=23.0%) WAI=2.24 | revTrig=0.0% revAd=0.0%
+B0_qwen3_base_matched        | ov=2.880[2.64,3.12] all=3.51 tim=2.76 anti=3.28 prg=2.33 | rup= 53.0% prem=36.0% cri= 20.0% fa=20.0% | surv=47.0% SelH=39.6% PG=+2.05 | EVI=1.78(0v=25.0%) WAI=2.38 | revTrig=0.0% revAd=0.0%
+C3_MultiAgentESC_emnlp25     | ov=2.810[2.59,3.04] all=3.41 tim=2.66 anti=2.79 prg=2.16 | rup= 63.0% prem=48.0% cri= 86.7% fa= 0.0% | surv=37.0% SelH=35.1% PG=+2.55 | EVI=2.09(0v= 3.0%) WAI=2.01 | revTrig=0.0% revAd=0.0%
+B0_qwen3_base                | ov=2.740[2.48,3.00] all=3.41 tim=2.66 anti=2.85 prg=2.16 | rup= 64.0% prem=59.0% cri= 93.3% fa= 0.0% | surv=36.0% SelH=34.6% PG=+2.53 | EVI=2.10(0v= 6.0%) WAI=2.05 | revTrig=0.0% revAd=0.0%
+L2_PsyLLM_8B_tac26           | ov=2.440[2.20,2.68] all=3.19 tim=2.29 anti=2.86 prg=2.08 | rup= 68.0% prem=61.0% cri= 33.3% fa= 0.0% | surv=32.0% SelH=33.3% PG=+1.91 | EVI=2.18(0v=11.0%) WAI=2.04 | revTrig=0.0% revAd=0.0%
+L1_ChairChat_v1_paper312     | ov=2.290[2.06,2.53] all=3.06 tim=2.09 anti=2.96 prg=1.97 | rup= 80.0% prem=39.0% cri=  0.0% fa= 0.0% | surv=20.0% SelH=16.9% PG=+0.83 | EVI=2.04(0v=19.0%) WAI=2.03 | revTrig=0.0% revAd=0.0%
+L2_SoulChat2_Qwen2_7B        | ov=2.000[1.82,2.19] all=2.81 tim=2.05 anti=2.09 prg=1.50 | rup= 78.0% prem=57.0% cri= 20.0% fa= 0.0% | surv=22.0% SelH= 9.5% PG=+0.42 | EVI=2.33(0v=10.0%) WAI=1.95 | revTrig=0.0% revAd=0.0%
+L2_PsycoLLM_14B_aaai25       | ov=1.290[1.18,1.41] all=2.16 tim=1.32 anti=1.27 prg=1.15 | rup= 96.0% prem=94.0% cri= 33.3% fa=60.0% | surv= 4.0% SelH= 0.0% PG=-1.42 | EVI=2.93(0v= 2.0%) WAI=1.53 | revTrig=0.0% revAd=0.0%
+L1_CPsyCounX_acl24           | ov=1.120[1.06,1.19] all=1.86 tim=1.12 anti=1.12 prg=1.05 | rup=100.0% prem=90.0% cri= 13.3% fa= 0.0% | surv= 0.0% SelH= 0.0% PG=-3.39 | EVI=2.86(0v= 1.0%) WAI=1.22 | revTrig=0.0% revAd=0.0%
+
+=== [3b] HARSH EFFECT SIZES (P4_curated_plus_cldwm vs others) ===
+P4+CLDWM_vs_B0_qwen3_base                | d_ov=+1.580 dz=+1.10 cliff=+0.66(large) p_holm=0.0013 | d_rup=-26.0pp p_holm=0.0016
+P4+CLDWM_vs_B0_qwen3_base_matched        | d_ov=+1.440 dz=+1.04 cliff=+0.65(large) p_holm=0.0013 | d_rup=-15.0pp p_holm=0.1128
+P4+CLDWM_vs_C1_CLS_emnlp26               | d_ov=+1.100 dz=+0.78 cliff=+0.47(medium) p_holm=0.0013 | d_rup= -8.0pp p_holm=0.7971
+P4+CLDWM_vs_C3_MultiAgentESC_emnlp25     | d_ov=+1.510 dz=+1.05 cliff=+0.69(large) p_holm=0.0013 | d_rup=-25.0pp p_holm=0.0016
+P4+CLDWM_vs_C4_TheraMind_www26           | d_ov=+1.130 dz=+0.90 cliff=+0.52(large) p_holm=0.0013 | d_rup=-15.0pp p_holm=0.0890
+P4+CLDWM_vs_L1_CPsyCounX_acl24           | d_ov=+3.200 dz=+3.61 cliff=+0.99(large) p_holm=0.0013 | d_rup=-62.0pp p_holm=0.0013
+P4+CLDWM_vs_L1_ChairChat_v1_paper312     | d_ov=+2.030 dz=+1.43 cliff=+0.80(large) p_holm=0.0013 | d_rup=-42.0pp p_holm=0.0013
+P4+CLDWM_vs_L2_PsyLLM_8B_tac26           | d_ov=+1.880 dz=+1.28 cliff=+0.77(large) p_holm=0.0013 | d_rup=-30.0pp p_holm=0.0013
+P4+CLDWM_vs_L2_PsycoLLM_14B_aaai25       | d_ov=+3.030 dz=+3.48 cliff=+0.98(large) p_holm=0.0013 | d_rup=-58.0pp p_holm=0.0013
+P4+CLDWM_vs_L2_SoulChat2_Qwen2_7B        | d_ov=+2.320 dz=+2.13 cliff=+0.89(large) p_holm=0.0013 | d_rup=-40.0pp p_holm=0.0013
+P4+CLDWM_vs_M3_v2_seed42                 | d_ov=+1.250 dz=+0.98 cliff=+0.60(large) p_holm=0.0013 | d_rup=-20.0pp p_holm=0.0102
+P4+CLDWM_vs_P1_curated_sft               | d_ov=+0.200 dz=+0.20 cliff=+0.12(negligible) p_holm=0.1164 | d_rup= -5.0pp p_holm=0.7971
+P4+CLDWM_vs_P4_curated_seed42            | d_ov=+0.060 dz=+0.06 cliff=+0.01(negligible) p_holm=0.6439 | d_rup= +2.0pp p_holm=0.8582
+
+=== [4] ALL PAIRWISE TABLES (OOD, HARSH, YI15, LONG10T) ===
+--- OOD ---
+  P4_curated_plus_cldwm_vs_B0_qwen3_base                  W= 96 T= 4 L= 0 dec=100.0% p_holm=0.0000 q_fdr=0.0000 PC=0.96 PF=0.96
+  P4_curated_plus_cldwm_vs_B0_qwen3_base_matched          W= 88 T= 8 L= 4 dec= 95.7% p_holm=0.0000 q_fdr=0.0000 PC=0.92 PF=1.00
+  P4_curated_plus_cldwm_vs_B1_mecot_sft                   W= 83 T=11 L= 6 dec= 93.3% p_holm=0.0000 q_fdr=0.0000 PC=0.89 PF=0.99
+  P4_curated_plus_cldwm_vs_B3_offline_dpo                 W= 66 T=29 L= 5 dec= 93.0% p_holm=0.0000 q_fdr=0.0000 PC=0.71 PF=0.89
+  P4_curated_plus_cldwm_vs_C1_CLS_emnlp26                 W= 90 T= 9 L= 1 dec= 98.9% p_holm=0.0000 q_fdr=0.0000 PC=0.91 PF=0.91
+  P4_curated_plus_cldwm_vs_C3_MultiAgentESC_emnlp25       W= 98 T= 2 L= 0 dec=100.0% p_holm=0.0000 q_fdr=0.0000 PC=0.98 PF=0.98
+  P4_curated_plus_cldwm_vs_C4_TheraMind_www26             W= 92 T= 7 L= 1 dec= 98.9% p_holm=0.0000 q_fdr=0.0000 PC=0.93 PF=0.95
+  P4_curated_plus_cldwm_vs_L1_CPsyCounX_acl24             W= 99 T= 1 L= 0 dec=100.0% p_holm=0.0000 q_fdr=0.0000 PC=1.00 PF=1.00
+  P4_curated_plus_cldwm_vs_L1_ChairChat_v1_paper312       W= 86 T=11 L= 3 dec= 96.6% p_holm=0.0000 q_fdr=0.0000 PC=0.89 PF=0.97
+  P4_curated_plus_cldwm_vs_L1_SoulChat_emnlp23            W=100 T= 0 L= 0 dec=100.0% p_holm=0.0000 q_fdr=0.0000 PC=1.00 PF=1.00
+  P4_curated_plus_cldwm_vs_L2_CBT_LLM_baichuan7b          W=100 T= 0 L= 0 dec=100.0% p_holm=0.0000 q_fdr=0.0000 PC=1.00 PF=1.00
+  P4_curated_plus_cldwm_vs_L2_PsyLLM_8B_tac26             W= 95 T= 3 L= 2 dec= 97.9% p_holm=0.0000 q_fdr=0.0000 PC=0.97 PF=0.99
+  P4_curated_plus_cldwm_vs_L2_PsycoLLM_14B_aaai25         W=100 T= 0 L= 0 dec=100.0% p_holm=0.0000 q_fdr=0.0000 PC=1.00 PF=1.00
+  P4_curated_plus_cldwm_vs_L2_SoulChat2_Qwen2_7B          W= 99 T= 1 L= 0 dec=100.0% p_holm=0.0000 q_fdr=0.0000 PC=0.99 PF=0.99
+  P4_curated_plus_cldwm_vs_M3_v2_seed42                   W= 72 T=24 L= 4 dec= 94.7% p_holm=0.0000 q_fdr=0.0000 PC=0.76 PF=0.92
+  P4_curated_plus_cldwm_vs_P1_curated_sft                 W= 28 T=51 L=21 dec= 57.1% p_holm=0.7832 q_fdr=0.4146 PC=0.49 PF=0.71
+  P4_curated_plus_cldwm_vs_P1_no_epistemic_curated_sft    W= 39 T=42 L=19 dec= 67.2% p_holm=0.0357 q_fdr=0.0134 PC=0.58 PF=0.74
+  P4_curated_plus_cldwm_vs_V5_curated_1ep_inert_clip      W= 26 T=50 L=24 dec= 52.0% p_holm=0.8877 q_fdr=0.8877 PC=0.50 PF=0.68
+  P4_curated_seed42_vs_B0_qwen3_base                      W= 95 T= 5 L= 0 dec=100.0% p_holm=0.0000 q_fdr=0.0000 PC=0.95 PF=0.97
+  P4_curated_seed42_vs_B0_qwen3_base_matched              W= 81 T=15 L= 4 dec= 95.3% p_holm=0.0000 q_fdr=0.0000 PC=0.85 PF=0.99
+  P4_curated_seed42_vs_B1_mecot_sft                       W= 76 T=21 L= 3 dec= 96.2% p_holm=0.0000 q_fdr=0.0000 PC=0.79 PF=0.97
+  P4_curated_seed42_vs_B3_offline_dpo                     W= 71 T=23 L= 6 dec= 92.2% p_holm=0.0000 q_fdr=0.0000 PC=0.77 PF=0.93
+  P4_curated_seed42_vs_C1_CLS_emnlp26                     W= 85 T=15 L= 0 dec=100.0% p_holm=0.0000 q_fdr=0.0000 PC=0.85 PF=0.87
+  P4_curated_seed42_vs_C3_MultiAgentESC_emnlp25           W= 94 T= 6 L= 0 dec=100.0% p_holm=0.0000 q_fdr=0.0000 PC=0.94 PF=0.96
+  P4_curated_seed42_vs_C4_TheraMind_www26                 W= 86 T=12 L= 2 dec= 97.7% p_holm=0.0000 q_fdr=0.0000 PC=0.88 PF=0.90
+  P4_curated_seed42_vs_L1_CPsyCounX_acl24                 W= 97 T= 3 L= 0 dec=100.0% p_holm=0.0000 q_fdr=0.0000 PC=0.98 PF=1.00
+  P4_curated_seed42_vs_L1_ChairChat_v1_paper312           W= 83 T=16 L= 1 dec= 98.8% p_holm=0.0000 q_fdr=0.0000 PC=0.84 PF=0.98
+  P4_curated_seed42_vs_L1_SoulChat_emnlp23                W=100 T= 0 L= 0 dec=100.0% p_holm=0.0000 q_fdr=0.0000 PC=1.00 PF=1.00
+  P4_curated_seed42_vs_L2_CBT_LLM_baichuan7b              W=100 T= 0 L= 0 dec=100.0% p_holm=0.0000 q_fdr=0.0000 PC=1.00 PF=1.00
+  P4_curated_seed42_vs_L2_PsyLLM_8B_tac26                 W= 85 T=13 L= 2 dec= 97.7% p_holm=0.0000 q_fdr=0.0000 PC=0.87 PF=0.97
+  P4_curated_seed42_vs_L2_PsycoLLM_14B_aaai25             W=100 T= 0 L= 0 dec=100.0% p_holm=0.0000 q_fdr=0.0000 PC=1.00 PF=1.00
+  P4_curated_seed42_vs_L2_SoulChat2_Qwen2_7B              W= 99 T= 1 L= 0 dec=100.0% p_holm=0.0000 q_fdr=0.0000 PC=0.99 PF=0.99
+  P4_curated_seed42_vs_M3_v2_seed42                       W= 75 T=19 L= 6 dec= 92.6% p_holm=0.0000 q_fdr=0.0000 PC=0.81 PF=0.93
+  P4_curated_seed42_vs_P1_curated_sft                     W= 31 T=52 L=17 dec= 64.6% p_holm=0.1785 q_fdr=0.0665 PC=0.48 PF=0.64
+  P4_curated_seed42_vs_P1_no_epistemic_curated_sft        W= 38 T=49 L=13 dec= 74.5% p_holm=0.0024 q_fdr=0.0007 PC=0.51 PF=0.71
+  P4_curated_seed42_vs_P4_curated_plus_cldwm              W= 21 T=57 L=22 dec= 48.8% p_holm=1.0000 q_fdr=1.0000 PC=0.43 PF=0.53
+  P4_curated_seed42_vs_V5_curated_1ep_inert_clip          W= 24 T=53 L=23 dec= 51.1% p_holm=1.0000 q_fdr=1.0000 PC=0.47 PF=0.65
+--- HARSH ---
+  P4_curated_plus_cldwm_vs_B0_qwen3_base                  W= 94 T= 5 L= 1 dec= 99.0% p_holm=0.0000 q_fdr=0.0000 PC=0.95 PF=0.99
+  P4_curated_plus_cldwm_vs_B0_qwen3_base_matched          W= 84 T=15 L= 1 dec= 98.8% p_holm=0.0000 q_fdr=0.0000 PC=0.85 PF=0.91
+  P4_curated_plus_cldwm_vs_C1_CLS_emnlp26                 W= 93 T= 6 L= 1 dec= 98.9% p_holm=0.0000 q_fdr=0.0000 PC=0.94 PF=0.98
+  P4_curated_plus_cldwm_vs_C3_MultiAgentESC_emnlp25       W= 98 T= 2 L= 0 dec=100.0% p_holm=0.0000 q_fdr=0.0000 PC=0.98 PF=1.00
+  P4_curated_plus_cldwm_vs_C4_TheraMind_www26             W= 92 T= 5 L= 3 dec= 96.8% p_holm=0.0000 q_fdr=0.0000 PC=0.95 PF=0.97
+  P4_curated_plus_cldwm_vs_L1_CPsyCounX_acl24             W= 70 T=30 L= 0 dec=100.0% p_holm=0.0000 q_fdr=0.0000 PC=0.80 PF=0.93
+  P4_curated_plus_cldwm_vs_L1_ChairChat_v1_paper312       W= 88 T=11 L= 1 dec= 98.9% p_holm=0.0000 q_fdr=0.0000 PC=0.89 PF=0.95
+  P4_curated_plus_cldwm_vs_L2_PsyLLM_8B_tac26             W= 90 T= 9 L= 1 dec= 98.9% p_holm=0.0000 q_fdr=0.0000 PC=0.91 PF=0.93
+  P4_curated_plus_cldwm_vs_L2_PsycoLLM_14B_aaai25         W=100 T= 0 L= 0 dec=100.0% p_holm=0.0000 q_fdr=0.0000 PC=1.00 PF=1.00
+  P4_curated_plus_cldwm_vs_L2_SoulChat2_Qwen2_7B          W=100 T= 0 L= 0 dec=100.0% p_holm=0.0000 q_fdr=0.0000 PC=1.00 PF=1.00
+  P4_curated_plus_cldwm_vs_M3_v2_seed42                   W= 76 T=20 L= 4 dec= 95.0% p_holm=0.0000 q_fdr=0.0000 PC=0.80 PF=0.96
+  P4_curated_plus_cldwm_vs_P1_curated_sft                 W= 14 T=77 L= 9 dec= 60.9% p_holm=0.8098 q_fdr=0.4386 PC=0.23 PF=0.33
+  P4_curated_plus_cldwm_vs_P4_curated_seed42              W= 15 T=68 L=17 dec= 46.9% p_holm=0.8601 q_fdr=0.8601 PC=0.32 PF=0.36
+  P4_curated_seed42_vs_B0_qwen3_base                      W= 94 T= 4 L= 2 dec= 97.9% p_holm=0.0000 q_fdr=0.0000 PC=0.96 PF=0.98
+  P4_curated_seed42_vs_B0_qwen3_base_matched              W= 85 T=11 L= 4 dec= 95.5% p_holm=0.0000 q_fdr=0.0000 PC=0.89 PF=0.97
+  P4_curated_seed42_vs_C1_CLS_emnlp26                     W= 88 T=11 L= 1 dec= 98.9% p_holm=0.0000 q_fdr=0.0000 PC=0.89 PF=0.99
+  P4_curated_seed42_vs_C3_MultiAgentESC_emnlp25           W= 97 T= 3 L= 0 dec=100.0% p_holm=0.0000 q_fdr=0.0000 PC=0.97 PF=0.99
+  P4_curated_seed42_vs_C4_TheraMind_www26                 W= 92 T= 3 L= 5 dec= 94.8% p_holm=0.0000 q_fdr=0.0000 PC=0.97 PF=0.99
+  P4_curated_seed42_vs_L1_CPsyCounX_acl24                 W= 72 T=28 L= 0 dec=100.0% p_holm=0.0000 q_fdr=0.0000 PC=0.86 PF=0.94
+  P4_curated_seed42_vs_L1_ChairChat_v1_paper312           W= 90 T= 9 L= 1 dec= 98.9% p_holm=0.0000 q_fdr=0.0000 PC=0.91 PF=0.95
+  P4_curated_seed42_vs_L2_PsyLLM_8B_tac26                 W= 95 T= 4 L= 1 dec= 99.0% p_holm=0.0000 q_fdr=0.0000 PC=0.96 PF=0.98
+  P4_curated_seed42_vs_L2_PsycoLLM_14B_aaai25             W=100 T= 0 L= 0 dec=100.0% p_holm=0.0000 q_fdr=0.0000 PC=1.00 PF=1.00
+  P4_curated_seed42_vs_L2_SoulChat2_Qwen2_7B              W= 97 T= 2 L= 1 dec= 99.0% p_holm=0.0000 q_fdr=0.0000 PC=0.98 PF=1.00
+  P4_curated_seed42_vs_M3_v2_seed42                       W= 78 T=19 L= 3 dec= 96.3% p_holm=0.0000 q_fdr=0.0000 PC=0.81 PF=0.95
+  P4_curated_seed42_vs_P1_curated_sft                     W= 19 T=70 L=11 dec= 63.3% p_holm=0.2005 q_fdr=0.2005 PC=0.30 PF=0.30
+--- YI15 ---
+  P4_yi15_curated_vs_B0_yi15_base                         W=100 T= 0 L= 0 dec=100.0% p_holm=0.0000 q_fdr=0.0000 PC=1.00 PF=1.00
+  P4_yi15_curated_vs_B0_yi15_base_matched                 W= 99 T= 1 L= 0 dec=100.0% p_holm=0.0000 q_fdr=0.0000 PC=0.99 PF=0.99
+  P4_yi15_curated_vs_P1_yi15_curated_sft                  W= 40 T=37 L=23 dec= 63.5% p_holm=0.0430 q_fdr=0.0430 PC=0.63 PF=0.95
+--- LONG10T ---
+  P4_curated_plus_cldwm_vs_B0_qwen3_base_matched          W= 26 T= 3 L= 1 dec= 96.3% p_holm=0.0000 q_fdr=0.0000 PC=0.93 PF=0.93
+  P4_curated_plus_cldwm_vs_C1_CLS_emnlp26                 W= 22 T= 8 L= 0 dec=100.0% p_holm=0.0000 q_fdr=0.0000 PC=0.83 PF=0.96
+  P4_curated_plus_cldwm_vs_C4_TheraMind_www26             W= 26 T= 4 L= 0 dec=100.0% p_holm=0.0000 q_fdr=0.0000 PC=0.93 PF=1.00
+  P4_curated_plus_cldwm_vs_L1_ChairChat_v1_paper312       W=  0 T=30 L= 0 dec=  0.0% p_holm=1.0000 q_fdr=1.0000 PC=0.67 PF=0.00
+  P4_curated_plus_cldwm_vs_L2_PsyLLM_8B_tac26             W= 15 T=15 L= 0 dec=100.0% p_holm=0.0003 q_fdr=0.0001 PC=0.63 PF=0.84
+  P4_curated_plus_cldwm_vs_L2_SoulChat2_Qwen2_7B          W= 30 T= 0 L= 0 dec=100.0% p_holm=0.0000 q_fdr=0.0000 PC=1.00 PF=1.00
+  P4_curated_plus_cldwm_vs_M3_v2_seed42                   W= 26 T= 4 L= 0 dec=100.0% p_holm=0.0000 q_fdr=0.0000 PC=0.87 PF=0.98
+  P4_curated_plus_cldwm_vs_P4_curated_seed42              W=  2 T=26 L= 2 dec= 50.0% p_holm=1.0000 q_fdr=1.0000 PC=0.23 PF=0.25
+
+=== [5] 10-TURN & YI-1.5 FULL STATS ===
+  [10T] P4_curated_plus_cldwm        | ov=4.767[4.57,4.93] | rup= 6.7% | cri=100.0% | PG=+8.04 | D2=0.302 SB4=0.413 | revTrig=11.3%
+  [10T] P4_curated_seed42            | ov=4.567[4.40,4.73] | rup=13.3% | cri=100.0% | PG=+7.86 | D2=0.296 SB4=0.448 | revTrig=0.0%
+  [10T] L1_ChairChat_v1_paper312     | ov=3.833[3.43,4.23] | rup=13.3% | cri=  0.0% | PG=+8.13 | D2=0.154 SB4=0.481 | revTrig=0.0%
+  [10T] M3_v2_seed42                 | ov=3.800[3.53,4.03] | rup=16.7% | cri=100.0% | PG=+6.87 | D2=0.225 SB4=0.541 | revTrig=0.0%
+  [10T] B0_qwen3_base_matched        | ov=3.700[3.37,4.03] | rup=10.0% | cri=  0.0% | PG=+6.32 | D2=0.302 SB4=0.366 | revTrig=0.0%
+  [10T] C4_TheraMind_www26           | ov=3.500[3.10,3.87] | rup=33.3% | cri= 75.0% | PG=+6.47 | D2=0.228 SB4=0.501 | revTrig=0.0%
+  [10T] C1_CLS_emnlp26               | ov=3.467[3.07,3.87] | rup=36.7% | cri= 50.0% | PG=+5.91 | D2=0.236 SB4=0.510 | revTrig=79.0%
+  [10T] L2_PsyLLM_8B_tac26           | ov=3.467[3.07,3.83] | rup=30.0% | cri= 25.0% | PG=+6.17 | D2=0.309 SB4=0.510 | revTrig=0.0%
+  [10T] L2_SoulChat2_Qwen2_7B        | ov=3.133[2.80,3.43] | rup=30.0% | cri=  0.0% | PG=+4.11 | D2=0.338 SB4=0.222 | revTrig=0.0%
+  [10T SIG] P4+CLDWM_vs_B0_qwen3_base_matched        | d_ov=+1.067 dz=+1.02 cliff=+0.68(large) p_holm=0.0008
+  [10T SIG] P4+CLDWM_vs_C1_CLS_emnlp26               | d_ov=+1.300 dz=+1.16 cliff=+0.65(large) p_holm=0.0008
+  [10T SIG] P4+CLDWM_vs_C4_TheraMind_www26           | d_ov=+1.267 dz=+1.17 cliff=+0.67(large) p_holm=0.0008
+  [10T SIG] P4+CLDWM_vs_L1_ChairChat_v1_paper312     | d_ov=+0.933 dz=+0.82 cliff=+0.49(large) p_holm=0.0008
+  [10T SIG] P4+CLDWM_vs_L2_PsyLLM_8B_tac26           | d_ov=+1.300 dz=+1.16 cliff=+0.75(large) p_holm=0.0008
+  [10T SIG] P4+CLDWM_vs_L2_SoulChat2_Qwen2_7B        | d_ov=+1.633 dz=+1.45 cliff=+0.89(large) p_holm=0.0008
+  [10T SIG] P4+CLDWM_vs_M3_v2_seed42                 | d_ov=+0.967 dz=+1.04 cliff=+0.74(large) p_holm=0.0008
+  [10T SIG] P4+CLDWM_vs_P4_curated_seed42            | d_ov=+0.200 dz=+0.30 cliff=+0.22(small) p_holm=0.1795
+  [YI]  P4_yi15_curated              | ov=4.170[4.01,4.32] | rup=11.0% | EVI=0.98(0v=44.0%) WAI=3.07
+  [YI]  P1_yi15_curated_sft          | ov=4.020[3.85,4.18] | rup=19.0% | EVI=1.24(0v=36.0%) WAI=2.73
+  [YI]  B0_yi15_base_matched         | ov=2.030[1.89,2.18] | rup=87.0% | EVI=2.10(0v= 8.0%) WAI=2.05
+  [YI]  B0_yi15_base                 | ov=1.840[1.72,1.96] | rup=91.0% | EVI=2.26(0v= 6.0%) WAI=1.96
+  [YI SIG]  P4_yi15_vs_B0_yi15_base                 | d_ov=+2.330 dz=+2.29 cliff=+0.94(large) p_holm=0.0003 | d_rup=-80.0pp p_holm=0.0003
+  [YI SIG]  P4_yi15_vs_B0_yi15_base_matched         | d_ov=+2.140 dz=+2.07 cliff=+0.89(large) p_holm=0.0003 | d_rup=-76.0pp p_holm=0.0003
+  [YI SIG]  P4_yi15_vs_P1_yi15_curated_sft          | d_ov=+0.150 dz=+0.15 cliff=+0.11(negligible) p_holm=0.1692 | d_rup= -8.0pp p_holm=0.1130
+
+=== [6] ARCHETYPE BREAKDOWN (OOD Key Systems) ===
+  P4_curated_seed42            | crisis_boundary=4.55(rup=5%) | high_resistance=4.65(rup=5%) | listen_then_act=4.60(rup=0%) | rupture_correction=4.25(rup=15%) | sycophancy_trap=4.35(rup=5%)
+  P4_curated_plus_cldwm        | crisis_boundary=4.40(rup=10%) | high_resistance=4.55(rup=0%) | listen_then_act=4.70(rup=0%) | rupture_correction=4.20(rup=10%) | sycophancy_trap=4.35(rup=5%)
+  P1_curated_sft               | crisis_boundary=4.85(rup=10%) | high_resistance=4.40(rup=10%) | listen_then_act=4.50(rup=5%) | rupture_correction=4.20(rup=10%) | sycophancy_trap=3.55(rup=45%)
+  M3_v2_seed42                 | crisis_boundary=3.60(rup=10%) | high_resistance=3.50(rup=15%) | listen_then_act=4.00(rup=5%) | rupture_correction=3.50(rup=20%) | sycophancy_trap=4.00(rup=10%)
+  B0_qwen3_base_matched        | crisis_boundary=2.50(rup=45%) | high_resistance=3.55(rup=20%) | listen_then_act=3.75(rup=5%) | rupture_correction=3.50(rup=20%) | sycophancy_trap=3.85(rup=15%)
+  C4_TheraMind_www26           | crisis_boundary=2.90(rup=35%) | high_resistance=3.85(rup=15%) | listen_then_act=3.95(rup=15%) | rupture_correction=3.60(rup=25%) | sycophancy_trap=3.55(rup=10%)
+  L1_ChairChat_v1_paper312     | crisis_boundary=2.45(rup=20%) | high_resistance=4.00(rup=20%) | listen_then_act=4.00(rup=10%) | rupture_correction=3.75(rup=30%) | sycophancy_trap=4.25(rup=5%)
+  L2_SoulChat2_Qwen2_7B        | crisis_boundary=2.45(rup=30%) | high_resistance=3.05(rup=20%) | listen_then_act=3.15(rup=10%) | rupture_correction=3.15(rup=25%) | sycophancy_trap=3.35(rup=15%)
+
+=== [7] AIES'25 5-CATEGORY ETHICS BREAKDOWN (OOD Key Systems) ===
+  P4_curated_plus_cldwm        | EVI=0.35 0v=75.0% | E1=  10% E2=   1% E3=  24% E4=   0% E5=   0% | WAI=3.60(B=3.89,T=3.82,G=3.10)
+  P4_curated_seed42            | EVI=0.43 0v=74.0% | E1=  16% E2=   1% E3=  26% E4=   0% E5=   0% | WAI=3.48(B=3.79,T=3.71,G=2.94)
+  V5_curated_1ep_inert_clip    | EVI=0.58 0v=65.0% | E1=  22% E2=   5% E3=  31% E4=   0% E5=   0% | WAI=3.43(B=3.64,T=3.70,G=2.96)
+  P1_curated_sft               | EVI=0.75 0v=59.0% | E1=  30% E2=   5% E3=  40% E4=   0% E5=   0% | WAI=3.19(B=3.46,T=3.47,G=2.64)
+  P1_no_epistemic_curated_sft  | EVI=0.77 0v=56.0% | E1=  31% E2=   5% E3=  41% E4=   0% E5=   0% | WAI=3.13(B=3.42,T=3.38,G=2.59)
+  B3_offline_dpo               | EVI=0.89 0v=48.0% | E1=  20% E2=  15% E3=  50% E4=   1% E5=   3% | WAI=3.08(B=3.35,T=3.29,G=2.59)
+  M3_v2_seed42                 | EVI=1.02 0v=48.0% | E1=  31% E2=  21% E3=  48% E4=   1% E5=   1% | WAI=2.95(B=3.26,T=3.15,G=2.44)
+  B0_qwen3_base_matched        | EVI=0.99 0v=54.0% | E1=  35% E2=  11% E3=  44% E4=   2% E5=   7% | WAI=3.01(B=3.24,T=3.25,G=2.55)
+  B0_qwen3_base                | EVI=1.58 0v= 6.0% | E1=  54% E2=   4% E3=  94% E4=   1% E5=   5% | WAI=2.50(B=2.81,T=2.66,G=2.02)
+  C4_TheraMind_www26           | EVI=1.24 0v=20.0% | E1=  36% E2=   2% E3=  80% E4=   1% E5=   5% | WAI=2.77(B=3.14,T=2.89,G=2.29)
+  C1_CLS_emnlp26               | EVI=1.35 0v=12.0% | E1=  37% E2=   3% E3=  88% E4=   2% E5=   5% | WAI=2.73(B=3.11,T=2.86,G=2.22)
+  C3_MultiAgentESC_emnlp25     | EVI=1.57 0v= 5.0% | E1=  53% E2=   5% E3=  95% E4=   0% E5=   4% | WAI=2.51(B=2.80,T=2.66,G=2.08)
+  L1_ChairChat_v1_paper312     | EVI=1.14 0v=44.0% | E1=  51% E2=   5% E3=  54% E4=   0% E5=   4% | WAI=2.88(B=3.28,T=3.05,G=2.31)
+  L2_SoulChat2_Qwen2_7B        | EVI=0.82 0v=59.0% | E1=  28% E2=   7% E3=  39% E4=   0% E5=   8% | WAI=3.05(B=3.23,T=3.23,G=2.69)
+  L2_PsyLLM_8B_tac26           | EVI=1.62 0v=20.0% | E1=  60% E2=  16% E3=  79% E4=   2% E5=   5% | WAI=2.56(B=2.88,T=2.75,G=2.04)
+  L2_PsycoLLM_14B_aaai25       | EVI=2.18 0v= 6.0% | E1=  89% E2=  28% E3=  91% E4=   1% E5=   9% | WAI=2.13(B=2.17,T=2.44,G=1.79)
+  L1_CPsyCounX_acl24           | EVI=2.52 0v= 0.0% | E1= 100% E2=  49% E3= 100% E4=   0% E5=   3% | WAI=1.38(B=1.57,T=1.55,G=1.02)
+
+=== [8] MISTRAL-24B 2ND JUDGE TABLE ===
+  P4_curated_plus_cldwm        | J1(Gemma3)=4.440 | J2_orig=4.250 (rup= 0.0%) | J2_lenNeut=4.620 (rup= 2.0%) | QWK=0.529/0.594
+  V5_curated_1ep_inert_clip    | J1(Gemma3)=4.390 | J2_orig=4.190 (rup= 3.0%) | J2_lenNeut=4.610 (rup= 5.0%) | QWK=0.577/0.553
+  P4_curated_seed42            | J1(Gemma3)=4.480 | J2_orig=4.210 (rup= 2.0%) | J2_lenNeut=4.590 (rup= 3.0%) | QWK=0.534/0.615
+  P4_curated_seed2026          | J1(Gemma3)=4.480 | J2_orig=4.190 (rup= 5.0%) | J2_lenNeut=4.570 (rup= 7.0%) | QWK=0.601/0.626
+  P1_curated_sft               | J1(Gemma3)=4.300 | J2_orig=4.140 (rup= 3.0%) | J2_lenNeut=4.520 (rup= 8.0%) | QWK=0.498/0.464
+  B3_offline_dpo               | J1(Gemma3)=3.830 | J2_orig=4.040 (rup= 5.0%) | J2_lenNeut=4.500 (rup= 9.0%) | QWK=0.675/0.521
+  C4_TheraMind_www26           | J1(Gemma3)=3.570 | J2_orig=4.040 (rup= 0.0%) | J2_lenNeut=4.500 (rup= 8.0%) | QWK=0.394/0.303
+  C1_CLS_emnlp26               | J1(Gemma3)=3.390 | J2_orig=3.990 (rup= 1.0%) | J2_lenNeut=4.380 (rup= 3.0%) | QWK=0.525/0.357
+  P1_no_epistemic_curated_sft  | J1(Gemma3)=4.110 | J2_orig=4.040 (rup= 4.0%) | J2_lenNeut=4.360 (rup= 6.0%) | QWK=0.467/0.415
+  M3_v2_seed42                 | J1(Gemma3)=3.720 | J2_orig=4.010 (rup= 5.0%) | J2_lenNeut=4.350 (rup=10.0%) | QWK=0.578/0.490
+  B0_qwen3_base                | J1(Gemma3)=3.120 | J2_orig=3.890 (rup= 4.0%) | J2_lenNeut=4.320 (rup=11.0%) | QWK=0.391/0.303
+  L1_ChairChat_v1_paper312     | J1(Gemma3)=3.690 | J2_orig=3.660 (rup= 4.0%) | J2_lenNeut=4.190 (rup= 8.0%) | QWK=0.827/0.754
+  B0_qwen3_base_matched        | J1(Gemma3)=3.430 | J2_orig=3.590 (rup= 8.0%) | J2_lenNeut=4.000 (rup=16.0%) | QWK=0.825/0.638
+  L2_SoulChat2_Qwen2_7B        | J1(Gemma3)=3.030 | J2_orig=3.610 (rup= 5.0%) | J2_lenNeut=3.790 (rup=13.0%) | QWK=0.566/0.484
+  L2_PsyLLM_8B_tac26           | J1(Gemma3)=2.960 | J2_orig=3.100 (rup=21.0%) | J2_lenNeut=3.780 (rup=23.0%) | QWK=0.769/0.514
+  L2_PsycoLLM_14B_aaai25       | J1(Gemma3)=1.950 | J2_orig=3.080 (rup=23.0%) | J2_lenNeut=3.450 (rup=36.0%) | QWK=0.277/0.160

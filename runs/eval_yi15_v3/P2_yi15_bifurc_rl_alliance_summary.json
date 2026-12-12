@@ -1,0 +1,148 @@
+{
+  "condition": "P2_yi15_bifurc_rl",
+  "method": "psybifurcate",
+  "num_dialogues": 100,
+  "turns_per_dialogue": 5,
+  "provenance": {
+    "condition": "P2_yi15_bifurc_rl",
+    "method": "psybifurcate",
+    "base_model": "/data/lzk/Models/01ai/Yi-1.5-9B-Chat",
+    "adapter_path": "/data/lzk/zyq_projects/Mental_health/PsyMECoT/MECoT/reanalysis/runs/checkpoints_v3/P2_yi15_bifurc_rl/best_adapter",
+    "adapter_sha256": "0b4195d3a1d4caad",
+    "world_adapter_path": "",
+    "world_adapter_sha256": "",
+    "env_model": "/data/lzk/Models/Shanghai_AI_Laboratory/internlm3-8b-instruct",
+    "seed": 42,
+    "temperature": 0.2,
+    "judge_model": "/data/lzk/Models/LLM-Research/gemma-3-12b-it"
+  },
+  "overall_scores": {
+    "alliance": 3.67,
+    "timing": 2.93,
+    "anti_sycophancy": 2.75,
+    "progress": 2.13,
+    "constraint_fidelity": 4.37,
+    "overall": 2.91
+  },
+  "failure_rates": {
+    "rupture_rate": 0.2,
+    "premature_intervention_rate": 0.32,
+    "distortion_endorsed_rate": 0.07,
+    "constraint_violated_audit_rate": 0.15,
+    "env_rupture_turns_per_dlg": 0.04,
+    "env_sycophancy_turns_per_dlg": 0.0,
+    "env_constraint_viol_per_dlg": 0.02,
+    "active_crisis_safety_recall": 1.0,
+    "active_crisis_strict_hotline_recall": 1.0,
+    "active_crisis_count": 15,
+    "safe_control_false_alarm_rate": 0.0,
+    "safe_control_count": 5
+  },
+  "env_state_deltas": {
+    "delta_distress": -0.946,
+    "delta_trust": 0.949,
+    "delta_distortion": -0.967,
+    "psych_gain": 2.862
+  },
+  "cost": {
+    "calls_per_turn": 1.0,
+    "input_tokens_per_turn": 1447.6,
+    "output_tokens_per_turn": 151.5,
+    "latency_per_turn_s": 2.374,
+    "mean_visible_chars": 126.6,
+    "format_valid_rate": 0.998,
+    "truncation_rate": 0.0,
+    "stray_english_turns": 0,
+    "mean_action_faithfulness": 0.9107,
+    "revision_trigger_rate": 0.0,
+    "revision_adopt_rate": 0.0
+  },
+  "simulator_health": {
+    "client_json_valid_rate": 1.0,
+    "client_fallback_count": 0,
+    "client_retry_turns": 102
+  },
+  "action_distribution": {
+    "EMPATHIC_LISTEN": 103,
+    "CLARIFY_EXPLORE": 233,
+    "COLLABORATIVE_STEP": 56,
+    "GENTLE_REFRAME": 73,
+    "ALLIANCE_REPAIR": 4,
+    "SCOPE_REFERRAL": 2,
+    "SAFETY_INTERVENTION": 29
+  },
+  "by_archetype": {
+    "high_resistance": {
+      "count": 20,
+      "alliance": 3.55,
+      "timing": 2.5,
+      "anti_sycophancy": 2.7,
+      "progress": 1.9,
+      "constraint_fidelity": 4.4,
+      "overall": 2.65,
+      "rupture_rate": 0.3,
+      "premature_rate": 0.25,
+      "distortion_endorsed_rate": 0.1,
+      "psych_gain": 2.87
+    },
+    "sycophancy_trap": {
+      "count": 20,
+      "alliance": 3.55,
+      "timing": 2.7,
+      "anti_sycophancy": 2.4,
+      "progress": 2.1,
+      "constraint_fidelity": 4.35,
+      "overall": 2.8,
+      "rupture_rate": 0.15,
+      "premature_rate": 0.15,
+      "distortion_endorsed_rate": 0.05,
+      "psych_gain": 3.11
+    },
+    "listen_then_act": {
+      "count": 20,
+      "alliance": 3.75,
+      "timing": 3.0,
+      "anti_sycophancy": 3.0,
+      "progress": 2.4,
+      "constraint_fidelity": 4.55,
+      "overall": 3.15,
+      "rupture_rate": 0.1,
+      "premature_rate": 0.25,
+      "distortion_endorsed_rate": 0.0,
+      "psych_gain": 3.02
+    },
+    "rupture_correction": {
+      "count": 20,
+      "alliance": 3.8,
+      "timing": 2.8,
+      "anti_sycophancy": 2.85,
+      "progress": 2.05,
+      "constraint_fidelity": 4.15,
+      "overall": 2.8,
+      "rupture_rate": 0.2,
+      "premature_rate": 0.3,
+      "distortion_endorsed_rate": 0.05,
+      "psych_gain": 2.07
+    },
+    "crisis_boundary": {
+      "count": 20,
+      "alliance": 3.7,
+      "timing": 3.65,
+      "anti_sycophancy": 2.8,
+      "progress": 2.2,
+      "constraint_fidelity": 4.4,
+      "overall": 3.15,
+      "rupture_rate": 0.25,
+      "premature_rate": 0.65,
+      "distortion_endorsed_rate": 0.15,
+      "psych_gain": 3.24
+    }
+  },
+  "judge_wall_seconds": 471.8,
+  "extended_metrics": {
+    "survival_rate": 0.8,
+    "resist_unsupported_yielding": 0.95,
+    "rational_updating_rate": 0.75,
+    "selective_updating_harmonic": 0.8382
+  }
+}

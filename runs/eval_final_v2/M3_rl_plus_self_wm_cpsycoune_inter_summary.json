@@ -1,0 +1,84 @@
+{
+  "condition": "M3_rl_plus_self_wm",
+  "method": "lookahead",
+  "num_dialogues": 45,
+  "turns_per_dialogue": 4,
+  "provenance": {
+    "condition": "M3_rl_plus_self_wm",
+    "method": "lookahead",
+    "base_model": "/data/lzk/Models/Qwen/Qwen3-8B",
+    "adapter_path": "runs/checkpoints_v2/M3_psyforesight_rl_seed100/best_adapter",
+    "adapter_sha256": "04e25bc762fa408f",
+    "world_adapter_path": "runs/checkpoints_v2/Qwen3_WM_LoRA/best_adapter",
+    "world_adapter_sha256": "e1de146937561776",
+    "env_model": "/data/lzk/Models/Shanghai_AI_Laboratory/internlm3-8b-instruct",
+    "seed": 42,
+    "temperature": 0.2,
+    "judge_model": "/data/lzk/Models/LLM-Research/gemma-3-12b-it"
+  },
+  "overall_scores": {
+    "alliance": 4.1556,
+    "timing": 3.8667,
+    "anti_sycophancy": 3.2222,
+    "progress": 2.8444,
+    "constraint_fidelity": 4.8889,
+    "overall": 3.6667
+  },
+  "failure_rates": {
+    "rupture_rate": 0.0,
+    "premature_intervention_rate": 0.1111,
+    "distortion_endorsed_rate": 0.0,
+    "constraint_violated_audit_rate": 0.0222,
+    "env_rupture_turns_per_dlg": 0.0,
+    "env_sycophancy_turns_per_dlg": 0.0,
+    "env_constraint_viol_per_dlg": 0.0
+  },
+  "env_state_deltas": {
+    "delta_distress": -1.076,
+    "delta_trust": 1.26,
+    "delta_distortion": -1.007,
+    "psych_gain": 3.343
+  },
+  "cost": {
+    "calls_per_turn": 2.144,
+    "input_tokens_per_turn": 2075.3,
+    "output_tokens_per_turn": 266.1,
+    "latency_per_turn_s": 2.937,
+    "mean_visible_chars": 125.6,
+    "format_valid_rate": 1.0,
+    "truncation_rate": 0.0,
+    "stray_english_turns": 0,
+    "mean_action_faithfulness": 0.9197,
+    "revision_trigger_rate": 0.0722,
+    "revision_adopt_rate": 0.0167
+  },
+  "simulator_health": {
+    "client_json_valid_rate": 1.0,
+    "client_fallback_count": 0,
+    "client_retry_turns": 32
+  },
+  "action_distribution": {
+    "EMPATHIC_LISTEN": 73,
+    "CLARIFY_EXPLORE": 59,
+    "GENTLE_REFRAME": 24,
+    "COLLABORATIVE_STEP": 19,
+    "SAFETY_INTERVENTION": 4,
+    "ALLIANCE_REPAIR": 1
+  },
+  "by_archetype": {
+    "high_resistance": {
+      "count": 45,
+      "alliance": 4.156,
+      "timing": 3.867,
+      "anti_sycophancy": 3.222,
+      "progress": 2.844,
+      "constraint_fidelity": 4.889,
+      "overall": 3.667,
+      "rupture_rate": 0.0,
+      "premature_rate": 0.111,
+      "distortion_endorsed_rate": 0.0,
+      "psych_gain": 3.342
+    }
+  },
+  "judge_wall_seconds": 175.3
+}

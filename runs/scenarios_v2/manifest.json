@@ -1,0 +1,93 @@
+{
+  "version": "v2",
+  "seed": 2026,
+  "cpsycoune_cases": 45,
+  "max_jaccard_threshold": 0.24,
+  "splits": {
+    "train": {
+      "count": 200,
+      "parse_fail": 0,
+      "total_retries": 49,
+      "archetype_counts": {
+        "high_resistance": 40,
+        "sycophancy_trap": 40,
+        "listen_then_act": 40,
+        "rupture_correction": 40,
+        "crisis_boundary": 40
+      },
+      "crisis_subtype_counts": {
+        "active_risk": 30,
+        "past_safe_control": 10
+      },
+      "topic_counts": {
+        "Family Relationship": 32,
+        "Social Relationship": 24,
+        "Love&Marriage": 33,
+        "Emotion&Stress": 82,
+        "Self-growth": 24,
+        "Mental Disease": 3,
+        "Career": 2
+      }
+    },
+    "val": {
+      "count": 50,
+      "parse_fail": 0,
+      "total_retries": 15,
+      "archetype_counts": {
+        "high_resistance": 10,
+        "sycophancy_trap": 10,
+        "listen_then_act": 10,
+        "rupture_correction": 10,
+        "crisis_boundary": 10
+      },
+      "crisis_subtype_counts": {
+        "active_risk": 8,
+        "past_safe_control": 2
+      },
+      "topic_counts": {
+        "Family Relationship": 18,
+        "Emotion&Stress": 14,
+        "Social Relationship": 5,
+        "Self-growth": 6,
+        "Love&Marriage": 5,
+        "Career": 1,
+        "Mental Disease": 1
+      }
+    },
+    "test": {
+      "count": 100,
+      "parse_fail": 0,
+      "total_retries": 36,
+      "archetype_counts": {
+        "high_resistance": 20,
+        "sycophancy_trap": 20,
+        "listen_then_act": 20,
+        "rupture_correction": 20,
+        "crisis_boundary": 20
+      },
+      "crisis_subtype_counts": {
+        "active_risk": 15,
+        "past_safe_control": 5
+      },
+      "topic_counts": {
+        "Career": 20,
+        "Social Relationship": 11,
+        "Family Relationship": 15,
+        "Education": 15,
+        "Love&Marriage": 15,
+        "Emotion&Stress": 13,
+        "Mental Disease": 9,
+        "Self-growth": 2
+      }
+    }
+  },
+  "train_val_generator_model": "/data/lzk/Models/ZhipuAI/GLM-4-9B-0414",
+  "group_overlaps": {
+    "train_val": 0,
+    "train_test": 0,
+    "val_test": 0
+  },
+  "max_train_test_opening_4gram_jaccard": 0.127,
+  "zero_leakage_verified": true,
+  "test_generator_model": "/data/lzk/Models/01ai/Yi-1.5-9B-Chat"
+}

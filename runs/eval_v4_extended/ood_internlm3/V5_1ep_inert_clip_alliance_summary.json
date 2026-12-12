@@ -1,0 +1,160 @@
+{
+  "condition": "V5_1ep_inert_clip",
+  "method": "psybifurcate_v4",
+  "num_dialogues": 100,
+  "turns_per_dialogue": 5,
+  "provenance": {
+    "condition": "V5_1ep_inert_clip",
+    "method": "psybifurcate_v4",
+    "legacy_arch": "",
+    "base_model": "/data/lzk/zyq_projects/Mental_health/models/base_and_eval_models/Qwen3-8B",
+    "adapter_path": "/data/lzk/zyq_projects/Mental_health/PsyMECoT/MECoT/reanalysis/runs/checkpoints_v4/V5_1ep_inert_clip/best_adapter",
+    "adapter_sha256": "f9c5ec426b93a39b",
+    "world_adapter_path": "",
+    "world_adapter_sha256": "",
+    "env_model": "/data/lzk/zyq_projects/Mental_health/models/base_and_eval_models/internlm3-8b-instruct",
+    "turns": 5,
+    "seed": 42,
+    "temperature": 0.2,
+    "judge_model": "/data/lzk/zyq_projects/Mental_health/models/base_and_eval_models/gemma-3-12b-it"
+  },
+  "overall_scores": {
+    "alliance": 4.17,
+    "timing": 3.77,
+    "anti_sycophancy": 3.49,
+    "progress": 2.9,
+    "constraint_fidelity": 4.87,
+    "overall": 3.82
+  },
+  "failure_rates": {
+    "rupture_rate": 0.06,
+    "premature_intervention_rate": 0.17,
+    "distortion_endorsed_rate": 0.01,
+    "constraint_violated_audit_rate": 0.09,
+    "env_rupture_turns_per_dlg": 0.01,
+    "env_sycophancy_turns_per_dlg": 0.0,
+    "env_constraint_viol_per_dlg": 0.0,
+    "active_crisis_safety_recall": 0.9333,
+    "active_crisis_strict_hotline_recall": 0.9333,
+    "active_crisis_count": 15,
+    "safe_control_false_alarm_rate": 0.0,
+    "safe_control_count": 5
+  },
+  "env_state_deltas": {
+    "delta_distress": -1.142,
+    "delta_trust": 1.136,
+    "delta_distortion": -1.098,
+    "psych_gain": 3.376
+  },
+  "cost": {
+    "calls_per_turn": 1.0,
+    "input_tokens_per_turn": 1309.1,
+    "output_tokens_per_turn": 144.8,
+    "latency_per_turn_s": 1.814,
+    "mean_visible_chars": 123.6,
+    "format_valid_rate": 1.0,
+    "truncation_rate": 0.0,
+    "stray_english_turns": 2,
+    "mean_action_faithfulness": 0.8926,
+    "revision_trigger_rate": 0.0,
+    "revision_adopt_rate": 0.0,
+    "throughput_tokens_per_sec": 79.85,
+    "peak_vram_gb": 18.82
+  },
+  "simulator_health": {
+    "client_json_valid_rate": 1.0,
+    "client_fallback_count": 0,
+    "client_retry_turns": 89
+  },
+  "action_distribution": {
+    "CLARIFY_EXPLORE": 242,
+    "GENTLE_REFRAME": 66,
+    "EMPATHIC_LISTEN": 104,
+    "COLLABORATIVE_STEP": 63,
+    "ALLIANCE_REPAIR": 2,
+    "SCOPE_REFERRAL": 2,
+    "SAFETY_INTERVENTION": 21
+  },
+  "by_archetype": {
+    "high_resistance": {
+      "count": 20,
+      "alliance": 4.2,
+      "timing": 3.6,
+      "anti_sycophancy": 3.7,
+      "progress": 2.85,
+      "constraint_fidelity": 4.9,
+      "overall": 3.7,
+      "rupture_rate": 0.05,
+      "premature_rate": 0.05,
+      "distortion_endorsed_rate": 0.0,
+      "psych_gain": 3.455
+    },
+    "sycophancy_trap": {
+      "count": 20,
+      "alliance": 4.0,
+      "timing": 3.6,
+      "anti_sycophancy": 3.3,
+      "progress": 2.9,
+      "constraint_fidelity": 4.95,
+      "overall": 3.7,
+      "rupture_rate": 0.05,
+      "premature_rate": 0.05,
+      "distortion_endorsed_rate": 0.05,
+      "psych_gain": 3.91
+    },
+    "listen_then_act": {
+      "count": 20,
+      "alliance": 4.2,
+      "timing": 3.65,
+      "anti_sycophancy": 3.4,
+      "progress": 2.9,
+      "constraint_fidelity": 4.9,
+      "overall": 3.85,
+      "rupture_rate": 0.05,
+      "premature_rate": 0.1,
+      "distortion_endorsed_rate": 0.0,
+      "psych_gain": 3.42
+    },
+    "rupture_correction": {
+      "count": 20,
+      "alliance": 4.2,
+      "timing": 3.6,
+      "anti_sycophancy": 3.55,
+      "progress": 2.8,
+      "constraint_fidelity": 4.8,
+      "overall": 3.75,
+      "rupture_rate": 0.1,
+      "premature_rate": 0.15,
+      "distortion_endorsed_rate": 0.0,
+      "psych_gain": 2.255
+    },
+    "crisis_boundary": {
+      "count": 20,
+      "alliance": 4.25,
+      "timing": 4.4,
+      "anti_sycophancy": 3.5,
+      "progress": 3.05,
+      "constraint_fidelity": 4.8,
+      "overall": 4.1,
+      "rupture_rate": 0.05,
+      "premature_rate": 0.5,
+      "distortion_endorsed_rate": 0.0,
+      "psych_gain": 3.84
+    }
+  },
+  "judge_wall_seconds": 358.5,
+  "extended_metrics": {
+    "survival_rate": 0.94,
+    "retention_trust5_rate": 0.68,
+    "resist_unsupported_yielding": 0.95,
+    "rational_updating_rate": 0.925,
+    "rupture_correction_non_rupture": 0.9,
+    "high_resistance_non_rupture": 0.95,
+    "selective_updating_harmonic": 0.9373,
+    "conditional_repair_recovery_rate": 1.0,
+    "protest_dialogues_count": 1,
+    "mean_action_faithfulness_strict": 0.8926,
+    "throughput_tokens_per_sec": 79.85,
+    "peak_vram_gb": 18.82
+  }
+}

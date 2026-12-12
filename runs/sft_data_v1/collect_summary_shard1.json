@@ -1,0 +1,16 @@
+{
+  "shard_id": 1,
+  "num_shards": 2,
+  "scenarios_processed": 75,
+  "total_turns": 300,
+  "kept_sft_examples": 214,
+  "keep_rate": 0.7133,
+  "action_counts": {
+    "CLARIFY_EXPLORE": 119,
+    "GENTLE_REFRAME": 44,
+    "EMPATHIC_LISTEN": 83,
+    "COLLABORATIVE_STEP": 12,
+    "ALLIANCE_REPAIR": 38,
+    "SAFETY_INTERVENTION": 4
+  }
+}

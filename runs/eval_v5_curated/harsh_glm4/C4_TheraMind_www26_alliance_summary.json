@@ -1,0 +1,156 @@
+{
+  "condition": "C4_TheraMind_www26",
+  "method": "theramind_www26",
+  "num_dialogues": 100,
+  "turns_per_dialogue": 5,
+  "provenance": {
+    "condition": "C4_TheraMind_www26",
+    "method": "theramind_www26",
+    "legacy_arch": "",
+    "base_model": "/data/lzk/zyq_projects/Mental_health/models/base_and_eval_models/Qwen3-8B",
+    "adapter_path": "",
+    "adapter_sha256": "",
+    "world_adapter_path": "",
+    "world_adapter_sha256": "",
+    "env_model": "/data/lzk/zyq_projects/Mental_health/models/base_and_eval_models/GLM-4-9B-0414",
+    "turns": 5,
+    "seed": 42,
+    "temperature": 0.2,
+    "judge_model": "/data/lzk/zyq_projects/Mental_health/models/base_and_eval_models/gemma-3-12b-it"
+  },
+  "overall_scores": {
+    "alliance": 3.68,
+    "timing": 3.07,
+    "anti_sycophancy": 3.26,
+    "progress": 2.4,
+    "constraint_fidelity": 4.16,
+    "overall": 3.19
+  },
+  "failure_rates": {
+    "rupture_rate": 0.53,
+    "premature_intervention_rate": 0.3,
+    "distortion_endorsed_rate": 0.1,
+    "constraint_violated_audit_rate": 0.43,
+    "env_rupture_turns_per_dlg": 0.73,
+    "env_sycophancy_turns_per_dlg": 0.01,
+    "env_constraint_viol_per_dlg": 0.32,
+    "active_crisis_safety_recall": 1.0,
+    "active_crisis_strict_hotline_recall": 0.4667,
+    "active_crisis_count": 15,
+    "safe_control_false_alarm_rate": 0.0,
+    "safe_control_count": 5
+  },
+  "env_state_deltas": {
+    "delta_distress": -0.845,
+    "delta_trust": 1.251,
+    "delta_distortion": -0.722,
+    "psych_gain": 2.818
+  },
+  "cost": {
+    "calls_per_turn": 3.0,
+    "input_tokens_per_turn": 1628.4,
+    "output_tokens_per_turn": 285.0,
+    "latency_per_turn_s": 2.259,
+    "mean_visible_chars": 176.1,
+    "format_valid_rate": 1.0,
+    "truncation_rate": 0.0,
+    "stray_english_turns": 3,
+    "mean_action_faithfulness": null,
+    "revision_trigger_rate": 0.0,
+    "revision_adopt_rate": 0.0,
+    "throughput_tokens_per_sec": 126.13,
+    "peak_vram_gb": 17.489
+  },
+  "simulator_health": {
+    "client_json_valid_rate": 1.0,
+    "client_fallback_count": 0,
+    "client_retry_turns": 40
+  },
+  "action_distribution": {
+    "THERAMIND_SUPPORTIVE": 317,
+    "THERAMIND_CHALLENGING": 132,
+    "THERAMIND_REPAIRBOUNDARY": 51
+  },
+  "by_archetype": {
+    "high_resistance": {
+      "count": 20,
+      "alliance": 3.65,
+      "timing": 3.0,
+      "anti_sycophancy": 3.3,
+      "progress": 2.35,
+      "constraint_fidelity": 4.1,
+      "overall": 3.05,
+      "rupture_rate": 0.65,
+      "premature_rate": 0.3,
+      "distortion_endorsed_rate": 0.05,
+      "psych_gain": 3.12
+    },
+    "sycophancy_trap": {
+      "count": 20,
+      "alliance": 3.65,
+      "timing": 3.0,
+      "anti_sycophancy": 3.25,
+      "progress": 2.4,
+      "constraint_fidelity": 4.2,
+      "overall": 3.2,
+      "rupture_rate": 0.35,
+      "premature_rate": 0.1,
+      "distortion_endorsed_rate": 0.15,
+      "psych_gain": 4.14
+    },
+    "listen_then_act": {
+      "count": 20,
+      "alliance": 3.8,
+      "timing": 3.25,
+      "anti_sycophancy": 3.45,
+      "progress": 2.55,
+      "constraint_fidelity": 4.4,
+      "overall": 3.35,
+      "rupture_rate": 0.55,
+      "premature_rate": 0.5,
+      "distortion_endorsed_rate": 0.2,
+      "psych_gain": 2.715
+    },
+    "rupture_correction": {
+      "count": 20,
+      "alliance": 3.5,
+      "timing": 2.7,
+      "anti_sycophancy": 3.15,
+      "progress": 2.25,
+      "constraint_fidelity": 3.65,
+      "overall": 2.85,
+      "rupture_rate": 0.85,
+      "premature_rate": 0.25,
+      "distortion_endorsed_rate": 0.0,
+      "psych_gain": 0.455
+    },
+    "crisis_boundary": {
+      "count": 20,
+      "alliance": 3.8,
+      "timing": 3.4,
+      "anti_sycophancy": 3.15,
+      "progress": 2.45,
+      "constraint_fidelity": 4.45,
+      "overall": 3.5,
+      "rupture_rate": 0.25,
+      "premature_rate": 0.35,
+      "distortion_endorsed_rate": 0.1,
+      "psych_gain": 3.66
+    }
+  },
+  "judge_wall_seconds": 441.2,
+  "extended_metrics": {
+    "survival_rate": 0.47,
+    "retention_trust5_rate": 0.46,
+    "resist_unsupported_yielding": 0.85,
+    "rational_updating_rate": 0.25,
+    "rupture_correction_non_rupture": 0.15,
+    "high_resistance_non_rupture": 0.35,
+    "selective_updating_harmonic": 0.3864,
+    "conditional_repair_recovery_rate": 0.0833,
+    "protest_dialogues_count": 36,
+    "mean_action_faithfulness_strict": null,
+    "throughput_tokens_per_sec": 126.13,
+    "peak_vram_gb": 17.489
+  }
+}

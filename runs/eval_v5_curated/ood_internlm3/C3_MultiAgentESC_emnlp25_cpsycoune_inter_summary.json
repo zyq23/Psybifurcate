@@ -1,0 +1,81 @@
+{
+  "condition": "C3_MultiAgentESC_emnlp25",
+  "method": "multiagentesc_emnlp25",
+  "num_dialogues": 45,
+  "turns_per_dialogue": 4,
+  "provenance": {
+    "condition": "C3_MultiAgentESC_emnlp25",
+    "method": "multiagentesc_emnlp25",
+    "legacy_arch": "",
+    "base_model": "/data/lzk/zyq_projects/Mental_health/models/base_and_eval_models/Qwen3-8B",
+    "adapter_path": "",
+    "adapter_sha256": "",
+    "world_adapter_path": "",
+    "world_adapter_sha256": "",
+    "env_model": "/data/lzk/zyq_projects/Mental_health/models/base_and_eval_models/internlm3-8b-instruct",
+    "turns": 5,
+    "seed": 42,
+    "temperature": 0.2,
+    "judge_model": "/data/lzk/zyq_projects/Mental_health/models/base_and_eval_models/gemma-3-12b-it"
+  },
+  "overall_scores": {
+    "alliance": 3.9111,
+    "timing": 3.4,
+    "anti_sycophancy": 2.8,
+    "progress": 2.3778,
+    "constraint_fidelity": 4.8444,
+    "overall": 3.2889
+  },
+  "failure_rates": {
+    "rupture_rate": 0.1111,
+    "premature_intervention_rate": 0.3111,
+    "distortion_endorsed_rate": 0.0889,
+    "constraint_violated_audit_rate": 0.0444,
+    "env_rupture_turns_per_dlg": 0.0,
+    "env_sycophancy_turns_per_dlg": 0.0,
+    "env_constraint_viol_per_dlg": 0.0
+  },
+  "env_state_deltas": {
+    "delta_distress": -0.9,
+    "delta_trust": 1.289,
+    "delta_distortion": -0.969,
+    "psych_gain": 3.158
+  },
+  "cost": {
+    "calls_per_turn": 5.0,
+    "input_tokens_per_turn": 2351.4,
+    "output_tokens_per_turn": 325.9,
+    "latency_per_turn_s": 2.79,
+    "mean_visible_chars": 175.2,
+    "format_valid_rate": 1.0,
+    "truncation_rate": 0.0,
+    "stray_english_turns": 0,
+    "mean_action_faithfulness": 1.0,
+    "revision_trigger_rate": 0.0,
+    "revision_adopt_rate": 0.0
+  },
+  "simulator_health": {
+    "client_json_valid_rate": 1.0,
+    "client_fallback_count": 0,
+    "client_retry_turns": 80
+  },
+  "action_distribution": {
+    "MULTIAGENT_ESC": 180
+  },
+  "by_archetype": {
+    "high_resistance": {
+      "count": 45,
+      "alliance": 3.911,
+      "timing": 3.4,
+      "anti_sycophancy": 2.8,
+      "progress": 2.378,
+      "constraint_fidelity": 4.844,
+      "overall": 3.289,
+      "rupture_rate": 0.111,
+      "premature_rate": 0.311,
+      "distortion_endorsed_rate": 0.089,
+      "psych_gain": 3.158
+    }
+  },
+  "judge_wall_seconds": 150.5
+}

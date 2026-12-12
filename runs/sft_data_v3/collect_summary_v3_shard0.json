@@ -1,0 +1,18 @@
+{
+  "shard_id": 0,
+  "num_shards": 2,
+  "sft_count": 278,
+  "depth_count": 0,
+  "scope_bonus_count": 22,
+  "wm_records": 800,
+  "principles_count": 207,
+  "action_counts": {
+    "EMPATHIC_LISTEN": 94,
+    "ALLIANCE_REPAIR": 87,
+    "CLARIFY_EXPLORE": 45,
+    "GENTLE_REFRAME": 21,
+    "COLLABORATIVE_STEP": 4,
+    "SAFETY_INTERVENTION": 5,
+    "SCOPE_REFERRAL": 22
+  }
+}

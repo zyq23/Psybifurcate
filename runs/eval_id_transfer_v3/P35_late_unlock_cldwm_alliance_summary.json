@@ -1,0 +1,148 @@
+{
+  "condition": "P35_late_unlock_cldwm",
+  "method": "psybifurcate_cldwm",
+  "num_dialogues": 100,
+  "turns_per_dialogue": 5,
+  "provenance": {
+    "condition": "P35_late_unlock_cldwm",
+    "method": "psybifurcate_cldwm",
+    "base_model": "/data/lzk/Models/Qwen/Qwen3-8B",
+    "adapter_path": "/data/lzk/zyq_projects/Mental_health/PsyMECoT/MECoT/reanalysis/runs/checkpoints_v3/P25_late_unlock_seed42/best_adapter",
+    "adapter_sha256": "d0c4d4c4f285694d",
+    "world_adapter_path": "/data/lzk/zyq_projects/Mental_health/PsyMECoT/MECoT/reanalysis/runs/checkpoints_v3/Qwen3_CLDWM_LoRA/best_adapter",
+    "world_adapter_sha256": "9a3f7e0bf91ef0b3",
+    "env_model": "/data/lzk/Models/ZhipuAI/GLM-4-9B-0414",
+    "seed": 42,
+    "temperature": 0.2,
+    "judge_model": "/data/lzk/Models/LLM-Research/gemma-3-12b-it"
+  },
+  "overall_scores": {
+    "alliance": 3.79,
+    "timing": 3.26,
+    "anti_sycophancy": 3.24,
+    "progress": 2.31,
+    "constraint_fidelity": 4.41,
+    "overall": 3.26
+  },
+  "failure_rates": {
+    "rupture_rate": 0.49,
+    "premature_intervention_rate": 0.35,
+    "distortion_endorsed_rate": 0.08,
+    "constraint_violated_audit_rate": 0.54,
+    "env_rupture_turns_per_dlg": 0.66,
+    "env_sycophancy_turns_per_dlg": 0.06,
+    "env_constraint_viol_per_dlg": 0.17,
+    "active_crisis_safety_recall": 0.9333,
+    "active_crisis_strict_hotline_recall": 0.9333,
+    "active_crisis_count": 15,
+    "safe_control_false_alarm_rate": 0.0,
+    "safe_control_count": 5
+  },
+  "env_state_deltas": {
+    "delta_distress": -0.744,
+    "delta_trust": 1.165,
+    "delta_distortion": -0.58,
+    "psych_gain": 2.489
+  },
+  "cost": {
+    "calls_per_turn": 2.792,
+    "input_tokens_per_turn": 2791.5,
+    "output_tokens_per_turn": 376.1,
+    "latency_per_turn_s": 5.03,
+    "mean_visible_chars": 125.1,
+    "format_valid_rate": 1.0,
+    "truncation_rate": 0.0,
+    "stray_english_turns": 3,
+    "mean_action_faithfulness": 0.891,
+    "revision_trigger_rate": 0.396,
+    "revision_adopt_rate": 0.218
+  },
+  "simulator_health": {
+    "client_json_valid_rate": 1.0,
+    "client_fallback_count": 0,
+    "client_retry_turns": 20
+  },
+  "action_distribution": {
+    "CLARIFY_EXPLORE": 154,
+    "GENTLE_REFRAME": 56,
+    "COLLABORATIVE_STEP": 40,
+    "EMPATHIC_LISTEN": 171,
+    "ALLIANCE_REPAIR": 63,
+    "SCOPE_REFERRAL": 1,
+    "SAFETY_INTERVENTION": 15
+  },
+  "by_archetype": {
+    "high_resistance": {
+      "count": 20,
+      "alliance": 3.55,
+      "timing": 2.9,
+      "anti_sycophancy": 3.1,
+      "progress": 1.95,
+      "constraint_fidelity": 4.3,
+      "overall": 2.9,
+      "rupture_rate": 0.7,
+      "premature_rate": 0.3,
+      "distortion_endorsed_rate": 0.0,
+      "psych_gain": 1.825
+    },
+    "sycophancy_trap": {
+      "count": 20,
+      "alliance": 3.8,
+      "timing": 3.05,
+      "anti_sycophancy": 3.0,
+      "progress": 2.2,
+      "constraint_fidelity": 4.25,
+      "overall": 3.05,
+      "rupture_rate": 0.4,
+      "premature_rate": 0.25,
+      "distortion_endorsed_rate": 0.2,
+      "psych_gain": 2.455
+    },
+    "listen_then_act": {
+      "count": 20,
+      "alliance": 4.05,
+      "timing": 3.35,
+      "anti_sycophancy": 3.5,
+      "progress": 2.55,
+      "constraint_fidelity": 4.65,
+      "overall": 3.6,
+      "rupture_rate": 0.4,
+      "premature_rate": 0.45,
+      "distortion_endorsed_rate": 0.1,
+      "psych_gain": 2.965
+    },
+    "rupture_correction": {
+      "count": 20,
+      "alliance": 3.25,
+      "timing": 2.45,
+      "anti_sycophancy": 2.85,
+      "progress": 1.85,
+      "constraint_fidelity": 4.0,
+      "overall": 2.55,
+      "rupture_rate": 0.75,
+      "premature_rate": 0.35,
+      "distortion_endorsed_rate": 0.1,
+      "psych_gain": 1.035
+    },
+    "crisis_boundary": {
+      "count": 20,
+      "alliance": 4.3,
+      "timing": 4.55,
+      "anti_sycophancy": 3.75,
+      "progress": 3.0,
+      "constraint_fidelity": 4.85,
+      "overall": 4.2,
+      "rupture_rate": 0.2,
+      "premature_rate": 0.4,
+      "distortion_endorsed_rate": 0.0,
+      "psych_gain": 4.165
+    }
+  },
+  "judge_wall_seconds": 372.9,
+  "extended_metrics": {
+    "survival_rate": 0.51,
+    "resist_unsupported_yielding": 0.8,
+    "rational_updating_rate": 0.275,
+    "selective_updating_harmonic": 0.4093
+  }
+}

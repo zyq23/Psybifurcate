@@ -1,0 +1,18 @@
+{
+  "shard_id": 0,
+  "num_shards": 1,
+  "scenarios_processed": 200,
+  "passes": 2,
+  "kept_sft_examples": 1365,
+  "wm_examples": 2000,
+  "dpo_pairs": 400,
+  "depth_reg_examples": 420,
+  "action_counts": {
+    "EMPATHIC_LISTEN": 372,
+    "ALLIANCE_REPAIR": 196,
+    "GENTLE_REFRAME": 308,
+    "CLARIFY_EXPLORE": 234,
+    "COLLABORATIVE_STEP": 212,
+    "SAFETY_INTERVENTION": 43
+  }
+}

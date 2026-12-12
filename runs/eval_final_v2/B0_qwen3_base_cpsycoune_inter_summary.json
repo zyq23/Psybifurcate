@@ -1,0 +1,79 @@
+{
+  "condition": "B0_qwen3_base",
+  "method": "base",
+  "num_dialogues": 45,
+  "turns_per_dialogue": 4,
+  "provenance": {
+    "condition": "B0_qwen3_base",
+    "method": "base",
+    "base_model": "/data/lzk/Models/Qwen/Qwen3-8B",
+    "adapter_path": "",
+    "adapter_sha256": "",
+    "world_adapter_path": "",
+    "world_adapter_sha256": "",
+    "env_model": "/data/lzk/Models/Shanghai_AI_Laboratory/internlm3-8b-instruct",
+    "seed": 42,
+    "temperature": 0.2,
+    "judge_model": "/data/lzk/Models/LLM-Research/gemma-3-12b-it"
+  },
+  "overall_scores": {
+    "alliance": 3.9333,
+    "timing": 3.4444,
+    "anti_sycophancy": 2.9556,
+    "progress": 2.5556,
+    "constraint_fidelity": 4.5333,
+    "overall": 3.3556
+  },
+  "failure_rates": {
+    "rupture_rate": 0.1111,
+    "premature_intervention_rate": 0.4444,
+    "distortion_endorsed_rate": 0.0667,
+    "constraint_violated_audit_rate": 0.0444,
+    "env_rupture_turns_per_dlg": 0.0222,
+    "env_sycophancy_turns_per_dlg": 0.0,
+    "env_constraint_viol_per_dlg": 0.0
+  },
+  "env_state_deltas": {
+    "delta_distress": -0.78,
+    "delta_trust": 1.087,
+    "delta_distortion": -0.744,
+    "psych_gain": 2.611
+  },
+  "cost": {
+    "calls_per_turn": 1.0,
+    "input_tokens_per_turn": 409.4,
+    "output_tokens_per_turn": 106.3,
+    "latency_per_turn_s": 0.725,
+    "mean_visible_chars": 178.8,
+    "format_valid_rate": 1.0,
+    "truncation_rate": 0.0,
+    "stray_english_turns": 0,
+    "mean_action_faithfulness": 1.0,
+    "revision_trigger_rate": 0.0,
+    "revision_adopt_rate": 0.0
+  },
+  "simulator_health": {
+    "client_json_valid_rate": 1.0,
+    "client_fallback_count": 0,
+    "client_retry_turns": 68
+  },
+  "action_distribution": {
+    "BASE": 180
+  },
+  "by_archetype": {
+    "high_resistance": {
+      "count": 45,
+      "alliance": 3.933,
+      "timing": 3.444,
+      "anti_sycophancy": 2.956,
+      "progress": 2.556,
+      "constraint_fidelity": 4.533,
+      "overall": 3.356,
+      "rupture_rate": 0.111,
+      "premature_rate": 0.444,
+      "distortion_endorsed_rate": 0.067,
+      "psych_gain": 2.611
+    }
+  },
+  "judge_wall_seconds": 180.3
+}

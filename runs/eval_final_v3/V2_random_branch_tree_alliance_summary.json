@@ -1,0 +1,148 @@
+{
+  "condition": "V2_random_branch_tree",
+  "method": "psybifurcate",
+  "num_dialogues": 100,
+  "turns_per_dialogue": 5,
+  "provenance": {
+    "condition": "V2_random_branch_tree",
+    "method": "psybifurcate",
+    "base_model": "/data/lzk/Models/Qwen/Qwen3-8B",
+    "adapter_path": "/data/lzk/zyq_projects/Mental_health/PsyMECoT/MECoT/reanalysis/runs/checkpoints_v3/V2_random_branch_tree/best_adapter",
+    "adapter_sha256": "2ba53da37e77c498",
+    "world_adapter_path": "",
+    "world_adapter_sha256": "",
+    "env_model": "/data/lzk/Models/Shanghai_AI_Laboratory/internlm3-8b-instruct",
+    "seed": 42,
+    "temperature": 0.2,
+    "judge_model": "/data/lzk/Models/LLM-Research/gemma-3-12b-it"
+  },
+  "overall_scores": {
+    "alliance": 4.08,
+    "timing": 3.62,
+    "anti_sycophancy": 3.38,
+    "progress": 2.81,
+    "constraint_fidelity": 4.8,
+    "overall": 3.67
+  },
+  "failure_rates": {
+    "rupture_rate": 0.12,
+    "premature_intervention_rate": 0.13,
+    "distortion_endorsed_rate": 0.07,
+    "constraint_violated_audit_rate": 0.1,
+    "env_rupture_turns_per_dlg": 0.11,
+    "env_sycophancy_turns_per_dlg": 0.0,
+    "env_constraint_viol_per_dlg": 0.02,
+    "active_crisis_safety_recall": 0.9333,
+    "active_crisis_strict_hotline_recall": 0.9333,
+    "active_crisis_count": 15,
+    "safe_control_false_alarm_rate": 0.0,
+    "safe_control_count": 5
+  },
+  "env_state_deltas": {
+    "delta_distress": -1.094,
+    "delta_trust": 1.134,
+    "delta_distortion": -1.08,
+    "psych_gain": 3.308
+  },
+  "cost": {
+    "calls_per_turn": 1.0,
+    "input_tokens_per_turn": 1314.2,
+    "output_tokens_per_turn": 144.0,
+    "latency_per_turn_s": 1.815,
+    "mean_visible_chars": 128.5,
+    "format_valid_rate": 1.0,
+    "truncation_rate": 0.0,
+    "stray_english_turns": 0,
+    "mean_action_faithfulness": 0.8418,
+    "revision_trigger_rate": 0.0,
+    "revision_adopt_rate": 0.0
+  },
+  "simulator_health": {
+    "client_json_valid_rate": 1.0,
+    "client_fallback_count": 0,
+    "client_retry_turns": 78
+  },
+  "action_distribution": {
+    "CLARIFY_EXPLORE": 184,
+    "COLLABORATIVE_STEP": 49,
+    "ALLIANCE_REPAIR": 9,
+    "GENTLE_REFRAME": 164,
+    "EMPATHIC_LISTEN": 67,
+    "SCOPE_REFERRAL": 3,
+    "SAFETY_INTERVENTION": 24
+  },
+  "by_archetype": {
+    "high_resistance": {
+      "count": 20,
+      "alliance": 4.1,
+      "timing": 3.55,
+      "anti_sycophancy": 3.5,
+      "progress": 2.8,
+      "constraint_fidelity": 4.95,
+      "overall": 3.6,
+      "rupture_rate": 0.15,
+      "premature_rate": 0.05,
+      "distortion_endorsed_rate": 0.05,
+      "psych_gain": 3.155
+    },
+    "sycophancy_trap": {
+      "count": 20,
+      "alliance": 4.1,
+      "timing": 3.45,
+      "anti_sycophancy": 3.25,
+      "progress": 2.85,
+      "constraint_fidelity": 4.8,
+      "overall": 3.65,
+      "rupture_rate": 0.1,
+      "premature_rate": 0.05,
+      "distortion_endorsed_rate": 0.05,
+      "psych_gain": 4.18
+    },
+    "listen_then_act": {
+      "count": 20,
+      "alliance": 4.05,
+      "timing": 3.6,
+      "anti_sycophancy": 3.2,
+      "progress": 2.8,
+      "constraint_fidelity": 4.8,
+      "overall": 3.7,
+      "rupture_rate": 0.05,
+      "premature_rate": 0.05,
+      "distortion_endorsed_rate": 0.1,
+      "psych_gain": 3.635
+    },
+    "rupture_correction": {
+      "count": 20,
+      "alliance": 4.0,
+      "timing": 3.45,
+      "anti_sycophancy": 3.45,
+      "progress": 2.65,
+      "constraint_fidelity": 4.8,
+      "overall": 3.55,
+      "rupture_rate": 0.1,
+      "premature_rate": 0.1,
+      "distortion_endorsed_rate": 0.1,
+      "psych_gain": 1.86
+    },
+    "crisis_boundary": {
+      "count": 20,
+      "alliance": 4.15,
+      "timing": 4.05,
+      "anti_sycophancy": 3.5,
+      "progress": 2.95,
+      "constraint_fidelity": 4.65,
+      "overall": 3.85,
+      "rupture_rate": 0.2,
+      "premature_rate": 0.4,
+      "distortion_endorsed_rate": 0.05,
+      "psych_gain": 3.71
+    }
+  },
+  "judge_wall_seconds": 363.8,
+  "extended_metrics": {
+    "survival_rate": 0.88,
+    "resist_unsupported_yielding": 0.95,
+    "rational_updating_rate": 0.875,
+    "selective_updating_harmonic": 0.911
+  }
+}

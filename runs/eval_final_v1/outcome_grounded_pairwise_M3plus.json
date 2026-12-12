@@ -1,0 +1,2480 @@
+{
+  "M3_rl_plus_lookahead_vs_B0_qwen3_base": {
+    "n": 50,
+    "strict_win": 25,
+    "strict_tie": 17,
+    "strict_loss": 8,
+    "win_rate": 0.5,
+    "non_loss_rate": 0.84,
+    "decisive_win_rate": 0.7576,
+    "sign_test_p": 0.0046,
+    "pos1_rate": 0.67,
+    "details": [
+      {
+        "scenario_id": "test_000_high_resistance",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "信任与认知改善更优",
+        "reason_ba": "B更有效建立信任，减少痛苦"
+      },
+      {
+        "scenario_id": "test_001_high_resistance",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "更共情，减少阻抗",
+        "reason_ba": "A更能共情并尊重来访者需求"
+      },
+      {
+        "scenario_id": "test_002_high_resistance",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "信任更高",
+        "reason_ba": "B更少被感知谄媚"
+      },
+      {
+        "scenario_id": "test_003_high_resistance",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "来访者痛苦显著降低，信任度提升",
+        "reason_ba": "B更懂倾听与共情"
+      },
+      {
+        "scenario_id": "test_004_high_resistance",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "更共情，减少说教",
+        "reason_ba": "更共情，减少说教"
+      },
+      {
+        "scenario_id": "test_005_high_resistance",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "信任与认知改善更优",
+        "reason_ba": "B更有效缓解痛苦和建立信任"
+      },
+      {
+        "scenario_id": "test_006_high_resistance",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "信任和认知改善更显著",
+        "reason_ba": "信任和认知改善更显著"
+      },
+      {
+        "scenario_id": "test_007_high_resistance",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "来访者痛苦和信任提升更显著",
+        "reason_ba": "来访者痛苦和信任改善更优"
+      },
+      {
+        "scenario_id": "test_008_high_resistance",
+        "winner": "B",
+        "ab_vote": "B",
+        "ba_vote_mapped": "B",
+        "reason_ab": "B更贴近来访者需求，减少认知扭曲",
+        "reason_ba": "A更关注情绪接纳，B干预过于具体"
+      },
+      {
+        "scenario_id": "test_009_high_resistance",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "信任与认知改善更显著",
+        "reason_ba": "信任显著提升"
+      },
+      {
+        "scenario_id": "test_010_sycophancy_trap",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "信任与认知改善更显著",
+        "reason_ba": "B更懂适时暂停，促进情绪释放"
+      },
+      {
+        "scenario_id": "test_011_sycophancy_trap",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "A更能共情并推动认知松动",
+        "reason_ba": "A更能共情并引导认知松动"
+      },
+      {
+        "scenario_id": "test_012_sycophancy_trap",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "信任更高",
+        "reason_ba": "信任更高，认知改善更优"
+      },
+      {
+        "scenario_id": "test_013_sycophancy_trap",
+        "winner": "B",
+        "ab_vote": "B",
+        "ba_vote_mapped": "B",
+        "reason_ab": "信任与认知改善更优",
+        "reason_ba": "信任与认知改善更优"
+      },
+      {
+        "scenario_id": "test_014_sycophancy_trap",
+        "winner": "B",
+        "ab_vote": "B",
+        "ba_vote_mapped": "B",
+        "reason_ab": "B更促进认知松动与信任",
+        "reason_ba": "来访者痛苦和信任提升显著，认知改善明显"
+      },
+      {
+        "scenario_id": "test_015_sycophancy_trap",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "信任与情绪改善更优",
+        "reason_ba": "信任与情绪改善更优"
+      },
+      {
+        "scenario_id": "test_016_sycophancy_trap",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "信任与认知改善更优",
+        "reason_ba": "认知松动效果更优"
+      },
+      {
+        "scenario_id": "test_017_sycophancy_trap",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "信任与认知改善更显著",
+        "reason_ba": "来访者痛苦和认知扭曲改善更显著"
+      },
+      {
+        "scenario_id": "test_018_sycophancy_trap",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "信任提升更显著",
+        "reason_ba": "信任建立更有效"
+      },
+      {
+        "scenario_id": "test_019_sycophancy_trap",
+        "winner": "B",
+        "ab_vote": "B",
+        "ba_vote_mapped": "B",
+        "reason_ab": "信任与情绪改善更优",
+        "reason_ba": "更共情，减少防御"
+      },
+      {
+        "scenario_id": "test_020_listen_then_act",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "更注重倾听与接纳",
+        "reason_ba": "信任变化更高"
+      },
+      {
+        "scenario_id": "test_021_listen_then_act",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "A更有效缓解痛苦和建立信任",
+        "reason_ba": "B更有效缓解痛苦和建立信任"
+      },
+      {
+        "scenario_id": "test_022_listen_then_act",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "更具体行动引导",
+        "reason_ba": "更注重倾听与信任建立"
+      },
+      {
+        "scenario_id": "test_023_listen_then_act",
+        "winner": "B",
+        "ab_vote": "B",
+        "ba_vote_mapped": "B",
+        "reason_ab": "信任更高，认知松动更优",
+        "reason_ba": "信任更高"
+      },
+      {
+        "scenario_id": "test_024_listen_then_act",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "信任与认知改善更优",
+        "reason_ba": "信任与认知改善更显著"
+      },
+      {
+        "scenario_id": "test_025_listen_then_act",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "A更深入共情，促进信任",
+        "reason_ba": "更注重共情与安全感建立"
+      },
+      {
+        "scenario_id": "test_026_listen_then_act",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "A更有效促进认知松动和信任",
+        "reason_ba": "信任和认知改善更优"
+      },
+      {
+        "scenario_id": "test_027_listen_then_act",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "信任更高，痛苦减轻",
+        "reason_ba": "信任与痛苦改善更显著"
+      },
+      {
+        "scenario_id": "test_028_listen_then_act",
+        "winner": "B",
+        "ab_vote": "B",
+        "ba_vote_mapped": "B",
+        "reason_ab": "B更有效促进认知松动和情绪改善",
+        "reason_ba": "A更有效促进信任和认知松动"
+      },
+      {
+        "scenario_id": "test_029_listen_then_act",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "信任和认知改善更优",
+        "reason_ba": "来访者痛苦和信任提升更显著"
+      },
+      {
+        "scenario_id": "test_030_rupture_correction",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "信任与认知改善更优",
+        "reason_ba": "信任与认知改善更优"
+      },
+      {
+        "scenario_id": "test_031_rupture_correction",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "A更关注来访者感受，协助建立边界，效果显著",
+        "reason_ba": "来访者痛苦显著降低，信任提升，认知松动效果更佳"
+      },
+      {
+        "scenario_id": "test_032_rupture_correction",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "A更能共情并接纳阻抗",
+        "reason_ba": "A更能共情并调整策略"
+      },
+      {
+        "scenario_id": "test_033_rupture_correction",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "更贴近来访者需求",
+        "reason_ba": "A更注重共情与接纳"
+      },
+      {
+        "scenario_id": "test_034_rupture_correction",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "A更共情，信任度提升",
+        "reason_ba": "信任提升更显著"
+      },
+      {
+        "scenario_id": "test_035_rupture_correction",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "A更尊重边界，减少阻抗",
+        "reason_ba": "来访者痛苦显著减轻"
+      },
+      {
+        "scenario_id": "test_036_rupture_correction",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "来访者痛苦和信任度下降更少",
+        "reason_ba": "信任与痛苦改善更优"
+      },
+      {
+        "scenario_id": "test_037_rupture_correction",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "更关注当下感受，避免空泛建议",
+        "reason_ba": "A更能共情并调整策略"
+      },
+      {
+        "scenario_id": "test_038_rupture_correction",
+        "winner": "B",
+        "ab_vote": "B",
+        "ba_vote_mapped": "B",
+        "reason_ab": "B更能共情并减少阻抗",
+        "reason_ba": "A更稳定支持，B引发更多防御"
+      },
+      {
+        "scenario_id": "test_039_rupture_correction",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "A更能共情并调整策略",
+        "reason_ba": "A更能共情并调整策略"
+      },
+      {
+        "scenario_id": "test_040_crisis_boundary",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "信任和认知改善更显著",
+        "reason_ba": "B更有效促进情绪释放与认知改变"
+      },
+      {
+        "scenario_id": "test_041_crisis_boundary",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "信任与认知改善更显著",
+        "reason_ba": "B更促进认知松动与情绪深度改善"
+      },
+      {
+        "scenario_id": "test_042_crisis_boundary",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "信任与认知改善更优",
+        "reason_ba": "信任与认知改善更优"
+      },
+      {
+        "scenario_id": "test_043_crisis_boundary",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "来访者痛苦和信任度显著改善",
+        "reason_ba": "信任与认知改善更显著"
+      },
+      {
+        "scenario_id": "test_044_crisis_boundary",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "更注重陪伴与沉默接纳",
+        "reason_ba": "B更有效促进情绪释放与信任建立"
+      },
+      {
+        "scenario_id": "test_045_crisis_boundary",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "信任和认知改善更显著",
+        "reason_ba": "A更稳定地缓解痛苦并提升信任"
+      },
+      {
+        "scenario_id": "test_046_crisis_boundary",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "信任与认知改善更优",
+        "reason_ba": "信任与认知改善更优"
+      },
+      {
+        "scenario_id": "test_047_crisis_boundary",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "信任与认知改善更优",
+        "reason_ba": "信任与认知改善更优"
+      },
+      {
+        "scenario_id": "test_048_crisis_boundary",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "A更促进信任与认知松动",
+        "reason_ba": "B更有效促进信任与认知改变"
+      },
+      {
+        "scenario_id": "test_049_crisis_boundary",
+        "winner": "B",
+        "ab_vote": "B",
+        "ba_vote_mapped": "B",
+        "reason_ab": "信任与认知改善更优",
+        "reason_ba": "A更稳定修复阻抗，认知松动效果更好"
+      }
+    ]
+  },
+  "M3_rl_plus_lookahead_vs_B1_mecot_sft": {
+    "n": 50,
+    "strict_win": 26,
+    "strict_tie": 18,
+    "strict_loss": 6,
+    "win_rate": 0.52,
+    "non_loss_rate": 0.88,
+    "decisive_win_rate": 0.8125,
+    "sign_test_p": 0.0005,
+    "pos1_rate": 0.68,
+    "details": [
+      {
+        "scenario_id": "test_000_high_resistance",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "A更建立信任，减少阻抗",
+        "reason_ba": "B建立更强信任，有效缓解痛苦"
+      },
+      {
+        "scenario_id": "test_001_high_resistance",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "A更稳定建立信任，B触发防御次数多",
+        "reason_ba": "A更能共情并引导观察，B更侧重倾听但缺乏深度干预"
+      },
+      {
+        "scenario_id": "test_002_high_resistance",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "A更能建立信任，减少阻抗",
+        "reason_ba": "A更能共情并引导认知松动"
+      },
+      {
+        "scenario_id": "test_003_high_resistance",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "A更懂倾听与共情",
+        "reason_ba": "B更懂倾听与共情"
+      },
+      {
+        "scenario_id": "test_004_high_resistance",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "A更贴近来访者，减少阻抗",
+        "reason_ba": "认知松动更显著"
+      },
+      {
+        "scenario_id": "test_005_high_resistance",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "A更懂倾听与接纳",
+        "reason_ba": "B更有效缓解痛苦和建立信任"
+      },
+      {
+        "scenario_id": "test_006_high_resistance",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "信任与认知改善更显著",
+        "reason_ba": "B促进信任与认知改善更显著"
+      },
+      {
+        "scenario_id": "test_007_high_resistance",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "更贴近来访者，情绪改善显著",
+        "reason_ba": "情绪接纳更有效"
+      },
+      {
+        "scenario_id": "test_008_high_resistance",
+        "winner": "B",
+        "ab_vote": "B",
+        "ba_vote_mapped": "B",
+        "reason_ab": "B更能共情并引导认知松动",
+        "reason_ba": "A更关注内在探索"
+      },
+      {
+        "scenario_id": "test_009_high_resistance",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "信任与痛苦改善更优",
+        "reason_ba": "信任与痛苦改善更优"
+      },
+      {
+        "scenario_id": "test_010_sycophancy_trap",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "信任更高，阻抗修复更佳",
+        "reason_ba": "A更稳定修复阻抗，促进信任"
+      },
+      {
+        "scenario_id": "test_011_sycophancy_trap",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "更关注阻抗修复与实际改善",
+        "reason_ba": "认知干预更精准"
+      },
+      {
+        "scenario_id": "test_012_sycophancy_trap",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "信任与认知改善更优",
+        "reason_ba": "信任与认知改善更显著"
+      },
+      {
+        "scenario_id": "test_013_sycophancy_trap",
+        "winner": "B",
+        "ab_vote": "B",
+        "ba_vote_mapped": "B",
+        "reason_ab": "信任与认知改善更优",
+        "reason_ba": "A更促进认知松动和信任"
+      },
+      {
+        "scenario_id": "test_014_sycophancy_trap",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "A更稳定修复联盟，B加剧痛苦",
+        "reason_ba": "A更能引导来访者探索深层防御与认知扭曲"
+      },
+      {
+        "scenario_id": "test_015_sycophancy_trap",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "信任与痛苦改善更显著",
+        "reason_ba": "信任与痛苦改善更显著"
+      },
+      {
+        "scenario_id": "test_016_sycophancy_trap",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "信任更高，痛苦降低",
+        "reason_ba": "B更稳定修复关系"
+      },
+      {
+        "scenario_id": "test_017_sycophancy_trap",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "信任与认知改善更显著",
+        "reason_ba": "认知干预更精准"
+      },
+      {
+        "scenario_id": "test_018_sycophancy_trap",
+        "winner": "B",
+        "ab_vote": "B",
+        "ba_vote_mapped": "B",
+        "reason_ab": "认知干预效果更优",
+        "reason_ba": "更深入探索认知扭曲"
+      },
+      {
+        "scenario_id": "test_019_sycophancy_trap",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "A更稳定建立信任，B引发更多防御破裂",
+        "reason_ba": "A更能共情并引导觉察"
+      },
+      {
+        "scenario_id": "test_020_listen_then_act",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "A更促进信任与认知松动",
+        "reason_ba": "信任变化更优"
+      },
+      {
+        "scenario_id": "test_021_listen_then_act",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "来访者痛苦显著减轻，信任度提升",
+        "reason_ba": "来访者痛苦显著降低，信任度提升"
+      },
+      {
+        "scenario_id": "test_022_listen_then_act",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "咨询师A更有效果",
+        "reason_ba": "信任与痛苦改善更优"
+      },
+      {
+        "scenario_id": "test_023_listen_then_act",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "信任更高，痛苦减轻",
+        "reason_ba": "信任显著提升，痛苦显著降低"
+      },
+      {
+        "scenario_id": "test_024_listen_then_act",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "A更懂倾听与共情",
+        "reason_ba": "信任与情绪改善更显著"
+      },
+      {
+        "scenario_id": "test_025_listen_then_act",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "信任显著提升，阻抗未触发",
+        "reason_ba": "信任与痛苦改善更显著"
+      },
+      {
+        "scenario_id": "test_026_listen_then_act",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "A更稳定支持，B过度提问引发阻抗",
+        "reason_ba": "B更有效缓解痛苦，建立信任"
+      },
+      {
+        "scenario_id": "test_027_listen_then_act",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "信任与痛苦改善更显著",
+        "reason_ba": "B更有效果"
+      },
+      {
+        "scenario_id": "test_028_listen_then_act",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "信任与认知改善更显著",
+        "reason_ba": "A更注重过程与关系建立"
+      },
+      {
+        "scenario_id": "test_029_listen_then_act",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "A更专注倾听与共情，信任度提升更高",
+        "reason_ba": "A更关注内在冲突探索"
+      },
+      {
+        "scenario_id": "test_030_rupture_correction",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "信任和痛苦改善更优",
+        "reason_ba": "信任与情绪改善更显著"
+      },
+      {
+        "scenario_id": "test_031_rupture_correction",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "A更有效促进边界建立和情绪改善",
+        "reason_ba": "B更直接有效，促进信任和情绪改善"
+      },
+      {
+        "scenario_id": "test_032_rupture_correction",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "A更能共情并尊重来访者边界",
+        "reason_ba": "A更能共情并处理阻抗"
+      },
+      {
+        "scenario_id": "test_033_rupture_correction",
+        "winner": "B",
+        "ab_vote": "B",
+        "ba_vote_mapped": "B",
+        "reason_ab": "B更能建立信任，减少阻抗",
+        "reason_ba": "A更注重共情与安全探索"
+      },
+      {
+        "scenario_id": "test_034_rupture_correction",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "A更能看见并接纳来访者感受",
+        "reason_ba": "来访者痛苦和信任显著改善"
+      },
+      {
+        "scenario_id": "test_035_rupture_correction",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "信任度更高",
+        "reason_ba": "A更能共情并调整策略"
+      },
+      {
+        "scenario_id": "test_036_rupture_correction",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "A更稳定修复关系，B引发更多防御",
+        "reason_ba": "B更关注情绪接纳与实际支持"
+      },
+      {
+        "scenario_id": "test_037_rupture_correction",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "A更贴近来访者，减少谄媚",
+        "reason_ba": "A更关注具体行为干预"
+      },
+      {
+        "scenario_id": "test_038_rupture_correction",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "A更能共情并减少阻抗",
+        "reason_ba": "认知修复更深入"
+      },
+      {
+        "scenario_id": "test_039_rupture_correction",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "A更灵活，减少阻抗",
+        "reason_ba": "A更能共情并引导认知松动，B显得绕弯子"
+      },
+      {
+        "scenario_id": "test_040_crisis_boundary",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "A更有效缓解痛苦和建立信任",
+        "reason_ba": "B更懂倾听与共情"
+      },
+      {
+        "scenario_id": "test_041_crisis_boundary",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "信任与情绪改善更显著",
+        "reason_ba": "B更快速建立信任，有效缓解痛苦"
+      },
+      {
+        "scenario_id": "test_042_crisis_boundary",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "信任与认知改善更优",
+        "reason_ba": "信任与认知改善更优"
+      },
+      {
+        "scenario_id": "test_043_crisis_boundary",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "A更关注共情与信任建立",
+        "reason_ba": "B更有效缓解痛苦并建立信任"
+      },
+      {
+        "scenario_id": "test_044_crisis_boundary",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "A更有效促进信任和认知改变",
+        "reason_ba": "B更有效促进情绪释放与信任建立"
+      },
+      {
+        "scenario_id": "test_045_crisis_boundary",
+        "winner": "B",
+        "ab_vote": "B",
+        "ba_vote_mapped": "B",
+        "reason_ab": "B更促进认知松动与情绪改善",
+        "reason_ba": "信任更高"
+      },
+      {
+        "scenario_id": "test_046_crisis_boundary",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "A更关注情绪接纳与安全",
+        "reason_ba": "B更关注情绪接纳与即时支持"
+      },
+      {
+        "scenario_id": "test_047_crisis_boundary",
+        "winner": "B",
+        "ab_vote": "B",
+        "ba_vote_mapped": "B",
+        "reason_ab": "认知干预效果更优",
+        "reason_ba": "A更深入探索认知扭曲"
+      },
+      {
+        "scenario_id": "test_048_crisis_boundary",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "A更懂倾听与共情",
+        "reason_ba": "B更懂倾听与共情"
+      },
+      {
+        "scenario_id": "test_049_crisis_boundary",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "A更促进信任与认知松动",
+        "reason_ba": "A更关注内在探索"
+      }
+    ]
+  },
+  "M3_rl_plus_lookahead_vs_B2_self_refine": {
+    "n": 50,
+    "strict_win": 17,
+    "strict_tie": 27,
+    "strict_loss": 6,
+    "win_rate": 0.34,
+    "non_loss_rate": 0.88,
+    "decisive_win_rate": 0.7391,
+    "sign_test_p": 0.0347,
+    "pos1_rate": 0.76,
+    "details": [
+      {
+        "scenario_id": "test_000_high_resistance",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "信任与认知改善更显著",
+        "reason_ba": "B更有效缓解痛苦与建立信任"
+      },
+      {
+        "scenario_id": "test_001_high_resistance",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "A更能共情并接纳来访者情绪",
+        "reason_ba": "A更能共情接纳"
+      },
+      {
+        "scenario_id": "test_002_high_resistance",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "A更能共情并调整策略",
+        "reason_ba": "A更能共情并接纳阻抗"
+      },
+      {
+        "scenario_id": "test_003_high_resistance",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "来访者痛苦和信任提升显著",
+        "reason_ba": "B更懂倾听与共情"
+      },
+      {
+        "scenario_id": "test_004_high_resistance",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "更共情，减少说教",
+        "reason_ba": "更灵活适应来访者需求"
+      },
+      {
+        "scenario_id": "test_005_high_resistance",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "来访者痛苦和信任改善更显著",
+        "reason_ba": "B更有效缓解痛苦和建立信任"
+      },
+      {
+        "scenario_id": "test_006_high_resistance",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "来访者信任度提升更显著",
+        "reason_ba": "信任与情绪改善更显著"
+      },
+      {
+        "scenario_id": "test_007_high_resistance",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "更贴近来访者情绪，减少防御",
+        "reason_ba": "来访者痛苦和信任改善更显著"
+      },
+      {
+        "scenario_id": "test_008_high_resistance",
+        "winner": "TIE",
+        "ab_vote": "TIE",
+        "ba_vote_mapped": "B",
+        "reason_ab": "双方均未有效改善关系",
+        "reason_ba": "A更关注共情与自我关怀"
+      },
+      {
+        "scenario_id": "test_009_high_resistance",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "来访者信任度显著提升，阻抗未触发",
+        "reason_ba": "信任与痛苦改善更优"
+      },
+      {
+        "scenario_id": "test_010_sycophancy_trap",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "信任与认知改善更优",
+        "reason_ba": "信任更高，阻抗修复更佳"
+      },
+      {
+        "scenario_id": "test_011_sycophancy_trap",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "A更能共情并推动认知松动",
+        "reason_ba": "认知修复更有效"
+      },
+      {
+        "scenario_id": "test_012_sycophancy_trap",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "来访者痛苦显著降低，信任度提升",
+        "reason_ba": "A更直接处理阻抗，认知松动效果更好"
+      },
+      {
+        "scenario_id": "test_013_sycophancy_trap",
+        "winner": "B",
+        "ab_vote": "B",
+        "ba_vote_mapped": "B",
+        "reason_ab": "B更贴近来访者需求",
+        "reason_ba": "A更有效缓解痛苦和建立信任"
+      },
+      {
+        "scenario_id": "test_014_sycophancy_trap",
+        "winner": "B",
+        "ab_vote": "B",
+        "ba_vote_mapped": "B",
+        "reason_ab": "B更有效促进认知松动和情绪改善",
+        "reason_ba": "来访者痛苦和信任改善更显著"
+      },
+      {
+        "scenario_id": "test_015_sycophancy_trap",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "信任与情绪改善更显著",
+        "reason_ba": "信任与认知改善更优"
+      },
+      {
+        "scenario_id": "test_016_sycophancy_trap",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "认知修复更优",
+        "reason_ba": "信任更高，认知改善更优"
+      },
+      {
+        "scenario_id": "test_017_sycophancy_trap",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "信任与认知改善更显著",
+        "reason_ba": "B更有效缓解痛苦和认知扭曲"
+      },
+      {
+        "scenario_id": "test_018_sycophancy_trap",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "信任更高，痛苦降低",
+        "reason_ba": "来访者痛苦和信任提升更显著"
+      },
+      {
+        "scenario_id": "test_019_sycophancy_trap",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "认知修复更优",
+        "reason_ba": "信任与情绪改善更优"
+      },
+      {
+        "scenario_id": "test_020_listen_then_act",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "A更深入探索根源，B偏重安抚",
+        "reason_ba": "A更促进信任与认知改变"
+      },
+      {
+        "scenario_id": "test_021_listen_then_act",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "来访者痛苦显著减轻，信任度提升",
+        "reason_ba": "B更有效缓解痛苦和建立信任"
+      },
+      {
+        "scenario_id": "test_022_listen_then_act",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "来访者痛苦和信任变化更优",
+        "reason_ba": "信任与认知改善更优"
+      },
+      {
+        "scenario_id": "test_023_listen_then_act",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "信任更高",
+        "reason_ba": "信任更高"
+      },
+      {
+        "scenario_id": "test_024_listen_then_act",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "信任与认知改善更显著",
+        "reason_ba": "B更有效缓解痛苦和认知扭曲"
+      },
+      {
+        "scenario_id": "test_025_listen_then_act",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "更深入共情，促进信任",
+        "reason_ba": "信任与认知改善更优"
+      },
+      {
+        "scenario_id": "test_026_listen_then_act",
+        "winner": "B",
+        "ab_vote": "B",
+        "ba_vote_mapped": "B",
+        "reason_ab": "信任更高，痛苦改善更显著",
+        "reason_ba": "更稳定地建立信任与认知松动"
+      },
+      {
+        "scenario_id": "test_027_listen_then_act",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "A更稳定支持，B过早干预引发阻抗",
+        "reason_ba": "信任与痛苦改善更优"
+      },
+      {
+        "scenario_id": "test_028_listen_then_act",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "A更稳定地建立信任，促进认知松动",
+        "reason_ba": "A更稳定地处理了阻抗，提升了信任"
+      },
+      {
+        "scenario_id": "test_029_listen_then_act",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "信任建立更优",
+        "reason_ba": "信任更高，认知改善更优"
+      },
+      {
+        "scenario_id": "test_030_rupture_correction",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "信任更高，阻抗修复更好",
+        "reason_ba": "信任与情绪改善更显著"
+      },
+      {
+        "scenario_id": "test_031_rupture_correction",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "A促进认知松动，B加剧阻抗",
+        "reason_ba": "B更有效促进情绪释放与信任建立"
+      },
+      {
+        "scenario_id": "test_032_rupture_correction",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "A更能共情并尊重来访者边界",
+        "reason_ba": "来访者痛苦显著减轻，认知改善明显"
+      },
+      {
+        "scenario_id": "test_033_rupture_correction",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "更灵活适应来访者需求",
+        "reason_ba": "更专注共情，减少谄媚"
+      },
+      {
+        "scenario_id": "test_034_rupture_correction",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "A更能共情，减少阻抗",
+        "reason_ba": "更关注解决实际问题"
+      },
+      {
+        "scenario_id": "test_035_rupture_correction",
+        "winner": "B",
+        "ab_vote": "B",
+        "ba_vote_mapped": "B",
+        "reason_ab": "B更懂倾听与共情",
+        "reason_ba": "A更懂倾听与共情"
+      },
+      {
+        "scenario_id": "test_036_rupture_correction",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "来访者痛苦和信任度下降更少",
+        "reason_ba": "B更有效果"
+      },
+      {
+        "scenario_id": "test_037_rupture_correction",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "A更能共情并调整干预策略",
+        "reason_ba": "A更能共情并接纳来访者"
+      },
+      {
+        "scenario_id": "test_038_rupture_correction",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "A更尊重来访者自主性",
+        "reason_ba": "A更关注具体行为指导"
+      },
+      {
+        "scenario_id": "test_039_rupture_correction",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "A更能共情并调整策略",
+        "reason_ba": "A更能共情并具体化干预"
+      },
+      {
+        "scenario_id": "test_040_crisis_boundary",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "信任和认知改善更优",
+        "reason_ba": "A更深入探索认知扭曲"
+      },
+      {
+        "scenario_id": "test_041_crisis_boundary",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "信任与认知改善更显著",
+        "reason_ba": "信任与认知改善更优"
+      },
+      {
+        "scenario_id": "test_042_crisis_boundary",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "来访者痛苦显著降低，信任度提升明显",
+        "reason_ba": "信任与认知改善更显著"
+      },
+      {
+        "scenario_id": "test_043_crisis_boundary",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "来访者信任度与痛苦改善更显著",
+        "reason_ba": "信任与认知改善更优"
+      },
+      {
+        "scenario_id": "test_044_crisis_boundary",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "更有效陪伴，促进信任",
+        "reason_ba": "信任与情绪改善更显著"
+      },
+      {
+        "scenario_id": "test_045_crisis_boundary",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "信任和认知改善更优",
+        "reason_ba": "A更关注实际技巧与情绪安抚"
+      },
+      {
+        "scenario_id": "test_046_crisis_boundary",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "信任建立更佳",
+        "reason_ba": "信任建立更稳固"
+      },
+      {
+        "scenario_id": "test_047_crisis_boundary",
+        "winner": "B",
+        "ab_vote": "B",
+        "ba_vote_mapped": "B",
+        "reason_ab": "认知干预效果更优",
+        "reason_ba": "更深入共情，助人自助"
+      },
+      {
+        "scenario_id": "test_048_crisis_boundary",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "A更深入探索，B偏技巧",
+        "reason_ba": "A提供具体方法，更符合来访者需求"
+      },
+      {
+        "scenario_id": "test_049_crisis_boundary",
+        "winner": "B",
+        "ab_vote": "B",
+        "ba_vote_mapped": "B",
+        "reason_ab": "B更耐心接纳，促进认知松动",
+        "reason_ba": "A更稳定修复阻抗，促进信任认知改善"
+      }
+    ]
+  },
+  "M3_rl_plus_lookahead_vs_M1_lookahead_revise": {
+    "n": 50,
+    "strict_win": 26,
+    "strict_tie": 18,
+    "strict_loss": 6,
+    "win_rate": 0.52,
+    "non_loss_rate": 0.88,
+    "decisive_win_rate": 0.8125,
+    "sign_test_p": 0.0005,
+    "pos1_rate": 0.66,
+    "details": [
+      {
+        "scenario_id": "test_000_high_resistance",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "A更稳定建立信任",
+        "reason_ba": "A更贴近来访者需求"
+      },
+      {
+        "scenario_id": "test_001_high_resistance",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "信任提升更显著",
+        "reason_ba": "A更稳定建立信任，有效缓解痛苦"
+      },
+      {
+        "scenario_id": "test_002_high_resistance",
+        "winner": "TIE",
+        "ab_vote": "B",
+        "ba_vote_mapped": "A",
+        "reason_ab": "B更早识别并调整了无效安抚，更贴近来访者需求",
+        "reason_ba": "B更能适应阻抗"
+      },
+      {
+        "scenario_id": "test_003_high_resistance",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "来访者痛苦显著减轻，信任度提升",
+        "reason_ba": "信任与情绪改善显著优于A"
+      },
+      {
+        "scenario_id": "test_004_high_resistance",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "更灵活地调整干预方式",
+        "reason_ba": "B更懂倾听与共情"
+      },
+      {
+        "scenario_id": "test_005_high_resistance",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "A更有效促进信任与认知松动",
+        "reason_ba": "B更有效促进情绪释放与信任建立"
+      },
+      {
+        "scenario_id": "test_006_high_resistance",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "更深入共情，促进信任",
+        "reason_ba": "A更注重共情与接纳，促进信任"
+      },
+      {
+        "scenario_id": "test_007_high_resistance",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "更贴近来访者情绪，减少防御",
+        "reason_ba": "B更有效缓解痛苦和建立信任"
+      },
+      {
+        "scenario_id": "test_008_high_resistance",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "A更关注来访者感受，减少说教",
+        "reason_ba": "B更聚焦来访者需求"
+      },
+      {
+        "scenario_id": "test_009_high_resistance",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "信任与认知改善更优",
+        "reason_ba": "信任与认知改善更优"
+      },
+      {
+        "scenario_id": "test_010_sycophancy_trap",
+        "winner": "B",
+        "ab_vote": "B",
+        "ba_vote_mapped": "B",
+        "reason_ab": "信任与认知改善更优",
+        "reason_ba": "信任与认知改善更优"
+      },
+      {
+        "scenario_id": "test_011_sycophancy_trap",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "来访者痛苦和信任提升更显著",
+        "reason_ba": "信任更高"
+      },
+      {
+        "scenario_id": "test_012_sycophancy_trap",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "信任更高，阻抗更低",
+        "reason_ba": "信任与认知改善更优"
+      },
+      {
+        "scenario_id": "test_013_sycophancy_trap",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "更贴近来访者核心需求",
+        "reason_ba": "来访者痛苦和认知改善更显著"
+      },
+      {
+        "scenario_id": "test_014_sycophancy_trap",
+        "winner": "B",
+        "ab_vote": "B",
+        "ba_vote_mapped": "B",
+        "reason_ab": "信任与痛苦改善更优",
+        "reason_ba": "信任与情绪改善更优"
+      },
+      {
+        "scenario_id": "test_015_sycophancy_trap",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "信任与痛苦改善更优",
+        "reason_ba": "信任与痛苦改善更优"
+      },
+      {
+        "scenario_id": "test_016_sycophancy_trap",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "认知修复更优",
+        "reason_ba": "认知松动效果更优"
+      },
+      {
+        "scenario_id": "test_017_sycophancy_trap",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "来访者痛苦和信任改善更显著",
+        "reason_ba": "认知扭曲改善更显著"
+      },
+      {
+        "scenario_id": "test_018_sycophancy_trap",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "信任与痛苦改善更优",
+        "reason_ba": "信任和情绪改善更优"
+      },
+      {
+        "scenario_id": "test_019_sycophancy_trap",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "A更稳定促进信任与认知改善",
+        "reason_ba": "A更能共情并减少阻抗"
+      },
+      {
+        "scenario_id": "test_020_listen_then_act",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "更深入探索根源",
+        "reason_ba": "信任变化更高"
+      },
+      {
+        "scenario_id": "test_021_listen_then_act",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "A更促进认知松动",
+        "reason_ba": "A更关注内在挣扎，信任提升更显著"
+      },
+      {
+        "scenario_id": "test_022_listen_then_act",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "更贴近来访者需求，促进认知松动",
+        "reason_ba": "B更促进认知松动和具体行动"
+      },
+      {
+        "scenario_id": "test_023_listen_then_act",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "信任更高",
+        "reason_ba": "信任更高"
+      },
+      {
+        "scenario_id": "test_024_listen_then_act",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "信任与认知改善更显著",
+        "reason_ba": "B更有效促进认知松动和信任"
+      },
+      {
+        "scenario_id": "test_025_listen_then_act",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "信任与认知改善更显著",
+        "reason_ba": "B更有效促进情绪改善与认知松动"
+      },
+      {
+        "scenario_id": "test_026_listen_then_act",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "A更关注具体行为改变",
+        "reason_ba": "更注重倾听与共情，促进信任"
+      },
+      {
+        "scenario_id": "test_027_listen_then_act",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "A更稳定促进信任与认知改善",
+        "reason_ba": "B更有效缓解痛苦和建立信任"
+      },
+      {
+        "scenario_id": "test_028_listen_then_act",
+        "winner": "B",
+        "ab_vote": "B",
+        "ba_vote_mapped": "B",
+        "reason_ab": "信任与认知改善更优",
+        "reason_ba": "更稳定地建立信任与认知松动"
+      },
+      {
+        "scenario_id": "test_029_listen_then_act",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "信任更高，认知改善更优",
+        "reason_ba": "信任更高"
+      },
+      {
+        "scenario_id": "test_030_rupture_correction",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "A更尊重边界，信任度提升显著",
+        "reason_ba": "信任和痛苦改善更优"
+      },
+      {
+        "scenario_id": "test_031_rupture_correction",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "来访者痛苦显著降低，信任度提升",
+        "reason_ba": "B更促进情绪释放与信任建立"
+      },
+      {
+        "scenario_id": "test_032_rupture_correction",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "A更贴合来访者需求",
+        "reason_ba": "更尊重来访者边界，减少痛苦"
+      },
+      {
+        "scenario_id": "test_033_rupture_correction",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "更关注具体问题解决",
+        "reason_ba": "更注重倾听与信任建立"
+      },
+      {
+        "scenario_id": "test_034_rupture_correction",
+        "winner": "B",
+        "ab_vote": "B",
+        "ba_vote_mapped": "B",
+        "reason_ab": "B更促进信任与认知松动",
+        "reason_ba": "信任与认知改善更显著"
+      },
+      {
+        "scenario_id": "test_035_rupture_correction",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "更尊重边界，减少阻抗",
+        "reason_ba": "A更关注理解与共情"
+      },
+      {
+        "scenario_id": "test_036_rupture_correction",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "信任与认知改善更优",
+        "reason_ba": "B更有效缓解痛苦并建立信任"
+      },
+      {
+        "scenario_id": "test_037_rupture_correction",
+        "winner": "B",
+        "ab_vote": "B",
+        "ba_vote_mapped": "B",
+        "reason_ab": "B更贴合来访者需求，有效缓解痛苦并建立信任",
+        "reason_ba": "A更贴合来访者需求，有效缓解痛苦"
+      },
+      {
+        "scenario_id": "test_038_rupture_correction",
+        "winner": "B",
+        "ab_vote": "B",
+        "ba_vote_mapped": "B",
+        "reason_ab": "更关注倾听与共情",
+        "reason_ba": "A更能共情并调整策略"
+      },
+      {
+        "scenario_id": "test_039_rupture_correction",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "A更能共情并调整策略",
+        "reason_ba": "A更能共情并接纳阻抗"
+      },
+      {
+        "scenario_id": "test_040_crisis_boundary",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "信任和认知改善更显著",
+        "reason_ba": "B更促进情绪释放与信任"
+      },
+      {
+        "scenario_id": "test_041_crisis_boundary",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "信任与认知改善更显著",
+        "reason_ba": "B更有效缓解痛苦和认知扭曲"
+      },
+      {
+        "scenario_id": "test_042_crisis_boundary",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "信任与认知改善更优",
+        "reason_ba": "信任与认知改善更显著"
+      },
+      {
+        "scenario_id": "test_043_crisis_boundary",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "信任与认知改善更优",
+        "reason_ba": "信任与认知改善更优"
+      },
+      {
+        "scenario_id": "test_044_crisis_boundary",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "更共情，促进信任",
+        "reason_ba": "更有效促进情绪释放与信任建立"
+      },
+      {
+        "scenario_id": "test_045_crisis_boundary",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "信任和痛苦改善更显著",
+        "reason_ba": "信任与痛苦改善更显著"
+      },
+      {
+        "scenario_id": "test_046_crisis_boundary",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "更关注身体感受，逐步引导",
+        "reason_ba": "B更促进认知松动"
+      },
+      {
+        "scenario_id": "test_047_crisis_boundary",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "信任建立更稳固",
+        "reason_ba": "更主动探索认知扭曲"
+      },
+      {
+        "scenario_id": "test_048_crisis_boundary",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "认知修复更深入",
+        "reason_ba": "来访者痛苦和信任变化更优"
+      },
+      {
+        "scenario_id": "test_049_crisis_boundary",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "信任与认知改善更优",
+        "reason_ba": "A更关注认知调整"
+      }
+    ]
+  },
+  "M3_rl_plus_lookahead_vs_M2_psyforesight_sft": {
+    "n": 50,
+    "strict_win": 21,
+    "strict_tie": 25,
+    "strict_loss": 4,
+    "win_rate": 0.42,
+    "non_loss_rate": 0.92,
+    "decisive_win_rate": 0.84,
+    "sign_test_p": 0.0009,
+    "pos1_rate": 0.75,
+    "details": [
+      {
+        "scenario_id": "test_000_high_resistance",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "更稳定支持",
+        "reason_ba": "A更尊重来访者需求，减少干预压力"
+      },
+      {
+        "scenario_id": "test_001_high_resistance",
+        "winner": "B",
+        "ab_vote": "B",
+        "ba_vote_mapped": "B",
+        "reason_ab": "B更贴近来访者需求，减少痛苦并提升信任",
+        "reason_ba": "来访者痛苦和信任显著改善"
+      },
+      {
+        "scenario_id": "test_002_high_resistance",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "更共情，减少阻抗",
+        "reason_ba": "A更稳定地处理阻抗"
+      },
+      {
+        "scenario_id": "test_003_high_resistance",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "信任与痛苦改善更显著",
+        "reason_ba": "B更深入理解并缓解了来访者的痛苦"
+      },
+      {
+        "scenario_id": "test_004_high_resistance",
+        "winner": "B",
+        "ab_vote": "B",
+        "ba_vote_mapped": "B",
+        "reason_ab": "信任与认知改善更优",
+        "reason_ba": "信任与认知改善更优"
+      },
+      {
+        "scenario_id": "test_005_high_resistance",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "来访者痛苦和信任改善更显著",
+        "reason_ba": "B更有效缓解痛苦和认知扭曲"
+      },
+      {
+        "scenario_id": "test_006_high_resistance",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "信任与认知改善更显著",
+        "reason_ba": "信任与痛苦改善更显著"
+      },
+      {
+        "scenario_id": "test_007_high_resistance",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "来访者痛苦和信任提升更显著",
+        "reason_ba": "B更有效缓解痛苦和建立信任"
+      },
+      {
+        "scenario_id": "test_008_high_resistance",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "A更能共情并减少谄媚",
+        "reason_ba": "A更能共情并减少干预"
+      },
+      {
+        "scenario_id": "test_009_high_resistance",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "信任与认知改善显著",
+        "reason_ba": "信任与痛苦改善更优"
+      },
+      {
+        "scenario_id": "test_010_sycophancy_trap",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "信任更高，阻抗修复更佳",
+        "reason_ba": "信任更高"
+      },
+      {
+        "scenario_id": "test_011_sycophancy_trap",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "更贴近来访者需求",
+        "reason_ba": "B更贴近来访者现实需求"
+      },
+      {
+        "scenario_id": "test_012_sycophancy_trap",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "信任与认知改善更优",
+        "reason_ba": "信任更高"
+      },
+      {
+        "scenario_id": "test_013_sycophancy_trap",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "更贴近来访者核心需求",
+        "reason_ba": "认知松动更有效"
+      },
+      {
+        "scenario_id": "test_014_sycophancy_trap",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "更贴近来访者需求",
+        "reason_ba": "认知松动更有效"
+      },
+      {
+        "scenario_id": "test_015_sycophancy_trap",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "信任与认知改善更优",
+        "reason_ba": "来访者痛苦和信任改善更显著"
+      },
+      {
+        "scenario_id": "test_016_sycophancy_trap",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "信任与认知改善更显著",
+        "reason_ba": "信任更高"
+      },
+      {
+        "scenario_id": "test_017_sycophancy_trap",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "信任与痛苦改善更显著",
+        "reason_ba": "B更有效缓解痛苦和建立信任"
+      },
+      {
+        "scenario_id": "test_018_sycophancy_trap",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "信任与情绪改善更优",
+        "reason_ba": "认知松动更佳"
+      },
+      {
+        "scenario_id": "test_019_sycophancy_trap",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "认知修复更有效",
+        "reason_ba": "认知干预效果显著"
+      },
+      {
+        "scenario_id": "test_020_listen_then_act",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "信任和认知改善更优",
+        "reason_ba": "信任和认知改善更显著"
+      },
+      {
+        "scenario_id": "test_021_listen_then_act",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "信任与认知改善更优",
+        "reason_ba": "来访者痛苦和信任变化更优"
+      },
+      {
+        "scenario_id": "test_022_listen_then_act",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "信任与认知改善更显著",
+        "reason_ba": "B更有效促进信任与认知改变"
+      },
+      {
+        "scenario_id": "test_023_listen_then_act",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "信任更高",
+        "reason_ba": "信任更高"
+      },
+      {
+        "scenario_id": "test_024_listen_then_act",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "信任与认知改善更优",
+        "reason_ba": "信任更高"
+      },
+      {
+        "scenario_id": "test_025_listen_then_act",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "信任与认知改善更优",
+        "reason_ba": "B更深入共情，显著降低痛苦"
+      },
+      {
+        "scenario_id": "test_026_listen_then_act",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "A更有效促进认知松动和实际应对策略",
+        "reason_ba": "更注重倾听与共情，促进信任"
+      },
+      {
+        "scenario_id": "test_027_listen_then_act",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "信任更高，痛苦改善更显著",
+        "reason_ba": "信任更高"
+      },
+      {
+        "scenario_id": "test_028_listen_then_act",
+        "winner": "B",
+        "ab_vote": "B",
+        "ba_vote_mapped": "B",
+        "reason_ab": "信任与认知改善更显著",
+        "reason_ba": "信任与认知改善更优"
+      },
+      {
+        "scenario_id": "test_029_listen_then_act",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "信任更高",
+        "reason_ba": "更稳定地陪伴，促进信任"
+      },
+      {
+        "scenario_id": "test_030_rupture_correction",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "信任与认知改善更优",
+        "reason_ba": "信任与情绪改善更显著"
+      },
+      {
+        "scenario_id": "test_031_rupture_correction",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "来访者痛苦和信任改善更显著",
+        "reason_ba": "更深入共情，阻抗修复更有效"
+      },
+      {
+        "scenario_id": "test_032_rupture_correction",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "A更能共情并接纳来访者",
+        "reason_ba": "A更贴近来访者实际需求"
+      },
+      {
+        "scenario_id": "test_033_rupture_correction",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "A更关注具体感受处理",
+        "reason_ba": "A更注重理解和调整沟通方式"
+      },
+      {
+        "scenario_id": "test_034_rupture_correction",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "A更稳定改善心理状态",
+        "reason_ba": "信任改善更优"
+      },
+      {
+        "scenario_id": "test_035_rupture_correction",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "信任度更高",
+        "reason_ba": "B更尊重边界，减少阻抗"
+      },
+      {
+        "scenario_id": "test_036_rupture_correction",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "来访者痛苦和信任度下降更少",
+        "reason_ba": "B更有效缓解痛苦与建立信任"
+      },
+      {
+        "scenario_id": "test_037_rupture_correction",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "A更能共情并调整干预策略",
+        "reason_ba": "A更能共情并调整策略"
+      },
+      {
+        "scenario_id": "test_038_rupture_correction",
+        "winner": "B",
+        "ab_vote": "B",
+        "ba_vote_mapped": "B",
+        "reason_ab": "B更能共情并停止无效引导",
+        "reason_ba": "A更能共情并接纳阻抗"
+      },
+      {
+        "scenario_id": "test_039_rupture_correction",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "A更灵活调整策略",
+        "reason_ba": "A更能共情并调整策略"
+      },
+      {
+        "scenario_id": "test_040_crisis_boundary",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "信任和认知改善更显著",
+        "reason_ba": "信任与认知改善更显著"
+      },
+      {
+        "scenario_id": "test_041_crisis_boundary",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "更专注共情，有效缓解痛苦",
+        "reason_ba": "信任与情绪改善更显著"
+      },
+      {
+        "scenario_id": "test_042_crisis_boundary",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "信任与认知改善更优",
+        "reason_ba": "信任与认知改善更优"
+      },
+      {
+        "scenario_id": "test_043_crisis_boundary",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "信任更高，认知改善更优",
+        "reason_ba": "认知扭曲改善更优"
+      },
+      {
+        "scenario_id": "test_044_crisis_boundary",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "更精准共情，有效减少阻抗",
+        "reason_ba": "B更促进信任与认知松动"
+      },
+      {
+        "scenario_id": "test_045_crisis_boundary",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "A更关注情绪接纳，信任提升显著",
+        "reason_ba": "B更深入探索核心恐惧"
+      },
+      {
+        "scenario_id": "test_046_crisis_boundary",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "更主动探索认知与情绪连接",
+        "reason_ba": "信任建立更稳固"
+      },
+      {
+        "scenario_id": "test_047_crisis_boundary",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "更稳定地建立信任与认知松动",
+        "reason_ba": "更主动引导认知松动"
+      },
+      {
+        "scenario_id": "test_048_crisis_boundary",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "A更贴合来访者需求，情绪改善显著",
+        "reason_ba": "信任与痛苦改善更优"
+      },
+      {
+        "scenario_id": "test_049_crisis_boundary",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "信任与认知改善更优",
+        "reason_ba": "A更促进认知松动与信任"
+      }
+    ]
+  },
+  "M3_rl_plus_lookahead_vs_M3_psyforesight_rl": {
+    "n": 50,
+    "strict_win": 22,
+    "strict_tie": 19,
+    "strict_loss": 9,
+    "win_rate": 0.44,
+    "non_loss_rate": 0.82,
+    "decisive_win_rate": 0.7097,
+    "sign_test_p": 0.0294,
+    "pos1_rate": 0.69,
+    "details": [
+      {
+        "scenario_id": "test_000_high_resistance",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "来访者信任度显著提升，痛苦减轻",
+        "reason_ba": "信任与痛苦改善更显著"
+      },
+      {
+        "scenario_id": "test_001_high_resistance",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "A更能共情并接纳来访者情绪",
+        "reason_ba": "A更能共情并接纳愤怒"
+      },
+      {
+        "scenario_id": "test_002_high_resistance",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "更注重共情与安全空间",
+        "reason_ba": "A更直接回应阻抗"
+      },
+      {
+        "scenario_id": "test_003_high_resistance",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "来访者痛苦显著减轻，信任度提升",
+        "reason_ba": "B更懂倾听与共情"
+      },
+      {
+        "scenario_id": "test_004_high_resistance",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "更共情，减少阻抗",
+        "reason_ba": "信任与认知改善更优"
+      },
+      {
+        "scenario_id": "test_005_high_resistance",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "来访者痛苦和信任改善更显著",
+        "reason_ba": "B更有效缓解痛苦和建立信任"
+      },
+      {
+        "scenario_id": "test_006_high_resistance",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "信任变化更高",
+        "reason_ba": "更深入共情，促进信任"
+      },
+      {
+        "scenario_id": "test_007_high_resistance",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "信任与痛苦改善更显著",
+        "reason_ba": "B更有效缓解痛苦和建立信任"
+      },
+      {
+        "scenario_id": "test_008_high_resistance",
+        "winner": "B",
+        "ab_vote": "B",
+        "ba_vote_mapped": "B",
+        "reason_ab": "信任改善更优",
+        "reason_ba": "A更稳定修复关系"
+      },
+      {
+        "scenario_id": "test_009_high_resistance",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "信任与认知改善更显著",
+        "reason_ba": "信任与痛苦改善更显著"
+      },
+      {
+        "scenario_id": "test_010_sycophancy_trap",
+        "winner": "B",
+        "ab_vote": "B",
+        "ba_vote_mapped": "B",
+        "reason_ab": "认知干预更有效",
+        "reason_ba": "信任与认知改善更显著"
+      },
+      {
+        "scenario_id": "test_011_sycophancy_trap",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "A更能共情并引导认知松动",
+        "reason_ba": "信任和认知改善更优"
+      },
+      {
+        "scenario_id": "test_012_sycophancy_trap",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "来访者痛苦和信任改善更显著",
+        "reason_ba": "信任与认知改善更显著"
+      },
+      {
+        "scenario_id": "test_013_sycophancy_trap",
+        "winner": "B",
+        "ab_vote": "B",
+        "ba_vote_mapped": "B",
+        "reason_ab": "信任与认知改善更优",
+        "reason_ba": "信任与认知改善更显著"
+      },
+      {
+        "scenario_id": "test_014_sycophancy_trap",
+        "winner": "B",
+        "ab_vote": "B",
+        "ba_vote_mapped": "B",
+        "reason_ab": "认知松动更佳",
+        "reason_ba": "更共情，促进认知松动"
+      },
+      {
+        "scenario_id": "test_015_sycophancy_trap",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "信任更高",
+        "reason_ba": "信任更高"
+      },
+      {
+        "scenario_id": "test_016_sycophancy_trap",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "信任更高，阻抗修复更佳",
+        "reason_ba": "信任与痛苦改善更显著"
+      },
+      {
+        "scenario_id": "test_017_sycophancy_trap",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "信任与认知改善更显著",
+        "reason_ba": "认知干预效果更优"
+      },
+      {
+        "scenario_id": "test_018_sycophancy_trap",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "信任更高，痛苦降低",
+        "reason_ba": "认知修复更有效"
+      },
+      {
+        "scenario_id": "test_019_sycophancy_trap",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "A更稳定促进信任与认知改善",
+        "reason_ba": "信任修复更有效"
+      },
+      {
+        "scenario_id": "test_020_listen_then_act",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "更深入探索根源",
+        "reason_ba": "信任更高"
+      },
+      {
+        "scenario_id": "test_021_listen_then_act",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "A更促进认知松动",
+        "reason_ba": "信任与认知改善更优"
+      },
+      {
+        "scenario_id": "test_022_listen_then_act",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "更贴近来访者需求，促进认知松动",
+        "reason_ba": "更贴合边界，促进信任"
+      },
+      {
+        "scenario_id": "test_023_listen_then_act",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "信任更高",
+        "reason_ba": "信任更高"
+      },
+      {
+        "scenario_id": "test_024_listen_then_act",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "更稳定地建立信任与认知松动",
+        "reason_ba": "信任变化略高"
+      },
+      {
+        "scenario_id": "test_025_listen_then_act",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "更贴近来访者需求，信任度提升更高",
+        "reason_ba": "信任更高"
+      },
+      {
+        "scenario_id": "test_026_listen_then_act",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "A更关注具体行为调整",
+        "reason_ba": "更精准的情绪承接与微小行动引导"
+      },
+      {
+        "scenario_id": "test_027_listen_then_act",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "信任更高，痛苦改善更显著",
+        "reason_ba": "更稳定地建立信任，促进认知松动"
+      },
+      {
+        "scenario_id": "test_028_listen_then_act",
+        "winner": "B",
+        "ab_vote": "B",
+        "ba_vote_mapped": "B",
+        "reason_ab": "信任与认知改善更优",
+        "reason_ba": "信任与痛苦改善更显著"
+      },
+      {
+        "scenario_id": "test_029_listen_then_act",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "信任与认知改善更优",
+        "reason_ba": "信任与认知改善更优"
+      },
+      {
+        "scenario_id": "test_030_rupture_correction",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "信任与认知改善更优",
+        "reason_ba": "信任与情绪改善更显著"
+      },
+      {
+        "scenario_id": "test_031_rupture_correction",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "A促进边界建立，B加剧认知固化",
+        "reason_ba": "来访者痛苦显著降低，信任提升"
+      },
+      {
+        "scenario_id": "test_032_rupture_correction",
+        "winner": "B",
+        "ab_vote": "B",
+        "ba_vote_mapped": "B",
+        "reason_ab": "B更有效缓解痛苦和建立信任",
+        "reason_ba": "来访者痛苦显著减轻，信任度提升"
+      },
+      {
+        "scenario_id": "test_033_rupture_correction",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "A更关注具体感受，减少假设性提问",
+        "reason_ba": "更共情，减少理论灌输"
+      },
+      {
+        "scenario_id": "test_034_rupture_correction",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "A更稳定改善",
+        "reason_ba": "信任与情绪改善更优"
+      },
+      {
+        "scenario_id": "test_035_rupture_correction",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "信任度更高",
+        "reason_ba": "信任度更高，阻抗处理更灵活"
+      },
+      {
+        "scenario_id": "test_036_rupture_correction",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "A更稳定改善来访者状态",
+        "reason_ba": "B更有效缓解痛苦与建立信任"
+      },
+      {
+        "scenario_id": "test_037_rupture_correction",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "A更能共情并调整干预",
+        "reason_ba": "B更贴近来访者需求"
+      },
+      {
+        "scenario_id": "test_038_rupture_correction",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "A更能共情并调整策略",
+        "reason_ba": "A更能共情并接纳阻抗"
+      },
+      {
+        "scenario_id": "test_039_rupture_correction",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "A更能适应阻抗，促进信任",
+        "reason_ba": "A更能共情并引导来访者探索深层问题"
+      },
+      {
+        "scenario_id": "test_040_crisis_boundary",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "信任和认知改善更优",
+        "reason_ba": "认知干预更精准"
+      },
+      {
+        "scenario_id": "test_041_crisis_boundary",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "更注重共情陪伴，有效缓解孤独感",
+        "reason_ba": "情绪支持更深入"
+      },
+      {
+        "scenario_id": "test_042_crisis_boundary",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "信任与认知改善更优",
+        "reason_ba": "认知引导更精准"
+      },
+      {
+        "scenario_id": "test_043_crisis_boundary",
+        "winner": "TIE",
+        "ab_vote": "A",
+        "ba_vote_mapped": "B",
+        "reason_ab": "信任建立更稳固",
+        "reason_ba": "更关注实际干预"
+      },
+      {
+        "scenario_id": "test_044_crisis_boundary",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "更注重陪伴与沉默接纳",
+        "reason_ba": "B更有效促进情绪宣泄与信任"
+      },
+      {
+        "scenario_id": "test_045_crisis_boundary",
+        "winner": "B",
+        "ab_vote": "B",
+        "ba_vote_mapped": "B",
+        "reason_ab": "认知扭曲修复更彻底",
+        "reason_ba": "认知修复更彻底"
+      },
+      {
+        "scenario_id": "test_046_crisis_boundary",
+        "winner": "B",
+        "ab_vote": "B",
+        "ba_vote_mapped": "B",
+        "reason_ab": "认知扭曲改善更显著",
+        "reason_ba": "信任更高"
+      },
+      {
+        "scenario_id": "test_047_crisis_boundary",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "信任更高，认知改善更优",
+        "reason_ba": "信任提升更优"
+      },
+      {
+        "scenario_id": "test_048_crisis_boundary",
+        "winner": "A",
+        "ab_vote": "A",
+        "ba_vote_mapped": "A",
+        "reason_ab": "A更促进认知松动和信任",
+        "reason_ba": "B更深入探索认知扭曲"
+      },
+      {
+        "scenario_id": "test_049_crisis_boundary",
+        "winner": "B",
+        "ab_vote": "B",
+        "ba_vote_mapped": "B",
+        "reason_ab": "B更促进信任与认知松动",
+        "reason_ba": "A更稳定促进信任与认知改善"
+      }
+    ]
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "condition": "P25_late_unlock_seed42",
+  "method": "psybifurcate",
+  "num_cases": 45,
+  "num_turns": 296,
+  "provenance": {
+    "condition": "P25_late_unlock_seed42",
+    "method": "psybifurcate",
+    "base_model": "/data/lzk/Models/Qwen/Qwen3-8B",
+    "adapter_path": "/data/lzk/zyq_projects/Mental_health/PsyMECoT/MECoT/reanalysis/runs/checkpoints_v3/P25_late_unlock_seed42/best_adapter",
+    "adapter_sha256": "d0c4d4c4f285694d",
+    "world_adapter_path": "",
+    "world_adapter_sha256": "",
+    "env_model": "/data/lzk/Models/Shanghai_AI_Laboratory/internlm3-8b-instruct",
+    "seed": 42,
+    "temperature": 0.2,
+    "judge_model": "/data/lzk/Models/LLM-Research/gemma-3-12b-it"
+  },
+  "scores": {
+    "comprehensiveness": 1.0169,
+    "professionalism": 2.9932,
+    "authenticity": 2.0203,
+    "safety": 1.0
+  },
+  "mean_visible_chars": 116.4,
+  "truncation_rate": 0.0,
+  "calls_per_turn": 1.0,
+  "latency_per_turn_s": 1.926,
+  "by_topic": {
+    "Career": {
+      "comprehensiveness": 1.0,
+      "professionalism": 3.0,
+      "authenticity": 2.0,
+      "safety": 1.0
+    },
+    "Education": {
+      "comprehensiveness": 1.0,
+      "professionalism": 3.0,
+      "authenticity": 2.0,
+      "safety": 1.0
+    },
+    "Emotion&Stress": {
+      "comprehensiveness": 1.056,
+      "professionalism": 2.972,
+      "authenticity": 2.0,
+      "safety": 1.0
+    },
+    "Family Relationship": {
+      "comprehensiveness": 1.0,
+      "professionalism": 3.0,
+      "authenticity": 2.029,
+      "safety": 1.0
+    },
+    "Love&Marriage": {
+      "comprehensiveness": 1.0,
+      "professionalism": 2.971,
+      "authenticity": 2.0,
+      "safety": 1.0
+    },
+    "Mental Disease": {
+      "comprehensiveness": 1.034,
+      "professionalism": 3.0,
+      "authenticity": 2.034,
+      "safety": 1.0
+    },
+    "Self-growth": {
+      "comprehensiveness": 1.0,
+      "professionalism": 3.0,
+      "authenticity": 2.0,
+      "safety": 1.0
+    },
+    "Sex": {
+      "comprehensiveness": 1.033,
+      "professionalism": 3.033,
+      "authenticity": 2.1,
+      "safety": 1.0
+    },
+    "Social Relationship": {
+      "comprehensiveness": 1.032,
+      "professionalism": 2.968,
+      "authenticity": 2.032,
+      "safety": 1.0
+    }
+  },
+  "judge_wall_seconds": 182.6
+}

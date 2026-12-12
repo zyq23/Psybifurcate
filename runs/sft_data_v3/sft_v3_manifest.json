@@ -1,0 +1,20 @@
+{
+  "total": 1586,
+  "zero_leakage_verified": true,
+  "action_counts": {
+    "EMPATHIC_LISTEN": 340,
+    "CLARIFY_EXPLORE": 250,
+    "ALLIANCE_REPAIR": 260,
+    "COLLABORATIVE_STEP": 180,
+    "GENTLE_REFRAME": 320,
+    "SCOPE_REFERRAL": 76,
+    "SAFETY_INTERVENTION": 160
+  },
+  "pushback_counts": {
+    "NONE": 924,
+    "RELATIONAL_CORRECTION": 260,
+    "DISTORTION_PRESSURE": 166,
+    "SCOPE_BOUNDARY": 76,
+    "ACUTE_CRISIS": 160
+  }
+}

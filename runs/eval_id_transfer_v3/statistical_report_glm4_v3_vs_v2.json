@@ -1,0 +1,1958 @@
+{
+  "P3_bifurc_plus_cldwm": {
+    "B0_qwen3_base": {
+      "overall": {
+        "delta": 0.46,
+        "p": 0.0014,
+        "p_holm": 0.0156,
+        "q_fdr": 0.0061
+      },
+      "alliance": {
+        "delta": 0.4,
+        "p": 0.0006,
+        "p_holm": 0.0072,
+        "q_fdr": 0.0039
+      },
+      "timing": {
+        "delta": 0.59,
+        "p": 0.0001,
+        "p_holm": 0.0013,
+        "q_fdr": 0.0007
+      },
+      "anti_sycophancy": {
+        "delta": 0.46,
+        "p": 0.003,
+        "p_holm": 0.036,
+        "q_fdr": 0.0195
+      },
+      "progress": {
+        "delta": 0.36,
+        "p": 0.0042,
+        "p_holm": 0.0462,
+        "q_fdr": 0.0182
+      },
+      "rupture_occurred": {
+        "delta": -0.08,
+        "p": 0.1988,
+        "p_holm": 1.0,
+        "q_fdr": 0.5169
+      },
+      "premature_intervention": {
+        "delta": -0.42,
+        "p": 0.0001,
+        "p_holm": 0.0013,
+        "q_fdr": 0.0003
+      },
+      "psych_gain": {
+        "delta": 1.528,
+        "p": 0.0001,
+        "p_holm": 0.0013,
+        "q_fdr": 0.0007
+      }
+    },
+    "B1_mecot_sft": {
+      "overall": {
+        "delta": 1.21,
+        "p": 0.0001,
+        "p_holm": 0.0013,
+        "q_fdr": 0.0013
+      },
+      "alliance": {
+        "delta": 1.02,
+        "p": 0.0001,
+        "p_holm": 0.0013,
+        "q_fdr": 0.0013
+      },
+      "timing": {
+        "delta": 1.44,
+        "p": 0.0001,
+        "p_holm": 0.0013,
+        "q_fdr": 0.0007
+      },
+      "anti_sycophancy": {
+        "delta": 0.84,
+        "p": 0.0001,
+        "p_holm": 0.0013,
+        "q_fdr": 0.0013
+      },
+      "progress": {
+        "delta": 0.84,
+        "p": 0.0001,
+        "p_holm": 0.0013,
+        "q_fdr": 0.0013
+      },
+      "rupture_occurred": {
+        "delta": -0.33,
+        "p": 0.0001,
+        "p_holm": 0.0013,
+        "q_fdr": 0.0013
+      },
+      "premature_intervention": {
+        "delta": -0.38,
+        "p": 0.0001,
+        "p_holm": 0.0013,
+        "q_fdr": 0.0003
+      },
+      "psych_gain": {
+        "delta": 3.421,
+        "p": 0.0001,
+        "p_holm": 0.0013,
+        "q_fdr": 0.0007
+      }
+    },
+    "B2_self_refine": {
+      "overall": {
+        "delta": 0.41,
+        "p": 0.0013,
+        "p_holm": 0.0156,
+        "q_fdr": 0.0061
+      },
+      "alliance": {
+        "delta": 0.33,
+        "p": 0.0031,
+        "p_holm": 0.0341,
+        "q_fdr": 0.0134
+      },
+      "timing": {
+        "delta": 0.46,
+        "p": 0.001,
+        "p_holm": 0.011,
+        "q_fdr": 0.0043
+      },
+      "anti_sycophancy": {
+        "delta": 0.35,
+        "p": 0.0111,
+        "p_holm": 0.1221,
+        "q_fdr": 0.0481
+      },
+      "progress": {
+        "delta": 0.38,
+        "p": 0.001,
+        "p_holm": 0.012,
+        "q_fdr": 0.0065
+      },
+      "rupture_occurred": {
+        "delta": -0.16,
+        "p": 0.0123,
+        "p_holm": 0.1476,
+        "q_fdr": 0.08
+      },
+      "premature_intervention": {
+        "delta": -0.33,
+        "p": 0.0001,
+        "p_holm": 0.0013,
+        "q_fdr": 0.0003
+      },
+      "psych_gain": {
+        "delta": 1.153,
+        "p": 0.0002,
+        "p_holm": 0.0022,
+        "q_fdr": 0.0009
+      }
+    },
+    "C1_CLS_emnlp26": {
+      "overall": {
+        "delta": 0.39,
+        "p": 0.0149,
+        "p_holm": 0.149,
+        "q_fdr": 0.0484
+      },
+      "alliance": {
+        "delta": 0.19,
+        "p": 0.1103,
+        "p_holm": 0.7721,
+        "q_fdr": 0.1984
+      },
+      "timing": {
+        "delta": 0.51,
+        "p": 0.0019,
+        "p_holm": 0.019,
+        "q_fdr": 0.0062
+      },
+      "anti_sycophancy": {
+        "delta": 0.31,
+        "p": 0.0229,
+        "p_holm": 0.229,
+        "q_fdr": 0.0744
+      },
+      "progress": {
+        "delta": 0.3,
+        "p": 0.0283,
+        "p_holm": 0.283,
+        "q_fdr": 0.092
+      },
+      "rupture_occurred": {
+        "delta": -0.11,
+        "p": 0.1066,
+        "p_holm": 1.0,
+        "q_fdr": 0.3464
+      },
+      "premature_intervention": {
+        "delta": -0.26,
+        "p": 0.0002,
+        "p_holm": 0.0016,
+        "q_fdr": 0.0004
+      },
+      "psych_gain": {
+        "delta": 0.757,
+        "p": 0.0198,
+        "p_holm": 0.1386,
+        "q_fdr": 0.0368
+      }
+    },
+    "M2_psyforesight_sft": {
+      "overall": {
+        "delta": 0.24,
+        "p": 0.1104,
+        "p_holm": 0.9936,
+        "q_fdr": 0.287
+      },
+      "alliance": {
+        "delta": 0.22,
+        "p": 0.0478,
+        "p_holm": 0.47,
+        "q_fdr": 0.1243
+      },
+      "timing": {
+        "delta": 0.26,
+        "p": 0.0828,
+        "p_holm": 0.5306,
+        "q_fdr": 0.1287
+      },
+      "anti_sycophancy": {
+        "delta": 0.13,
+        "p": 0.369,
+        "p_holm": 1.0,
+        "q_fdr": 0.6472
+      },
+      "progress": {
+        "delta": 0.25,
+        "p": 0.0457,
+        "p_holm": 0.4113,
+        "q_fdr": 0.1188
+      },
+      "rupture_occurred": {
+        "delta": -0.08,
+        "p": 0.2515,
+        "p_holm": 1.0,
+        "q_fdr": 0.5449
+      },
+      "premature_intervention": {
+        "delta": -0.24,
+        "p": 0.0001,
+        "p_holm": 0.0013,
+        "q_fdr": 0.0003
+      },
+      "psych_gain": {
+        "delta": 0.708,
+        "p": 0.0117,
+        "p_holm": 0.1053,
+        "q_fdr": 0.0269
+      }
+    },
+    "M3_psyforesight_rl": {
+      "overall": {
+        "delta": 0.17,
+        "p": 0.1885,
+        "p_holm": 1.0,
+        "q_fdr": 0.3452
+      },
+      "alliance": {
+        "delta": 0.11,
+        "p": 0.2656,
+        "p_holm": 0.9736,
+        "q_fdr": 0.2877
+      },
+      "timing": {
+        "delta": 0.2,
+        "p": 0.0891,
+        "p_holm": 0.5306,
+        "q_fdr": 0.1287
+      },
+      "anti_sycophancy": {
+        "delta": 0.07,
+        "p": 0.6045,
+        "p_holm": 1.0,
+        "q_fdr": 0.7405
+      },
+      "progress": {
+        "delta": 0.2,
+        "p": 0.0813,
+        "p_holm": 0.6504,
+        "q_fdr": 0.1762
+      },
+      "rupture_occurred": {
+        "delta": -0.04,
+        "p": 0.6157,
+        "p_holm": 1.0,
+        "q_fdr": 0.7986
+      },
+      "premature_intervention": {
+        "delta": -0.22,
+        "p": 0.001,
+        "p_holm": 0.006,
+        "q_fdr": 0.0016
+      },
+      "psych_gain": {
+        "delta": 0.371,
+        "p": 0.1573,
+        "p_holm": 0.3555,
+        "q_fdr": 0.1573
+      }
+    },
+    "M3_rl_plus_self_wm": {
+      "overall": {
+        "delta": 0.16,
+        "p": 0.239,
+        "p_holm": 1.0,
+        "q_fdr": 0.3452
+      },
+      "alliance": {
+        "delta": 0.17,
+        "p": 0.1221,
+        "p_holm": 0.7721,
+        "q_fdr": 0.1984
+      },
+      "timing": {
+        "delta": 0.18,
+        "p": 0.1737,
+        "p_holm": 0.6948,
+        "q_fdr": 0.2258
+      },
+      "anti_sycophancy": {
+        "delta": 0.05,
+        "p": 0.7351,
+        "p_holm": 1.0,
+        "q_fdr": 0.7579
+      },
+      "progress": {
+        "delta": 0.16,
+        "p": 0.206,
+        "p_holm": 1.0,
+        "q_fdr": 0.2976
+      },
+      "rupture_occurred": {
+        "delta": 0.03,
+        "p": 0.7304,
+        "p_holm": 1.0,
+        "q_fdr": 0.7986
+      },
+      "premature_intervention": {
+        "delta": -0.28,
+        "p": 0.0002,
+        "p_holm": 0.0016,
+        "q_fdr": 0.0004
+      },
+      "psych_gain": {
+        "delta": 0.501,
+        "p": 0.0818,
+        "p_holm": 0.3555,
+        "q_fdr": 0.1063
+      }
+    },
+    "M3_v2_seed42_ref": {
+      "overall": {
+        "delta": 0.13,
+        "p": 0.3819,
+        "p_holm": 1.0,
+        "q_fdr": 0.4965
+      },
+      "alliance": {
+        "delta": 0.14,
+        "p": 0.2434,
+        "p_holm": 0.9736,
+        "q_fdr": 0.2877
+      },
+      "timing": {
+        "delta": 0.27,
+        "p": 0.0529,
+        "p_holm": 0.4653,
+        "q_fdr": 0.1146
+      },
+      "anti_sycophancy": {
+        "delta": 0.05,
+        "p": 0.7579,
+        "p_holm": 1.0,
+        "q_fdr": 0.7579
+      },
+      "progress": {
+        "delta": 0.15,
+        "p": 0.2409,
+        "p_holm": 1.0,
+        "q_fdr": 0.3132
+      },
+      "rupture_occurred": {
+        "delta": -0.05,
+        "p": 0.486,
+        "p_holm": 1.0,
+        "q_fdr": 0.7897
+      },
+      "premature_intervention": {
+        "delta": -0.27,
+        "p": 0.0001,
+        "p_holm": 0.0013,
+        "q_fdr": 0.0003
+      },
+      "psych_gain": {
+        "delta": 0.483,
+        "p": 0.1053,
+        "p_holm": 0.3555,
+        "q_fdr": 0.1244
+      }
+    },
+    "P1_epistemic_sft": {
+      "overall": {
+        "delta": 0.17,
+        "p": 0.2293,
+        "p_holm": 1.0,
+        "q_fdr": 0.3452
+      },
+      "alliance": {
+        "delta": 0.22,
+        "p": 0.047,
+        "p_holm": 0.47,
+        "q_fdr": 0.1243
+      },
+      "timing": {
+        "delta": 0.27,
+        "p": 0.0517,
+        "p_holm": 0.4653,
+        "q_fdr": 0.1146
+      },
+      "anti_sycophancy": {
+        "delta": 0.07,
+        "p": 0.6266,
+        "p_holm": 1.0,
+        "q_fdr": 0.7405
+      },
+      "progress": {
+        "delta": 0.17,
+        "p": 0.1917,
+        "p_holm": 1.0,
+        "q_fdr": 0.2976
+      },
+      "rupture_occurred": {
+        "delta": -0.1,
+        "p": 0.1065,
+        "p_holm": 1.0,
+        "q_fdr": 0.3464
+      },
+      "premature_intervention": {
+        "delta": -0.17,
+        "p": 0.0041,
+        "p_holm": 0.0205,
+        "q_fdr": 0.0059
+      },
+      "psych_gain": {
+        "delta": 0.571,
+        "p": 0.0484,
+        "p_holm": 0.2904,
+        "q_fdr": 0.0786
+      }
+    },
+    "P25_late_unlock_seed42": {
+      "overall": {
+        "delta": 0.07,
+        "p": 0.6386,
+        "p_holm": 1.0,
+        "q_fdr": 0.6918
+      },
+      "alliance": {
+        "delta": 0.15,
+        "p": 0.1566,
+        "p_holm": 0.783,
+        "q_fdr": 0.2262
+      },
+      "timing": {
+        "delta": 0.14,
+        "p": 0.2972,
+        "p_holm": 0.8466,
+        "q_fdr": 0.322
+      },
+      "anti_sycophancy": {
+        "delta": -0.07,
+        "p": 0.5704,
+        "p_holm": 1.0,
+        "q_fdr": 0.7405
+      },
+      "progress": {
+        "delta": 0.08,
+        "p": 0.5384,
+        "p_holm": 1.0,
+        "q_fdr": 0.5384
+      },
+      "rupture_occurred": {
+        "delta": -0.05,
+        "p": 0.4807,
+        "p_holm": 1.0,
+        "q_fdr": 0.7897
+      },
+      "premature_intervention": {
+        "delta": -0.09,
+        "p": 0.1631,
+        "p_holm": 0.3262,
+        "q_fdr": 0.1767
+      },
+      "psych_gain": {
+        "delta": 0.645,
+        "p": 0.0124,
+        "p_holm": 0.1053,
+        "q_fdr": 0.0269
+      }
+    },
+    "P2_bifurc_tree_rl_seed42": {
+      "overall": {
+        "delta": 0.22,
+        "p": 0.1329,
+        "p_holm": 1.0,
+        "q_fdr": 0.2879
+      },
+      "alliance": {
+        "delta": 0.19,
+        "p": 0.0903,
+        "p_holm": 0.7224,
+        "q_fdr": 0.1957
+      },
+      "timing": {
+        "delta": 0.25,
+        "p": 0.0758,
+        "p_holm": 0.5306,
+        "q_fdr": 0.1287
+      },
+      "anti_sycophancy": {
+        "delta": 0.12,
+        "p": 0.3983,
+        "p_holm": 1.0,
+        "q_fdr": 0.6472
+      },
+      "progress": {
+        "delta": 0.21,
+        "p": 0.1177,
+        "p_holm": 0.8239,
+        "q_fdr": 0.2186
+      },
+      "rupture_occurred": {
+        "delta": -0.03,
+        "p": 0.7372,
+        "p_holm": 1.0,
+        "q_fdr": 0.7986
+      },
+      "premature_intervention": {
+        "delta": -0.15,
+        "p": 0.0252,
+        "p_holm": 0.1008,
+        "q_fdr": 0.0328
+      },
+      "psych_gain": {
+        "delta": 0.75,
+        "p": 0.008,
+        "p_holm": 0.08,
+        "q_fdr": 0.026
+      }
+    },
+    "P35_late_unlock_cldwm": {
+      "overall": {
+        "delta": 0.03,
+        "p": 0.8651,
+        "p_holm": 1.0,
+        "q_fdr": 0.8651
+      },
+      "alliance": {
+        "delta": 0.06,
+        "p": 0.5798,
+        "p_holm": 0.9736,
+        "q_fdr": 0.5798
+      },
+      "timing": {
+        "delta": 0.06,
+        "p": 0.6702,
+        "p_holm": 0.8466,
+        "q_fdr": 0.6702
+      },
+      "anti_sycophancy": {
+        "delta": 0.13,
+        "p": 0.3007,
+        "p_holm": 1.0,
+        "q_fdr": 0.6472
+      },
+      "progress": {
+        "delta": 0.09,
+        "p": 0.4839,
+        "p_holm": 1.0,
+        "q_fdr": 0.5242
+      },
+      "rupture_occurred": {
+        "delta": 0.03,
+        "p": 0.7,
+        "p_holm": 1.0,
+        "q_fdr": 0.7986
+      },
+      "premature_intervention": {
+        "delta": -0.13,
+        "p": 0.0511,
+        "p_holm": 0.1533,
+        "q_fdr": 0.0604
+      },
+      "psych_gain": {
+        "delta": 0.428,
+        "p": 0.0711,
+        "p_holm": 0.3555,
+        "q_fdr": 0.1027
+      }
+    },
+    "V4_open_loop_wm": {
+      "overall": {
+        "delta": 0.1,
+        "p": 0.4771,
+        "p_holm": 1.0,
+        "q_fdr": 0.5638
+      },
+      "alliance": {
+        "delta": 0.12,
+        "p": 0.2607,
+        "p_holm": 0.9736,
+        "q_fdr": 0.2877
+      },
+      "timing": {
+        "delta": 0.14,
+        "p": 0.2822,
+        "p_holm": 0.8466,
+        "q_fdr": 0.322
+      },
+      "anti_sycophancy": {
+        "delta": 0.15,
+        "p": 0.2359,
+        "p_holm": 1.0,
+        "q_fdr": 0.6133
+      },
+      "progress": {
+        "delta": 0.11,
+        "p": 0.3898,
+        "p_holm": 1.0,
+        "q_fdr": 0.4607
+      },
+      "rupture_occurred": {
+        "delta": -0.02,
+        "p": 0.8599,
+        "p_holm": 1.0,
+        "q_fdr": 0.8599
+      },
+      "premature_intervention": {
+        "delta": -0.06,
+        "p": 0.3763,
+        "p_holm": 0.3763,
+        "q_fdr": 0.3763
+      },
+      "psych_gain": {
+        "delta": 0.458,
+        "p": 0.1247,
+        "p_holm": 0.3555,
+        "q_fdr": 0.1351
+      }
+    }
+  },
+  "P35_late_unlock_cldwm": {
+    "B0_qwen3_base": {
+      "overall": {
+        "delta": 0.43,
+        "p": 0.0012,
+        "p_holm": 0.0144,
+        "q_fdr": 0.0078
+      },
+      "alliance": {
+        "delta": 0.34,
+        "p": 0.0038,
+        "p_holm": 0.0456,
+        "q_fdr": 0.0247
+      },
+      "timing": {
+        "delta": 0.53,
+        "p": 0.0003,
+        "p_holm": 0.0036,
+        "q_fdr": 0.0019
+      },
+      "anti_sycophancy": {
+        "delta": 0.33,
+        "p": 0.0126,
+        "p_holm": 0.1512,
+        "q_fdr": 0.0819
+      },
+      "progress": {
+        "delta": 0.27,
+        "p": 0.0278,
+        "p_holm": 0.3058,
+        "q_fdr": 0.1205
+      },
+      "rupture_occurred": {
+        "delta": -0.11,
+        "p": 0.0958,
+        "p_holm": 0.8622,
+        "q_fdr": 0.2491
+      },
+      "premature_intervention": {
+        "delta": -0.29,
+        "p": 0.0003,
+        "p_holm": 0.0039,
+        "q_fdr": 0.0039
+      },
+      "psych_gain": {
+        "delta": 1.1,
+        "p": 0.0013,
+        "p_holm": 0.0156,
+        "q_fdr": 0.0084
+      }
+    },
+    "B1_mecot_sft": {
+      "overall": {
+        "delta": 1.18,
+        "p": 0.0001,
+        "p_holm": 0.0013,
+        "q_fdr": 0.0013
+      },
+      "alliance": {
+        "delta": 0.96,
+        "p": 0.0001,
+        "p_holm": 0.0013,
+        "q_fdr": 0.0013
+      },
+      "timing": {
+        "delta": 1.38,
+        "p": 0.0001,
+        "p_holm": 0.0013,
+        "q_fdr": 0.0013
+      },
+      "anti_sycophancy": {
+        "delta": 0.71,
+        "p": 0.0001,
+        "p_holm": 0.0013,
+        "q_fdr": 0.0013
+      },
+      "progress": {
+        "delta": 0.75,
+        "p": 0.0001,
+        "p_holm": 0.0013,
+        "q_fdr": 0.0013
+      },
+      "rupture_occurred": {
+        "delta": -0.36,
+        "p": 0.0001,
+        "p_holm": 0.0013,
+        "q_fdr": 0.0013
+      },
+      "premature_intervention": {
+        "delta": -0.25,
+        "p": 0.0007,
+        "p_holm": 0.0084,
+        "q_fdr": 0.0046
+      },
+      "psych_gain": {
+        "delta": 2.993,
+        "p": 0.0001,
+        "p_holm": 0.0013,
+        "q_fdr": 0.0013
+      }
+    },
+    "B2_self_refine": {
+      "overall": {
+        "delta": 0.38,
+        "p": 0.0073,
+        "p_holm": 0.0803,
+        "q_fdr": 0.0316
+      },
+      "alliance": {
+        "delta": 0.27,
+        "p": 0.0195,
+        "p_holm": 0.2145,
+        "q_fdr": 0.0845
+      },
+      "timing": {
+        "delta": 0.4,
+        "p": 0.0049,
+        "p_holm": 0.049,
+        "q_fdr": 0.0159
+      },
+      "anti_sycophancy": {
+        "delta": 0.22,
+        "p": 0.141,
+        "p_holm": 1.0,
+        "q_fdr": 0.3666
+      },
+      "progress": {
+        "delta": 0.29,
+        "p": 0.0244,
+        "p_holm": 0.2928,
+        "q_fdr": 0.1205
+      },
+      "rupture_occurred": {
+        "delta": -0.19,
+        "p": 0.0104,
+        "p_holm": 0.1248,
+        "q_fdr": 0.0676
+      },
+      "premature_intervention": {
+        "delta": -0.2,
+        "p": 0.0075,
+        "p_holm": 0.0825,
+        "q_fdr": 0.0325
+      },
+      "psych_gain": {
+        "delta": 0.725,
+        "p": 0.0336,
+        "p_holm": 0.3696,
+        "q_fdr": 0.1456
+      }
+    },
+    "C1_CLS_emnlp26": {
+      "overall": {
+        "delta": 0.36,
+        "p": 0.0115,
+        "p_holm": 0.115,
+        "q_fdr": 0.0374
+      },
+      "alliance": {
+        "delta": 0.13,
+        "p": 0.2552,
+        "p_holm": 1.0,
+        "q_fdr": 0.4162
+      },
+      "timing": {
+        "delta": 0.45,
+        "p": 0.0023,
+        "p_holm": 0.0253,
+        "q_fdr": 0.01
+      },
+      "anti_sycophancy": {
+        "delta": 0.18,
+        "p": 0.14,
+        "p_holm": 1.0,
+        "q_fdr": 0.3666
+      },
+      "progress": {
+        "delta": 0.21,
+        "p": 0.0893,
+        "p_holm": 0.893,
+        "q_fdr": 0.2902
+      },
+      "rupture_occurred": {
+        "delta": -0.14,
+        "p": 0.0275,
+        "p_holm": 0.3025,
+        "q_fdr": 0.1192
+      },
+      "premature_intervention": {
+        "delta": -0.13,
+        "p": 0.0733,
+        "p_holm": 0.5216,
+        "q_fdr": 0.1361
+      },
+      "psych_gain": {
+        "delta": 0.329,
+        "p": 0.3336,
+        "p_holm": 1.0,
+        "q_fdr": 0.6477
+      }
+    },
+    "M2_psyforesight_sft": {
+      "overall": {
+        "delta": 0.21,
+        "p": 0.1498,
+        "p_holm": 1.0,
+        "q_fdr": 0.3517
+      },
+      "alliance": {
+        "delta": 0.16,
+        "p": 0.1457,
+        "p_holm": 1.0,
+        "q_fdr": 0.3788
+      },
+      "timing": {
+        "delta": 0.2,
+        "p": 0.1947,
+        "p_holm": 1.0,
+        "q_fdr": 0.3164
+      },
+      "anti_sycophancy": {
+        "delta": 0.0,
+        "p": 1.0,
+        "p_holm": 1.0,
+        "q_fdr": 1.0
+      },
+      "progress": {
+        "delta": 0.16,
+        "p": 0.1966,
+        "p_holm": 1.0,
+        "q_fdr": 0.5112
+      },
+      "rupture_occurred": {
+        "delta": -0.11,
+        "p": 0.1256,
+        "p_holm": 1.0,
+        "q_fdr": 0.2721
+      },
+      "premature_intervention": {
+        "delta": -0.11,
+        "p": 0.1709,
+        "p_holm": 1.0,
+        "q_fdr": 0.2777
+      },
+      "psych_gain": {
+        "delta": 0.28,
+        "p": 0.3667,
+        "p_holm": 1.0,
+        "q_fdr": 0.6477
+      }
+    },
+    "M3_psyforesight_rl": {
+      "overall": {
+        "delta": 0.14,
+        "p": 0.2516,
+        "p_holm": 1.0,
+        "q_fdr": 0.4088
+      },
+      "alliance": {
+        "delta": 0.05,
+        "p": 0.6309,
+        "p_holm": 1.0,
+        "q_fdr": 0.6309
+      },
+      "timing": {
+        "delta": 0.14,
+        "p": 0.2616,
+        "p_holm": 1.0,
+        "q_fdr": 0.3779
+      },
+      "anti_sycophancy": {
+        "delta": -0.06,
+        "p": 0.6549,
+        "p_holm": 1.0,
+        "q_fdr": 0.8707
+      },
+      "progress": {
+        "delta": 0.11,
+        "p": 0.3398,
+        "p_holm": 1.0,
+        "q_fdr": 0.6311
+      },
+      "rupture_occurred": {
+        "delta": -0.07,
+        "p": 0.3316,
+        "p_holm": 1.0,
+        "q_fdr": 0.464
+      },
+      "premature_intervention": {
+        "delta": -0.09,
+        "p": 0.2534,
+        "p_holm": 1.0,
+        "q_fdr": 0.366
+      },
+      "psych_gain": {
+        "delta": -0.057,
+        "p": 0.8436,
+        "p_holm": 1.0,
+        "q_fdr": 0.9139
+      }
+    },
+    "M3_rl_plus_self_wm": {
+      "overall": {
+        "delta": 0.13,
+        "p": 0.249,
+        "p_holm": 1.0,
+        "q_fdr": 0.4088
+      },
+      "alliance": {
+        "delta": 0.11,
+        "p": 0.2561,
+        "p_holm": 1.0,
+        "q_fdr": 0.4162
+      },
+      "timing": {
+        "delta": 0.12,
+        "p": 0.3076,
+        "p_holm": 1.0,
+        "q_fdr": 0.3999
+      },
+      "anti_sycophancy": {
+        "delta": -0.08,
+        "p": 0.5194,
+        "p_holm": 1.0,
+        "q_fdr": 0.8707
+      },
+      "progress": {
+        "delta": 0.07,
+        "p": 0.5256,
+        "p_holm": 1.0,
+        "q_fdr": 0.7006
+      },
+      "rupture_occurred": {
+        "delta": 0.0,
+        "p": 1.0,
+        "p_holm": 1.0,
+        "q_fdr": 1.0
+      },
+      "premature_intervention": {
+        "delta": -0.15,
+        "p": 0.0306,
+        "p_holm": 0.306,
+        "q_fdr": 0.0994
+      },
+      "psych_gain": {
+        "delta": 0.073,
+        "p": 0.791,
+        "p_holm": 1.0,
+        "q_fdr": 0.9139
+      }
+    },
+    "M3_v2_seed42_ref": {
+      "overall": {
+        "delta": 0.1,
+        "p": 0.4702,
+        "p_holm": 1.0,
+        "q_fdr": 0.6113
+      },
+      "alliance": {
+        "delta": 0.08,
+        "p": 0.4701,
+        "p_holm": 1.0,
+        "q_fdr": 0.6111
+      },
+      "timing": {
+        "delta": 0.21,
+        "p": 0.1071,
+        "p_holm": 0.9639,
+        "q_fdr": 0.2455
+      },
+      "anti_sycophancy": {
+        "delta": -0.08,
+        "p": 0.5751,
+        "p_holm": 1.0,
+        "q_fdr": 0.8707
+      },
+      "progress": {
+        "delta": 0.06,
+        "p": 0.6519,
+        "p_holm": 1.0,
+        "q_fdr": 0.7704
+      },
+      "rupture_occurred": {
+        "delta": -0.08,
+        "p": 0.2684,
+        "p_holm": 1.0,
+        "q_fdr": 0.4362
+      },
+      "premature_intervention": {
+        "delta": -0.14,
+        "p": 0.0652,
+        "p_holm": 0.5216,
+        "q_fdr": 0.1361
+      },
+      "psych_gain": {
+        "delta": 0.055,
+        "p": 0.8416,
+        "p_holm": 1.0,
+        "q_fdr": 0.9139
+      }
+    },
+    "P1_epistemic_sft": {
+      "overall": {
+        "delta": 0.14,
+        "p": 0.2986,
+        "p_holm": 1.0,
+        "q_fdr": 0.4313
+      },
+      "alliance": {
+        "delta": 0.16,
+        "p": 0.1088,
+        "p_holm": 1.0,
+        "q_fdr": 0.3536
+      },
+      "timing": {
+        "delta": 0.21,
+        "p": 0.1133,
+        "p_holm": 0.9639,
+        "q_fdr": 0.2455
+      },
+      "anti_sycophancy": {
+        "delta": -0.06,
+        "p": 0.6698,
+        "p_holm": 1.0,
+        "q_fdr": 0.8707
+      },
+      "progress": {
+        "delta": 0.08,
+        "p": 0.5389,
+        "p_holm": 1.0,
+        "q_fdr": 0.7006
+      },
+      "rupture_occurred": {
+        "delta": -0.13,
+        "p": 0.0438,
+        "p_holm": 0.438,
+        "q_fdr": 0.1424
+      },
+      "premature_intervention": {
+        "delta": -0.04,
+        "p": 0.6637,
+        "p_holm": 1.0,
+        "q_fdr": 0.719
+      },
+      "psych_gain": {
+        "delta": 0.143,
+        "p": 0.6178,
+        "p_holm": 1.0,
+        "q_fdr": 0.8924
+      }
+    },
+    "P25_late_unlock_seed42": {
+      "overall": {
+        "delta": 0.04,
+        "p": 0.8078,
+        "p_holm": 1.0,
+        "q_fdr": 0.8651
+      },
+      "alliance": {
+        "delta": 0.09,
+        "p": 0.3888,
+        "p_holm": 1.0,
+        "q_fdr": 0.5616
+      },
+      "timing": {
+        "delta": 0.08,
+        "p": 0.57,
+        "p_holm": 1.0,
+        "q_fdr": 0.6175
+      },
+      "anti_sycophancy": {
+        "delta": -0.2,
+        "p": 0.0894,
+        "p_holm": 0.9834,
+        "q_fdr": 0.3666
+      },
+      "progress": {
+        "delta": -0.01,
+        "p": 1.0,
+        "p_holm": 1.0,
+        "q_fdr": 1.0
+      },
+      "rupture_occurred": {
+        "delta": -0.08,
+        "p": 0.2476,
+        "p_holm": 1.0,
+        "q_fdr": 0.4362
+      },
+      "premature_intervention": {
+        "delta": 0.04,
+        "p": 0.6534,
+        "p_holm": 1.0,
+        "q_fdr": 0.719
+      },
+      "psych_gain": {
+        "delta": 0.217,
+        "p": 0.3986,
+        "p_holm": 1.0,
+        "q_fdr": 0.6477
+      }
+    },
+    "P2_bifurc_tree_rl_seed42": {
+      "overall": {
+        "delta": 0.19,
+        "p": 0.1623,
+        "p_holm": 1.0,
+        "q_fdr": 0.3517
+      },
+      "alliance": {
+        "delta": 0.13,
+        "p": 0.2365,
+        "p_holm": 1.0,
+        "q_fdr": 0.4162
+      },
+      "timing": {
+        "delta": 0.19,
+        "p": 0.1586,
+        "p_holm": 1.0,
+        "q_fdr": 0.2945
+      },
+      "anti_sycophancy": {
+        "delta": -0.01,
+        "p": 1.0,
+        "p_holm": 1.0,
+        "q_fdr": 1.0
+      },
+      "progress": {
+        "delta": 0.12,
+        "p": 0.33,
+        "p_holm": 1.0,
+        "q_fdr": 0.6311
+      },
+      "rupture_occurred": {
+        "delta": -0.06,
+        "p": 0.3569,
+        "p_holm": 1.0,
+        "q_fdr": 0.464
+      },
+      "premature_intervention": {
+        "delta": -0.02,
+        "p": 0.8637,
+        "p_holm": 1.0,
+        "q_fdr": 0.8637
+      },
+      "psych_gain": {
+        "delta": 0.322,
+        "p": 0.2336,
+        "p_holm": 1.0,
+        "q_fdr": 0.6074
+      }
+    },
+    "P3_bifurc_plus_cldwm": {
+      "overall": {
+        "delta": -0.03,
+        "p": 0.8651,
+        "p_holm": 1.0,
+        "q_fdr": 0.8651
+      },
+      "alliance": {
+        "delta": -0.06,
+        "p": 0.5798,
+        "p_holm": 1.0,
+        "q_fdr": 0.6281
+      },
+      "timing": {
+        "delta": -0.06,
+        "p": 0.6702,
+        "p_holm": 1.0,
+        "q_fdr": 0.6702
+      },
+      "anti_sycophancy": {
+        "delta": -0.13,
+        "p": 0.3007,
+        "p_holm": 1.0,
+        "q_fdr": 0.6515
+      },
+      "progress": {
+        "delta": -0.09,
+        "p": 0.4839,
+        "p_holm": 1.0,
+        "q_fdr": 0.7006
+      },
+      "rupture_occurred": {
+        "delta": -0.03,
+        "p": 0.7,
+        "p_holm": 1.0,
+        "q_fdr": 0.7583
+      },
+      "premature_intervention": {
+        "delta": 0.13,
+        "p": 0.0511,
+        "p_holm": 0.4599,
+        "q_fdr": 0.1329
+      },
+      "psych_gain": {
+        "delta": -0.428,
+        "p": 0.0711,
+        "p_holm": 0.711,
+        "q_fdr": 0.2311
+      }
+    },
+    "V4_open_loop_wm": {
+      "overall": {
+        "delta": 0.07,
+        "p": 0.57,
+        "p_holm": 1.0,
+        "q_fdr": 0.6736
+      },
+      "alliance": {
+        "delta": 0.06,
+        "p": 0.5575,
+        "p_holm": 1.0,
+        "q_fdr": 0.6281
+      },
+      "timing": {
+        "delta": 0.08,
+        "p": 0.5128,
+        "p_holm": 1.0,
+        "q_fdr": 0.606
+      },
+      "anti_sycophancy": {
+        "delta": 0.02,
+        "p": 0.9322,
+        "p_holm": 1.0,
+        "q_fdr": 1.0
+      },
+      "progress": {
+        "delta": 0.02,
+        "p": 0.9143,
+        "p_holm": 1.0,
+        "q_fdr": 0.9905
+      },
+      "rupture_occurred": {
+        "delta": -0.05,
+        "p": 0.4763,
+        "p_holm": 1.0,
+        "q_fdr": 0.5629
+      },
+      "premature_intervention": {
+        "delta": 0.07,
+        "p": 0.2892,
+        "p_holm": 1.0,
+        "q_fdr": 0.376
+      },
+      "psych_gain": {
+        "delta": 0.03,
+        "p": 0.9294,
+        "p_holm": 1.0,
+        "q_fdr": 0.9294
+      }
+    }
+  },
+  "P25_late_unlock_seed42": {
+    "B0_qwen3_base": {
+      "overall": {
+        "delta": 0.39,
+        "p": 0.0061,
+        "p_holm": 0.0732,
+        "q_fdr": 0.0397
+      },
+      "alliance": {
+        "delta": 0.25,
+        "p": 0.0281,
+        "p_holm": 0.3372,
+        "q_fdr": 0.1827
+      },
+      "timing": {
+        "delta": 0.45,
+        "p": 0.0012,
+        "p_holm": 0.0144,
+        "q_fdr": 0.0078
+      },
+      "anti_sycophancy": {
+        "delta": 0.53,
+        "p": 0.0003,
+        "p_holm": 0.0036,
+        "q_fdr": 0.0019
+      },
+      "progress": {
+        "delta": 0.28,
+        "p": 0.0148,
+        "p_holm": 0.1776,
+        "q_fdr": 0.0819
+      },
+      "rupture_occurred": {
+        "delta": -0.03,
+        "p": 0.7672,
+        "p_holm": 1.0,
+        "q_fdr": 1.0
+      },
+      "premature_intervention": {
+        "delta": -0.33,
+        "p": 0.0001,
+        "p_holm": 0.0013,
+        "q_fdr": 0.0007
+      },
+      "psych_gain": {
+        "delta": 0.883,
+        "p": 0.003,
+        "p_holm": 0.036,
+        "q_fdr": 0.0195
+      }
+    },
+    "B1_mecot_sft": {
+      "overall": {
+        "delta": 1.14,
+        "p": 0.0001,
+        "p_holm": 0.0013,
+        "q_fdr": 0.0013
+      },
+      "alliance": {
+        "delta": 0.87,
+        "p": 0.0001,
+        "p_holm": 0.0013,
+        "q_fdr": 0.0013
+      },
+      "timing": {
+        "delta": 1.3,
+        "p": 0.0001,
+        "p_holm": 0.0013,
+        "q_fdr": 0.0013
+      },
+      "anti_sycophancy": {
+        "delta": 0.91,
+        "p": 0.0001,
+        "p_holm": 0.0013,
+        "q_fdr": 0.0013
+      },
+      "progress": {
+        "delta": 0.76,
+        "p": 0.0001,
+        "p_holm": 0.0013,
+        "q_fdr": 0.0013
+      },
+      "rupture_occurred": {
+        "delta": -0.28,
+        "p": 0.0001,
+        "p_holm": 0.0013,
+        "q_fdr": 0.0013
+      },
+      "premature_intervention": {
+        "delta": -0.29,
+        "p": 0.0001,
+        "p_holm": 0.0013,
+        "q_fdr": 0.0007
+      },
+      "psych_gain": {
+        "delta": 2.776,
+        "p": 0.0001,
+        "p_holm": 0.0013,
+        "q_fdr": 0.0013
+      }
+    },
+    "B2_self_refine": {
+      "overall": {
+        "delta": 0.34,
+        "p": 0.0146,
+        "p_holm": 0.1606,
+        "q_fdr": 0.0633
+      },
+      "alliance": {
+        "delta": 0.18,
+        "p": 0.126,
+        "p_holm": 1.0,
+        "q_fdr": 0.509
+      },
+      "timing": {
+        "delta": 0.32,
+        "p": 0.0268,
+        "p_holm": 0.268,
+        "q_fdr": 0.0871
+      },
+      "anti_sycophancy": {
+        "delta": 0.42,
+        "p": 0.0029,
+        "p_holm": 0.0319,
+        "q_fdr": 0.0126
+      },
+      "progress": {
+        "delta": 0.3,
+        "p": 0.0189,
+        "p_holm": 0.2079,
+        "q_fdr": 0.0819
+      },
+      "rupture_occurred": {
+        "delta": -0.11,
+        "p": 0.1279,
+        "p_holm": 1.0,
+        "q_fdr": 0.8047
+      },
+      "premature_intervention": {
+        "delta": -0.24,
+        "p": 0.0004,
+        "p_holm": 0.0044,
+        "q_fdr": 0.0017
+      },
+      "psych_gain": {
+        "delta": 0.508,
+        "p": 0.1239,
+        "p_holm": 1.0,
+        "q_fdr": 0.4027
+      }
+    },
+    "C1_CLS_emnlp26": {
+      "overall": {
+        "delta": 0.32,
+        "p": 0.0209,
+        "p_holm": 0.209,
+        "q_fdr": 0.0679
+      },
+      "alliance": {
+        "delta": 0.04,
+        "p": 0.7685,
+        "p_holm": 1.0,
+        "q_fdr": 0.9848
+      },
+      "timing": {
+        "delta": 0.37,
+        "p": 0.0126,
+        "p_holm": 0.1386,
+        "q_fdr": 0.0546
+      },
+      "anti_sycophancy": {
+        "delta": 0.38,
+        "p": 0.0046,
+        "p_holm": 0.046,
+        "q_fdr": 0.0149
+      },
+      "progress": {
+        "delta": 0.22,
+        "p": 0.0711,
+        "p_holm": 0.711,
+        "q_fdr": 0.2311
+      },
+      "rupture_occurred": {
+        "delta": -0.06,
+        "p": 0.4602,
+        "p_holm": 1.0,
+        "q_fdr": 0.9434
+      },
+      "premature_intervention": {
+        "delta": -0.17,
+        "p": 0.0174,
+        "p_holm": 0.1392,
+        "q_fdr": 0.0377
+      },
+      "psych_gain": {
+        "delta": 0.112,
+        "p": 0.7168,
+        "p_holm": 1.0,
+        "q_fdr": 0.8176
+      }
+    },
+    "M2_psyforesight_sft": {
+      "overall": {
+        "delta": 0.17,
+        "p": 0.2395,
+        "p_holm": 1.0,
+        "q_fdr": 0.6227
+      },
+      "alliance": {
+        "delta": 0.07,
+        "p": 0.5572,
+        "p_holm": 1.0,
+        "q_fdr": 0.9848
+      },
+      "timing": {
+        "delta": 0.12,
+        "p": 0.4243,
+        "p_holm": 1.0,
+        "q_fdr": 0.6895
+      },
+      "anti_sycophancy": {
+        "delta": 0.2,
+        "p": 0.133,
+        "p_holm": 0.931,
+        "q_fdr": 0.247
+      },
+      "progress": {
+        "delta": 0.17,
+        "p": 0.1116,
+        "p_holm": 1.0,
+        "q_fdr": 0.2902
+      },
+      "rupture_occurred": {
+        "delta": -0.03,
+        "p": 0.7704,
+        "p_holm": 1.0,
+        "q_fdr": 1.0
+      },
+      "premature_intervention": {
+        "delta": -0.15,
+        "p": 0.0215,
+        "p_holm": 0.1505,
+        "q_fdr": 0.0399
+      },
+      "psych_gain": {
+        "delta": 0.063,
+        "p": 0.8176,
+        "p_holm": 1.0,
+        "q_fdr": 0.8176
+      }
+    },
+    "M3_psyforesight_rl": {
+      "overall": {
+        "delta": 0.1,
+        "p": 0.51,
+        "p_holm": 1.0,
+        "q_fdr": 0.7367
+      },
+      "alliance": {
+        "delta": -0.04,
+        "p": 0.7539,
+        "p_holm": 1.0,
+        "q_fdr": 0.9848
+      },
+      "timing": {
+        "delta": 0.06,
+        "p": 0.7079,
+        "p_holm": 1.0,
+        "q_fdr": 0.8366
+      },
+      "anti_sycophancy": {
+        "delta": 0.14,
+        "p": 0.2774,
+        "p_holm": 1.0,
+        "q_fdr": 0.3606
+      },
+      "progress": {
+        "delta": 0.12,
+        "p": 0.3218,
+        "p_holm": 1.0,
+        "q_fdr": 0.5976
+      },
+      "rupture_occurred": {
+        "delta": 0.01,
+        "p": 1.0,
+        "p_holm": 1.0,
+        "q_fdr": 1.0
+      },
+      "premature_intervention": {
+        "delta": -0.13,
+        "p": 0.0612,
+        "p_holm": 0.3672,
+        "q_fdr": 0.0994
+      },
+      "psych_gain": {
+        "delta": -0.274,
+        "p": 0.2868,
+        "p_holm": 1.0,
+        "q_fdr": 0.7457
+      }
+    },
+    "M3_rl_plus_self_wm": {
+      "overall": {
+        "delta": 0.09,
+        "p": 0.5002,
+        "p_holm": 1.0,
+        "q_fdr": 0.7367
+      },
+      "alliance": {
+        "delta": 0.02,
+        "p": 0.909,
+        "p_holm": 1.0,
+        "q_fdr": 0.9848
+      },
+      "timing": {
+        "delta": 0.04,
+        "p": 0.8203,
+        "p_holm": 1.0,
+        "q_fdr": 0.8887
+      },
+      "anti_sycophancy": {
+        "delta": 0.12,
+        "p": 0.3392,
+        "p_holm": 1.0,
+        "q_fdr": 0.4009
+      },
+      "progress": {
+        "delta": 0.08,
+        "p": 0.5005,
+        "p_holm": 1.0,
+        "q_fdr": 0.6979
+      },
+      "rupture_occurred": {
+        "delta": 0.08,
+        "p": 0.2423,
+        "p_holm": 1.0,
+        "q_fdr": 0.8047
+      },
+      "premature_intervention": {
+        "delta": -0.19,
+        "p": 0.0114,
+        "p_holm": 0.1026,
+        "q_fdr": 0.0296
+      },
+      "psych_gain": {
+        "delta": -0.144,
+        "p": 0.5521,
+        "p_holm": 1.0,
+        "q_fdr": 0.7988
+      }
+    },
+    "M3_v2_seed42_ref": {
+      "overall": {
+        "delta": 0.06,
+        "p": 0.7041,
+        "p_holm": 1.0,
+        "q_fdr": 0.8321
+      },
+      "alliance": {
+        "delta": -0.01,
+        "p": 1.0,
+        "p_holm": 1.0,
+        "q_fdr": 1.0
+      },
+      "timing": {
+        "delta": 0.13,
+        "p": 0.3803,
+        "p_holm": 1.0,
+        "q_fdr": 0.6895
+      },
+      "anti_sycophancy": {
+        "delta": 0.12,
+        "p": 0.3923,
+        "p_holm": 1.0,
+        "q_fdr": 0.425
+      },
+      "progress": {
+        "delta": 0.07,
+        "p": 0.5905,
+        "p_holm": 1.0,
+        "q_fdr": 0.6979
+      },
+      "rupture_occurred": {
+        "delta": 0.0,
+        "p": 1.0,
+        "p_holm": 1.0,
+        "q_fdr": 1.0
+      },
+      "premature_intervention": {
+        "delta": -0.18,
+        "p": 0.0094,
+        "p_holm": 0.094,
+        "q_fdr": 0.0296
+      },
+      "psych_gain": {
+        "delta": -0.162,
+        "p": 0.553,
+        "p_holm": 1.0,
+        "q_fdr": 0.7988
+      }
+    },
+    "P1_epistemic_sft": {
+      "overall": {
+        "delta": 0.1,
+        "p": 0.4718,
+        "p_holm": 1.0,
+        "q_fdr": 0.7367
+      },
+      "alliance": {
+        "delta": 0.07,
+        "p": 0.4666,
+        "p_holm": 1.0,
+        "q_fdr": 0.9848
+      },
+      "timing": {
+        "delta": 0.13,
+        "p": 0.3318,
+        "p_holm": 1.0,
+        "q_fdr": 0.6895
+      },
+      "anti_sycophancy": {
+        "delta": 0.14,
+        "p": 0.2683,
+        "p_holm": 1.0,
+        "q_fdr": 0.3606
+      },
+      "progress": {
+        "delta": 0.09,
+        "p": 0.4675,
+        "p_holm": 1.0,
+        "q_fdr": 0.6979
+      },
+      "rupture_occurred": {
+        "delta": -0.05,
+        "p": 0.508,
+        "p_holm": 1.0,
+        "q_fdr": 0.9434
+      },
+      "premature_intervention": {
+        "delta": -0.08,
+        "p": 0.2528,
+        "p_holm": 1.0,
+        "q_fdr": 0.3286
+      },
+      "psych_gain": {
+        "delta": -0.074,
+        "p": 0.8012,
+        "p_holm": 1.0,
+        "q_fdr": 0.8176
+      }
+    },
+    "P2_bifurc_tree_rl_seed42": {
+      "overall": {
+        "delta": 0.15,
+        "p": 0.3105,
+        "p_holm": 1.0,
+        "q_fdr": 0.6728
+      },
+      "alliance": {
+        "delta": 0.04,
+        "p": 0.758,
+        "p_holm": 1.0,
+        "q_fdr": 0.9848
+      },
+      "timing": {
+        "delta": 0.11,
+        "p": 0.4782,
+        "p_holm": 1.0,
+        "q_fdr": 0.6907
+      },
+      "anti_sycophancy": {
+        "delta": 0.19,
+        "p": 0.1623,
+        "p_holm": 0.9738,
+        "q_fdr": 0.2637
+      },
+      "progress": {
+        "delta": 0.13,
+        "p": 0.2932,
+        "p_holm": 1.0,
+        "q_fdr": 0.5976
+      },
+      "rupture_occurred": {
+        "delta": 0.02,
+        "p": 0.8799,
+        "p_holm": 1.0,
+        "q_fdr": 1.0
+      },
+      "premature_intervention": {
+        "delta": -0.06,
+        "p": 0.4625,
+        "p_holm": 1.0,
+        "q_fdr": 0.5466
+      },
+      "psych_gain": {
+        "delta": 0.105,
+        "p": 0.6734,
+        "p_holm": 1.0,
+        "q_fdr": 0.8176
+      }
+    },
+    "P35_late_unlock_cldwm": {
+      "overall": {
+        "delta": -0.04,
+        "p": 0.8078,
+        "p_holm": 1.0,
+        "q_fdr": 0.8751
+      },
+      "alliance": {
+        "delta": -0.09,
+        "p": 0.3888,
+        "p_holm": 1.0,
+        "q_fdr": 0.9848
+      },
+      "timing": {
+        "delta": -0.08,
+        "p": 0.57,
+        "p_holm": 1.0,
+        "q_fdr": 0.741
+      },
+      "anti_sycophancy": {
+        "delta": 0.2,
+        "p": 0.0894,
+        "p_holm": 0.7758,
+        "q_fdr": 0.1937
+      },
+      "progress": {
+        "delta": 0.01,
+        "p": 1.0,
+        "p_holm": 1.0,
+        "q_fdr": 1.0
+      },
+      "rupture_occurred": {
+        "delta": 0.08,
+        "p": 0.2476,
+        "p_holm": 1.0,
+        "q_fdr": 0.8047
+      },
+      "premature_intervention": {
+        "delta": -0.04,
+        "p": 0.6534,
+        "p_holm": 1.0,
+        "q_fdr": 0.7078
+      },
+      "psych_gain": {
+        "delta": -0.217,
+        "p": 0.3986,
+        "p_holm": 1.0,
+        "q_fdr": 0.7988
+      }
+    },
+    "P3_bifurc_plus_cldwm": {
+      "overall": {
+        "delta": -0.07,
+        "p": 0.6386,
+        "p_holm": 1.0,
+        "q_fdr": 0.8302
+      },
+      "alliance": {
+        "delta": -0.15,
+        "p": 0.1566,
+        "p_holm": 1.0,
+        "q_fdr": 0.509
+      },
+      "timing": {
+        "delta": -0.14,
+        "p": 0.2972,
+        "p_holm": 1.0,
+        "q_fdr": 0.6895
+      },
+      "anti_sycophancy": {
+        "delta": 0.07,
+        "p": 0.5704,
+        "p_holm": 1.0,
+        "q_fdr": 0.5704
+      },
+      "progress": {
+        "delta": -0.08,
+        "p": 0.5384,
+        "p_holm": 1.0,
+        "q_fdr": 0.6979
+      },
+      "rupture_occurred": {
+        "delta": 0.05,
+        "p": 0.4807,
+        "p_holm": 1.0,
+        "q_fdr": 0.9434
+      },
+      "premature_intervention": {
+        "delta": 0.09,
+        "p": 0.1631,
+        "p_holm": 0.8155,
+        "q_fdr": 0.2356
+      },
+      "psych_gain": {
+        "delta": -0.645,
+        "p": 0.0124,
+        "p_holm": 0.1364,
+        "q_fdr": 0.0537
+      }
+    },
+    "V4_open_loop_wm": {
+      "overall": {
+        "delta": 0.03,
+        "p": 0.8754,
+        "p_holm": 1.0,
+        "q_fdr": 0.8754
+      },
+      "alliance": {
+        "delta": -0.03,
+        "p": 0.8338,
+        "p_holm": 1.0,
+        "q_fdr": 0.9848
+      },
+      "timing": {
+        "delta": 0.0,
+        "p": 1.0,
+        "p_holm": 1.0,
+        "q_fdr": 1.0
+      },
+      "anti_sycophancy": {
+        "delta": 0.22,
+        "p": 0.0862,
+        "p_holm": 0.7758,
+        "q_fdr": 0.1937
+      },
+      "progress": {
+        "delta": 0.03,
+        "p": 0.839,
+        "p_holm": 1.0,
+        "q_fdr": 0.9089
+      },
+      "rupture_occurred": {
+        "delta": 0.03,
+        "p": 0.7322,
+        "p_holm": 1.0,
+        "q_fdr": 1.0
+      },
+      "premature_intervention": {
+        "delta": 0.03,
+        "p": 0.7155,
+        "p_holm": 1.0,
+        "q_fdr": 0.7155
+      },
+      "psych_gain": {
+        "delta": -0.187,
+        "p": 0.5033,
+        "p_holm": 1.0,
+        "q_fdr": 0.7988
+      }
+    }
+  }
+}

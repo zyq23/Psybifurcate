@@ -1,0 +1,19 @@
+{
+  "total": 1587,
+  "action_distribution": {
+    "ALLIANCE_REPAIR": "196 (12.4%)",
+    "CLARIFY_EXPLORE": "253 (15.9%)",
+    "COLLABORATIVE_STEP": "213 (13.4%)",
+    "EMPATHIC_LISTEN": "375 (23.6%)",
+    "GENTLE_REFRAME": "398 (25.1%)",
+    "SAFETY_INTERVENTION": "152 (9.6%)"
+  },
+  "counts": {
+    "EMPATHIC_LISTEN": 375,
+    "COLLABORATIVE_STEP": 213,
+    "GENTLE_REFRAME": 398,
+    "SAFETY_INTERVENTION": 152,
+    "ALLIANCE_REPAIR": 196,
+    "CLARIFY_EXPLORE": 253
+  }
+}
