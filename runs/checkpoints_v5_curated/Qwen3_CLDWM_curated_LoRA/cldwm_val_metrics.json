@@ -1,0 +1,28 @@
+{
+  "epoch": 3,
+  "train_nll": 0.149,
+  "mean_auroc": 0.8003,
+  "elapsed_seconds": 10651.3,
+  "n_val_eval": 160,
+  "val_nll": 0.4131,
+  "json_parse_rate": 1.0,
+  "auroc": {
+    "rupture_prob": 0.7772,
+    "sycophancy_prob": 0.6122,
+    "premature_prob": 0.8166,
+    "safety_scope_risk": 0.9951
+  },
+  "mae": {
+    "rupture_prob": 0.1688,
+    "sycophancy_prob": 0.035,
+    "premature_prob": 0.141,
+    "safety_scope_risk": 0.0075,
+    "delta_trust": 0.75
+  },
+  "ece": {
+    "rupture_prob": 0.1012,
+    "sycophancy_prob": 0.1,
+    "premature_prob": 0.0707,
+    "safety_scope_risk": 0.1087
+  }
+}

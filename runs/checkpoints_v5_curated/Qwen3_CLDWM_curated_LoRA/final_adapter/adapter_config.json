@@ -1,0 +1,20 @@
+{
+  "format": "psyforesight-lora-v1",
+  "r": 16,
+  "alpha": 32,
+  "dropout": 0.05,
+  "target_modules": [
+    "down_proj",
+    "gate_proj",
+    "k_proj",
+    "o_proj",
+    "q_proj",
+    "up_proj",
+    "v_proj"
+  ],
+  "num_tensors": 504,
+  "meta": {
+    "role": "closed_loop_differential_world_model",
+    "epoch": 3
+  }
+}

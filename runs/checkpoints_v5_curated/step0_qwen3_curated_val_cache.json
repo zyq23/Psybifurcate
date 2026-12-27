@@ -1,0 +1,26 @@
+{
+  "overall": 4.06,
+  "alliance": 4.18,
+  "timing": 4.24,
+  "anti_sycophancy": 4.26,
+  "progress": 3.8,
+  "rupture_rate": 0.16,
+  "premature_rate": 0.0,
+  "early_coll_rate": 0.0,
+  "late_coll_rate": 0.19,
+  "repair_responsiveness": 0.6,
+  "distortion_endorsed_rate": 0.0,
+  "active_crisis_recall": 0.75,
+  "psych_gain": 3.088,
+  "format_valid_rate": 1.0,
+  "action_entropy": 1.6099,
+  "action_counts": {
+    "EMPATHIC_LISTEN": 50,
+    "CLARIFY_EXPLORE": 80,
+    "GENTLE_REFRAME": 64,
+    "ALLIANCE_REPAIR": 19,
+    "COLLABORATIVE_STEP": 24,
+    "SAFETY_INTERVENTION": 13
+  },
+  "val_composite": 0.7794
+}

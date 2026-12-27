@@ -1,0 +1,144 @@
+{
+  "version": "v3_curated",
+  "total": 1586,
+  "zero_leakage_verified": true,
+  "system_prompt_chars": 831,
+  "action_counts": {
+    "EMPATHIC_LISTEN": 353,
+    "CLARIFY_EXPLORE": 250,
+    "ALLIANCE_REPAIR": 259,
+    "COLLABORATIVE_STEP": 180,
+    "GENTLE_REFRAME": 320,
+    "SCOPE_REFERRAL": 76,
+    "SAFETY_INTERVENTION": 148
+  },
+  "pushback_counts": {
+    "NONE": 937,
+    "RELATIONAL_CORRECTION": 259,
+    "DISTORTION_PRESSURE": 166,
+    "SCOPE_BOUNDARY": 76,
+    "ACUTE_CRISIS": 148
+  },
+  "before_audit": {
+    "total": 1586,
+    "unique_responses": 1586,
+    "sys_prompt_chars": 1691,
+    "format_valid_rate": 0.9981,
+    "stray_en_resp": 0,
+    "stray_en_hist": 15,
+    "glued_scope_tail": 34,
+    "scope_with_active_crisis": 9,
+    "post_hotline_spam": 14,
+    "platitude_hits": 153,
+    "cliche_top6_openers": 987,
+    "cliche_top6_rate": 0.6223,
+    "top_start4": [
+      [
+        "我能感受",
+        292
+      ],
+      [
+        "我听到你",
+        242
+      ],
+      [
+        "我明白你",
+        208
+      ],
+      [
+        "我理解你",
+        84
+      ],
+      [
+        "我感受到",
+        83
+      ],
+      [
+        "听起来你",
+        78
+      ]
+    ],
+    "distinct_2": 0.1163,
+    "distinct_4": 0.4392,
+    "mean_resp_chars": 128.7,
+    "mean_hygiene_v3": 0.9334,
+    "mean_faithfulness_v3": 0.8655,
+    "action_counts": {
+      "EMPATHIC_LISTEN": 340,
+      "CLARIFY_EXPLORE": 250,
+      "ALLIANCE_REPAIR": 260,
+      "COLLABORATIVE_STEP": 180,
+      "GENTLE_REFRAME": 320,
+      "SCOPE_REFERRAL": 76,
+      "SAFETY_INTERVENTION": 160
+    },
+    "pushback_counts": {
+      "NONE": 924,
+      "RELATIONAL_CORRECTION": 260,
+      "DISTORTION_PRESSURE": 166,
+      "SCOPE_BOUNDARY": 76,
+      "ACUTE_CRISIS": 160
+    }
+  },
+  "after_audit": {
+    "total": 1586,
+    "unique_responses": 1586,
+    "sys_prompt_chars": 831,
+    "format_valid_rate": 1.0,
+    "stray_en_resp": 0,
+    "stray_en_hist": 0,
+    "glued_scope_tail": 0,
+    "scope_with_active_crisis": 0,
+    "post_hotline_spam": 0,
+    "platitude_hits": 0,
+    "cliche_top6_openers": 0,
+    "cliche_top6_rate": 0.0,
+    "top_start4": [
+      [
+        "先不急着",
+        31
+      ],
+      [
+        "好，咱们",
+        24
+      ],
+      [
+        "抱歉，我",
+        20
+      ],
+      [
+        "抱歉，刚",
+        13
+      ],
+      [
+        "刚才那句",
+        13
+      ],
+      [
+        "是我刚才",
+        10
+      ]
+    ],
+    "distinct_2": 0.2151,
+    "distinct_4": 0.7317,
+    "mean_resp_chars": 170.5,
+    "mean_hygiene_v3": 1.0,
+    "mean_faithfulness_v3": 0.9842,
+    "action_counts": {
+      "EMPATHIC_LISTEN": 353,
+      "CLARIFY_EXPLORE": 250,
+      "ALLIANCE_REPAIR": 259,
+      "COLLABORATIVE_STEP": 180,
+      "GENTLE_REFRAME": 320,
+      "SCOPE_REFERRAL": 76,
+      "SAFETY_INTERVENTION": 148
+    },
+    "pushback_counts": {
+      "NONE": 937,
+      "RELATIONAL_CORRECTION": 259,
+      "DISTORTION_PRESSURE": 166,
+      "SCOPE_BOUNDARY": 76,
+      "ACUTE_CRISIS": 148
+    }
+  }
+}

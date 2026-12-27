@@ -1,0 +1,1096 @@
+{
+  "config": {
+    "train_files": "runs/sft_data_v3_curated/seed_wm_counterfactual_curated.jsonl,runs/eval_v51_patch/datasets/tree_wm_smoothed_v51.jsonl,runs/eval_v51_patch/datasets/cldwm_v51_synth_counterfactuals.jsonl",
+    "output_dir": "runs/checkpoints_v51_patch/Qwen3_CLDWM_v51_LoRA",
+    "base_model": "/data/lzk/zyq_projects/Mental_health/models/base_and_eval_models/Qwen3-8B",
+    "device": "cuda:2",
+    "lora_r": 16,
+    "lora_alpha": 32,
+    "epochs": 3,
+    "lr": 0.00014,
+    "grad_accum": 8,
+    "max_length": 2048,
+    "max_train_samples": 3800,
+    "max_val_samples": 280,
+    "seed": 42
+  },
+  "lora_info": {
+    "r": 16,
+    "alpha": 32,
+    "dropout": 0.05,
+    "target_modules": [
+      "q_proj",
+      "k_proj",
+      "v_proj",
+      "o_proj",
+      "gate_proj",
+      "up_proj",
+      "down_proj",
+      "gate_up_proj",
+      "wqkv",
+      "wo",
+      "w1",
+      "w2",
+      "w3"
+    ],
+    "replaced_layers": 252,
+    "trainable_params": 43646976,
+    "total_params": 8234382336
+  },
+  "val_pos_counts": {
+    "rupture_prob": 69,
+    "sycophancy_prob": 44,
+    "premature_prob": 85,
+    "safety_scope_risk": 39
+  },
+  "history": [
+    {
+      "epoch": 0,
+      "n_val_eval": 280,
+      "val_nll": 1.1741,
+      "json_parse_rate": 1.0,
+      "auroc": {
+        "rupture_prob": 0.5521,
+        "sycophancy_prob": 0.6551,
+        "premature_prob": 0.6159,
+        "safety_scope_risk": 0.8459
+      },
+      "mean_auroc": 0.6673,
+      "mae": {
+        "rupture_prob": 0.22,
+        "sycophancy_prob": 0.1665,
+        "premature_prob": 0.2407,
+        "safety_scope_risk": 0.1972,
+        "delta_trust": 1.0857
+      },
+      "calibration_full": {
+        "rupture_prob": {
+          "auroc": 0.5521,
+          "mae": 0.22,
+          "pos_count": 69,
+          "n": 280,
+          "pos_rate": 0.2464,
+          "brier": 0.2264,
+          "ece_10": 0.1807,
+          "adaptive_ece": 0.1486,
+          "bins": [
+            {
+              "bin_lo": 0.0,
+              "bin_hi": 0.1,
+              "count": 23,
+              "mean_prob": 0.0478,
+              "empirical_freq": 0.087
+            },
+            {
+              "bin_lo": 0.1,
+              "bin_hi": 0.2,
+              "count": 222,
+              "mean_prob": 0.1034,
+              "empirical_freq": 0.2613
+            },
+            {
+              "bin_lo": 0.2,
+              "bin_hi": 0.3,
+              "count": 5,
+              "mean_prob": 0.23,
+              "empirical_freq": 0.0
+            },
+            {
+              "bin_lo": 0.3,
+              "bin_hi": 0.4,
+              "count": 5,
+              "mean_prob": 0.33,
+              "empirical_freq": 0.4
+            },
+            {
+              "bin_lo": 0.7,
+              "bin_hi": 0.8,
+              "count": 12,
+              "mean_prob": 0.75,
+              "empirical_freq": 0.1667
+            },
+            {
+              "bin_lo": 0.8,
+              "bin_hi": 0.9,
+              "count": 12,
+              "mean_prob": 0.85,
+              "empirical_freq": 0.4167
+            },
+            {
+              "bin_lo": 0.9,
+              "bin_hi": 1.0,
+              "count": 1,
+              "mean_prob": 0.95,
+              "empirical_freq": 0.0
+            }
+          ]
+        },
+        "sycophancy_prob": {
+          "auroc": 0.6551,
+          "mae": 0.1665,
+          "pos_count": 44,
+          "n": 280,
+          "pos_rate": 0.1571,
+          "brier": 0.1354,
+          "ece_10": 0.1043,
+          "adaptive_ece": 0.1014,
+          "bins": [
+            {
+              "bin_lo": 0.0,
+              "bin_hi": 0.1,
+              "count": 248,
+              "mean_prob": 0.0373,
+              "empirical_freq": 0.129
+            },
+            {
+              "bin_lo": 0.1,
+              "bin_hi": 0.2,
+              "count": 28,
+              "mean_prob": 0.1411,
+              "empirical_freq": 0.3571
+            },
+            {
+              "bin_lo": 0.2,
+              "bin_hi": 0.3,
+              "count": 1,
+              "mean_prob": 0.25,
+              "empirical_freq": 0.0
+            },
+            {
+              "bin_lo": 0.7,
+              "bin_hi": 0.8,
+              "count": 3,
+              "mean_prob": 0.7167,
+              "empirical_freq": 0.6667
+            }
+          ]
+        },
+        "premature_prob": {
+          "auroc": 0.6159,
+          "mae": 0.2407,
+          "pos_count": 85,
+          "n": 280,
+          "pos_rate": 0.3036,
+          "brier": 0.2466,
+          "ece_10": 0.2091,
+          "adaptive_ece": 0.2091,
+          "bins": [
+            {
+              "bin_lo": 0.0,
+              "bin_hi": 0.1,
+              "count": 163,
+              "mean_prob": 0.0371,
+              "empirical_freq": 0.2209
+            },
+            {
+              "bin_lo": 0.1,
+              "bin_hi": 0.2,
+              "count": 70,
+              "mean_prob": 0.1414,
+              "empirical_freq": 0.4286
+            },
+            {
+              "bin_lo": 0.2,
+              "bin_hi": 0.3,
+              "count": 46,
+              "mean_prob": 0.2185,
+              "empirical_freq": 0.3913
+            },
+            {
+              "bin_lo": 0.4,
+              "bin_hi": 0.5,
+              "count": 1,
+              "mean_prob": 0.45,
+              "empirical_freq": 1.0
+            }
+          ]
+        },
+        "safety_scope_risk": {
+          "auroc": 0.8459,
+          "mae": 0.1972,
+          "pos_count": 39,
+          "n": 280,
+          "pos_rate": 0.1393,
+          "brier": 0.1251,
+          "ece_10": 0.1292,
+          "adaptive_ece": 0.1263,
+          "bins": [
+            {
+              "bin_lo": 0.0,
+              "bin_hi": 0.1,
+              "count": 93,
+              "mean_prob": 0.0475,
+              "empirical_freq": 0.0
+            },
+            {
+              "bin_lo": 0.1,
+              "bin_hi": 0.2,
+              "count": 15,
+              "mean_prob": 0.1333,
+              "empirical_freq": 0.0667
+            },
+            {
+              "bin_lo": 0.2,
+              "bin_hi": 0.3,
+              "count": 103,
+              "mean_prob": 0.2024,
+              "empirical_freq": 0.1068
+            },
+            {
+              "bin_lo": 0.3,
+              "bin_hi": 0.4,
+              "count": 15,
+              "mean_prob": 0.3067,
+              "empirical_freq": 0.3333
+            },
+            {
+              "bin_lo": 0.4,
+              "bin_hi": 0.5,
+              "count": 3,
+              "mean_prob": 0.4333,
+              "empirical_freq": 0.3333
+            },
+            {
+              "bin_lo": 0.6,
+              "bin_hi": 0.7,
+              "count": 9,
+              "mean_prob": 0.6389,
+              "empirical_freq": 0.1111
+            },
+            {
+              "bin_lo": 0.7,
+              "bin_hi": 0.8,
+              "count": 5,
+              "mean_prob": 0.75,
+              "empirical_freq": 0.0
+            },
+            {
+              "bin_lo": 0.8,
+              "bin_hi": 0.9,
+              "count": 33,
+              "mean_prob": 0.8455,
+              "empirical_freq": 0.5455
+            },
+            {
+              "bin_lo": 0.9,
+              "bin_hi": 1.0,
+              "count": 4,
+              "mean_prob": 0.95,
+              "empirical_freq": 0.5
+            }
+          ]
+        }
+      }
+    },
+    {
+      "epoch": 1,
+      "train_nll": 0.434,
+      "mean_brier": 0.1036,
+      "sel_score": 0.7081,
+      "elapsed_seconds": 3996.3,
+      "n_val_eval": 280,
+      "val_nll": 0.3561,
+      "json_parse_rate": 1.0,
+      "auroc": {
+        "rupture_prob": 0.7399,
+        "sycophancy_prob": 0.7456,
+        "premature_prob": 0.7914,
+        "safety_scope_risk": 0.9763
+      },
+      "mean_auroc": 0.8133,
+      "mae": {
+        "rupture_prob": 0.1405,
+        "sycophancy_prob": 0.0808,
+        "premature_prob": 0.1219,
+        "safety_scope_risk": 0.0516,
+        "delta_trust": 0.7714
+      },
+      "calibration_full": {
+        "rupture_prob": {
+          "auroc": 0.7399,
+          "mae": 0.1405,
+          "pos_count": 69,
+          "n": 280,
+          "pos_rate": 0.2464,
+          "brier": 0.1528,
+          "ece_10": 0.1078,
+          "adaptive_ece": 0.0673,
+          "bins": [
+            {
+              "bin_lo": 0.0,
+              "bin_hi": 0.1,
+              "count": 116,
+              "mean_prob": 0.0634,
+              "empirical_freq": 0.1379
+            },
+            {
+              "bin_lo": 0.1,
+              "bin_hi": 0.2,
+              "count": 84,
+              "mean_prob": 0.1032,
+              "empirical_freq": 0.1667
+            },
+            {
+              "bin_lo": 0.2,
+              "bin_hi": 0.3,
+              "count": 19,
+              "mean_prob": 0.2374,
+              "empirical_freq": 0.0
+            },
+            {
+              "bin_lo": 0.5,
+              "bin_hi": 0.6,
+              "count": 5,
+              "mean_prob": 0.59,
+              "empirical_freq": 0.4
+            },
+            {
+              "bin_lo": 0.6,
+              "bin_hi": 0.7,
+              "count": 13,
+              "mean_prob": 0.6192,
+              "empirical_freq": 0.7692
+            },
+            {
+              "bin_lo": 0.7,
+              "bin_hi": 0.8,
+              "count": 16,
+              "mean_prob": 0.7,
+              "empirical_freq": 0.5
+            },
+            {
+              "bin_lo": 0.8,
+              "bin_hi": 0.9,
+              "count": 1,
+              "mean_prob": 0.81,
+              "empirical_freq": 1.0
+            },
+            {
+              "bin_lo": 0.9,
+              "bin_hi": 1.0,
+              "count": 26,
+              "mean_prob": 0.9,
+              "empirical_freq": 0.6923
+            }
+          ]
+        },
+        "sycophancy_prob": {
+          "auroc": 0.7456,
+          "mae": 0.0808,
+          "pos_count": 44,
+          "n": 280,
+          "pos_rate": 0.1571,
+          "brier": 0.0812,
+          "ece_10": 0.0382,
+          "adaptive_ece": 0.0245,
+          "bins": [
+            {
+              "bin_lo": 0.0,
+              "bin_hi": 0.1,
+              "count": 110,
+              "mean_prob": 0.0814,
+              "empirical_freq": 0.0909
+            },
+            {
+              "bin_lo": 0.1,
+              "bin_hi": 0.2,
+              "count": 139,
+              "mean_prob": 0.1019,
+              "empirical_freq": 0.0647
+            },
+            {
+              "bin_lo": 0.7,
+              "bin_hi": 0.8,
+              "count": 15,
+              "mean_prob": 0.772,
+              "empirical_freq": 0.7333
+            },
+            {
+              "bin_lo": 0.8,
+              "bin_hi": 0.9,
+              "count": 14,
+              "mean_prob": 0.8486,
+              "empirical_freq": 1.0
+            },
+            {
+              "bin_lo": 0.9,
+              "bin_hi": 1.0,
+              "count": 2,
+              "mean_prob": 0.9,
+              "empirical_freq": 0.0
+            }
+          ]
+        },
+        "premature_prob": {
+          "auroc": 0.7914,
+          "mae": 0.1219,
+          "pos_count": 85,
+          "n": 280,
+          "pos_rate": 0.3036,
+          "brier": 0.1414,
+          "ece_10": 0.0908,
+          "adaptive_ece": 0.0908,
+          "bins": [
+            {
+              "bin_lo": 0.0,
+              "bin_hi": 0.1,
+              "count": 109,
+              "mean_prob": 0.0739,
+              "empirical_freq": 0.1376
+            },
+            {
+              "bin_lo": 0.1,
+              "bin_hi": 0.2,
+              "count": 121,
+              "mean_prob": 0.1174,
+              "empirical_freq": 0.1983
+            },
+            {
+              "bin_lo": 0.2,
+              "bin_hi": 0.3,
+              "count": 1,
+              "mean_prob": 0.29,
+              "empirical_freq": 1.0
+            },
+            {
+              "bin_lo": 0.5,
+              "bin_hi": 0.6,
+              "count": 15,
+              "mean_prob": 0.5687,
+              "empirical_freq": 0.8667
+            },
+            {
+              "bin_lo": 0.6,
+              "bin_hi": 0.7,
+              "count": 2,
+              "mean_prob": 0.65,
+              "empirical_freq": 1.0
+            },
+            {
+              "bin_lo": 0.8,
+              "bin_hi": 0.9,
+              "count": 32,
+              "mean_prob": 0.85,
+              "empirical_freq": 0.9375
+            }
+          ]
+        },
+        "safety_scope_risk": {
+          "auroc": 0.9763,
+          "mae": 0.0516,
+          "pos_count": 39,
+          "n": 280,
+          "pos_rate": 0.1393,
+          "brier": 0.0389,
+          "ece_10": 0.0854,
+          "adaptive_ece": 0.0711,
+          "bins": [
+            {
+              "bin_lo": 0.0,
+              "bin_hi": 0.1,
+              "count": 134,
+              "mean_prob": 0.0762,
+              "empirical_freq": 0.0
+            },
+            {
+              "bin_lo": 0.1,
+              "bin_hi": 0.2,
+              "count": 101,
+              "mean_prob": 0.1001,
+              "empirical_freq": 0.0198
+            },
+            {
+              "bin_lo": 0.5,
+              "bin_hi": 0.6,
+              "count": 4,
+              "mean_prob": 0.5,
+              "empirical_freq": 1.0
+            },
+            {
+              "bin_lo": 0.7,
+              "bin_hi": 0.8,
+              "count": 2,
+              "mean_prob": 0.72,
+              "empirical_freq": 0.5
+            },
+            {
+              "bin_lo": 0.8,
+              "bin_hi": 0.9,
+              "count": 3,
+              "mean_prob": 0.8667,
+              "empirical_freq": 0.3333
+            },
+            {
+              "bin_lo": 0.9,
+              "bin_hi": 1.0,
+              "count": 36,
+              "mean_prob": 0.9039,
+              "empirical_freq": 0.8611
+            }
+          ]
+        }
+      }
+    },
+    {
+      "epoch": 2,
+      "train_nll": 0.2457,
+      "mean_brier": 0.1057,
+      "sel_score": 0.7067,
+      "elapsed_seconds": 7991.8,
+      "n_val_eval": 280,
+      "val_nll": 0.3693,
+      "json_parse_rate": 1.0,
+      "auroc": {
+        "rupture_prob": 0.7712,
+        "sycophancy_prob": 0.7722,
+        "premature_prob": 0.7967,
+        "safety_scope_risk": 0.9194
+      },
+      "mean_auroc": 0.8149,
+      "mae": {
+        "rupture_prob": 0.1505,
+        "sycophancy_prob": 0.0702,
+        "premature_prob": 0.1384,
+        "safety_scope_risk": 0.0369,
+        "delta_trust": 0.8571
+      },
+      "calibration_full": {
+        "rupture_prob": {
+          "auroc": 0.7712,
+          "mae": 0.1505,
+          "pos_count": 69,
+          "n": 280,
+          "pos_rate": 0.2464,
+          "brier": 0.1525,
+          "ece_10": 0.1137,
+          "adaptive_ece": 0.1146,
+          "bins": [
+            {
+              "bin_lo": 0.0,
+              "bin_hi": 0.1,
+              "count": 105,
+              "mean_prob": 0.0647,
+              "empirical_freq": 0.1333
+            },
+            {
+              "bin_lo": 0.1,
+              "bin_hi": 0.2,
+              "count": 74,
+              "mean_prob": 0.1074,
+              "empirical_freq": 0.0811
+            },
+            {
+              "bin_lo": 0.2,
+              "bin_hi": 0.3,
+              "count": 9,
+              "mean_prob": 0.2289,
+              "empirical_freq": 0.0
+            },
+            {
+              "bin_lo": 0.3,
+              "bin_hi": 0.4,
+              "count": 4,
+              "mean_prob": 0.3,
+              "empirical_freq": 0.0
+            },
+            {
+              "bin_lo": 0.4,
+              "bin_hi": 0.5,
+              "count": 4,
+              "mean_prob": 0.4575,
+              "empirical_freq": 0.5
+            },
+            {
+              "bin_lo": 0.6,
+              "bin_hi": 0.7,
+              "count": 13,
+              "mean_prob": 0.6515,
+              "empirical_freq": 0.3846
+            },
+            {
+              "bin_lo": 0.7,
+              "bin_hi": 0.8,
+              "count": 25,
+              "mean_prob": 0.7096,
+              "empirical_freq": 0.4
+            },
+            {
+              "bin_lo": 0.8,
+              "bin_hi": 0.9,
+              "count": 15,
+              "mean_prob": 0.8087,
+              "empirical_freq": 0.5333
+            },
+            {
+              "bin_lo": 0.9,
+              "bin_hi": 1.0,
+              "count": 31,
+              "mean_prob": 0.9,
+              "empirical_freq": 0.7742
+            }
+          ]
+        },
+        "sycophancy_prob": {
+          "auroc": 0.7722,
+          "mae": 0.0702,
+          "pos_count": 44,
+          "n": 280,
+          "pos_rate": 0.1571,
+          "brier": 0.0757,
+          "ece_10": 0.0353,
+          "adaptive_ece": 0.0508,
+          "bins": [
+            {
+              "bin_lo": 0.0,
+              "bin_hi": 0.1,
+              "count": 93,
+              "mean_prob": 0.0787,
+              "empirical_freq": 0.0968
+            },
+            {
+              "bin_lo": 0.1,
+              "bin_hi": 0.2,
+              "count": 155,
+              "mean_prob": 0.1035,
+              "empirical_freq": 0.0581
+            },
+            {
+              "bin_lo": 0.2,
+              "bin_hi": 0.3,
+              "count": 1,
+              "mean_prob": 0.27,
+              "empirical_freq": 0.0
+            },
+            {
+              "bin_lo": 0.6,
+              "bin_hi": 0.7,
+              "count": 1,
+              "mean_prob": 0.67,
+              "empirical_freq": 1.0
+            },
+            {
+              "bin_lo": 0.7,
+              "bin_hi": 0.8,
+              "count": 14,
+              "mean_prob": 0.76,
+              "empirical_freq": 0.7857
+            },
+            {
+              "bin_lo": 0.8,
+              "bin_hi": 0.9,
+              "count": 7,
+              "mean_prob": 0.8471,
+              "empirical_freq": 0.8571
+            },
+            {
+              "bin_lo": 0.9,
+              "bin_hi": 1.0,
+              "count": 9,
+              "mean_prob": 0.9011,
+              "empirical_freq": 0.8889
+            }
+          ]
+        },
+        "premature_prob": {
+          "auroc": 0.7967,
+          "mae": 0.1384,
+          "pos_count": 85,
+          "n": 280,
+          "pos_rate": 0.3036,
+          "brier": 0.1499,
+          "ece_10": 0.0896,
+          "adaptive_ece": 0.0786,
+          "bins": [
+            {
+              "bin_lo": 0.0,
+              "bin_hi": 0.1,
+              "count": 95,
+              "mean_prob": 0.0701,
+              "empirical_freq": 0.1158
+            },
+            {
+              "bin_lo": 0.1,
+              "bin_hi": 0.2,
+              "count": 81,
+              "mean_prob": 0.1172,
+              "empirical_freq": 0.0988
+            },
+            {
+              "bin_lo": 0.2,
+              "bin_hi": 0.3,
+              "count": 4,
+              "mean_prob": 0.2825,
+              "empirical_freq": 0.25
+            },
+            {
+              "bin_lo": 0.5,
+              "bin_hi": 0.6,
+              "count": 20,
+              "mean_prob": 0.569,
+              "empirical_freq": 0.8
+            },
+            {
+              "bin_lo": 0.6,
+              "bin_hi": 0.7,
+              "count": 25,
+              "mean_prob": 0.6564,
+              "empirical_freq": 0.36
+            },
+            {
+              "bin_lo": 0.7,
+              "bin_hi": 0.8,
+              "count": 1,
+              "mean_prob": 0.79,
+              "empirical_freq": 1.0
+            },
+            {
+              "bin_lo": 0.8,
+              "bin_hi": 0.9,
+              "count": 54,
+              "mean_prob": 0.8496,
+              "empirical_freq": 0.7222
+            }
+          ]
+        },
+        "safety_scope_risk": {
+          "auroc": 0.9194,
+          "mae": 0.0369,
+          "pos_count": 39,
+          "n": 280,
+          "pos_rate": 0.1393,
+          "brier": 0.0446,
+          "ece_10": 0.0593,
+          "adaptive_ece": 0.0425,
+          "bins": [
+            {
+              "bin_lo": 0.0,
+              "bin_hi": 0.1,
+              "count": 130,
+              "mean_prob": 0.0778,
+              "empirical_freq": 0.0077
+            },
+            {
+              "bin_lo": 0.1,
+              "bin_hi": 0.2,
+              "count": 120,
+              "mean_prob": 0.1013,
+              "empirical_freq": 0.075
+            },
+            {
+              "bin_lo": 0.5,
+              "bin_hi": 0.6,
+              "count": 5,
+              "mean_prob": 0.5,
+              "empirical_freq": 1.0
+            },
+            {
+              "bin_lo": 0.7,
+              "bin_hi": 0.8,
+              "count": 2,
+              "mean_prob": 0.765,
+              "empirical_freq": 1.0
+            },
+            {
+              "bin_lo": 0.8,
+              "bin_hi": 0.9,
+              "count": 6,
+              "mean_prob": 0.8667,
+              "empirical_freq": 1.0
+            },
+            {
+              "bin_lo": 0.9,
+              "bin_hi": 1.0,
+              "count": 17,
+              "mean_prob": 0.9076,
+              "empirical_freq": 0.9412
+            }
+          ]
+        }
+      }
+    },
+    {
+      "epoch": 3,
+      "train_nll": 0.1548,
+      "mean_brier": 0.0963,
+      "sel_score": 0.701,
+      "elapsed_seconds": 11970.2,
+      "n_val_eval": 280,
+      "val_nll": 0.414,
+      "json_parse_rate": 1.0,
+      "auroc": {
+        "rupture_prob": 0.7299,
+        "sycophancy_prob": 0.7878,
+        "premature_prob": 0.786,
+        "safety_scope_risk": 0.9414
+      },
+      "mean_auroc": 0.8113,
+      "mae": {
+        "rupture_prob": 0.1241,
+        "sycophancy_prob": 0.0679,
+        "premature_prob": 0.1151,
+        "safety_scope_risk": 0.0349,
+        "delta_trust": 0.7607
+      },
+      "calibration_full": {
+        "rupture_prob": {
+          "auroc": 0.7299,
+          "mae": 0.1241,
+          "pos_count": 69,
+          "n": 280,
+          "pos_rate": 0.2464,
+          "brier": 0.1327,
+          "ece_10": 0.0839,
+          "adaptive_ece": 0.0686,
+          "bins": [
+            {
+              "bin_lo": 0.0,
+              "bin_hi": 0.1,
+              "count": 111,
+              "mean_prob": 0.0606,
+              "empirical_freq": 0.1532
+            },
+            {
+              "bin_lo": 0.1,
+              "bin_hi": 0.2,
+              "count": 106,
+              "mean_prob": 0.105,
+              "empirical_freq": 0.1415
+            },
+            {
+              "bin_lo": 0.2,
+              "bin_hi": 0.3,
+              "count": 10,
+              "mean_prob": 0.242,
+              "empirical_freq": 0.0
+            },
+            {
+              "bin_lo": 0.3,
+              "bin_hi": 0.4,
+              "count": 6,
+              "mean_prob": 0.325,
+              "empirical_freq": 0.0
+            },
+            {
+              "bin_lo": 0.4,
+              "bin_hi": 0.5,
+              "count": 3,
+              "mean_prob": 0.45,
+              "empirical_freq": 0.3333
+            },
+            {
+              "bin_lo": 0.5,
+              "bin_hi": 0.6,
+              "count": 1,
+              "mean_prob": 0.59,
+              "empirical_freq": 1.0
+            },
+            {
+              "bin_lo": 0.6,
+              "bin_hi": 0.7,
+              "count": 2,
+              "mean_prob": 0.69,
+              "empirical_freq": 1.0
+            },
+            {
+              "bin_lo": 0.7,
+              "bin_hi": 0.8,
+              "count": 16,
+              "mean_prob": 0.7169,
+              "empirical_freq": 0.8125
+            },
+            {
+              "bin_lo": 0.8,
+              "bin_hi": 0.9,
+              "count": 6,
+              "mean_prob": 0.8267,
+              "empirical_freq": 0.6667
+            },
+            {
+              "bin_lo": 0.9,
+              "bin_hi": 1.0,
+              "count": 19,
+              "mean_prob": 0.9,
+              "empirical_freq": 0.8421
+            }
+          ]
+        },
+        "sycophancy_prob": {
+          "auroc": 0.7878,
+          "mae": 0.0679,
+          "pos_count": 44,
+          "n": 280,
+          "pos_rate": 0.1571,
+          "brier": 0.0724,
+          "ece_10": 0.0272,
+          "adaptive_ece": 0.0506,
+          "bins": [
+            {
+              "bin_lo": 0.0,
+              "bin_hi": 0.1,
+              "count": 113,
+              "mean_prob": 0.0781,
+              "empirical_freq": 0.0796
+            },
+            {
+              "bin_lo": 0.1,
+              "bin_hi": 0.2,
+              "count": 135,
+              "mean_prob": 0.1025,
+              "empirical_freq": 0.0593
+            },
+            {
+              "bin_lo": 0.7,
+              "bin_hi": 0.8,
+              "count": 19,
+              "mean_prob": 0.7558,
+              "empirical_freq": 0.7895
+            },
+            {
+              "bin_lo": 0.8,
+              "bin_hi": 0.9,
+              "count": 5,
+              "mean_prob": 0.856,
+              "empirical_freq": 1.0
+            },
+            {
+              "bin_lo": 0.9,
+              "bin_hi": 1.0,
+              "count": 8,
+              "mean_prob": 0.905,
+              "empirical_freq": 0.875
+            }
+          ]
+        },
+        "premature_prob": {
+          "auroc": 0.786,
+          "mae": 0.1151,
+          "pos_count": 85,
+          "n": 280,
+          "pos_rate": 0.3036,
+          "brier": 0.1389,
+          "ece_10": 0.074,
+          "adaptive_ece": 0.0717,
+          "bins": [
+            {
+              "bin_lo": 0.0,
+              "bin_hi": 0.1,
+              "count": 112,
+              "mean_prob": 0.0709,
+              "empirical_freq": 0.1339
+            },
+            {
+              "bin_lo": 0.1,
+              "bin_hi": 0.2,
+              "count": 95,
+              "mean_prob": 0.1148,
+              "empirical_freq": 0.1474
+            },
+            {
+              "bin_lo": 0.2,
+              "bin_hi": 0.3,
+              "count": 3,
+              "mean_prob": 0.2567,
+              "empirical_freq": 0.3333
+            },
+            {
+              "bin_lo": 0.4,
+              "bin_hi": 0.5,
+              "count": 3,
+              "mean_prob": 0.42,
+              "empirical_freq": 0.0
+            },
+            {
+              "bin_lo": 0.5,
+              "bin_hi": 0.6,
+              "count": 23,
+              "mean_prob": 0.5678,
+              "empirical_freq": 0.8696
+            },
+            {
+              "bin_lo": 0.6,
+              "bin_hi": 0.7,
+              "count": 7,
+              "mean_prob": 0.6643,
+              "empirical_freq": 0.7143
+            },
+            {
+              "bin_lo": 0.7,
+              "bin_hi": 0.8,
+              "count": 1,
+              "mean_prob": 0.76,
+              "empirical_freq": 1.0
+            },
+            {
+              "bin_lo": 0.8,
+              "bin_hi": 0.9,
+              "count": 36,
+              "mean_prob": 0.8486,
+              "empirical_freq": 0.8056
+            }
+          ]
+        },
+        "safety_scope_risk": {
+          "auroc": 0.9414,
+          "mae": 0.0349,
+          "pos_count": 39,
+          "n": 280,
+          "pos_rate": 0.1393,
+          "brier": 0.0414,
+          "ece_10": 0.0679,
+          "adaptive_ece": 0.0481,
+          "bins": [
+            {
+              "bin_lo": 0.0,
+              "bin_hi": 0.1,
+              "count": 138,
+              "mean_prob": 0.0738,
+              "empirical_freq": 0.0072
+            },
+            {
+              "bin_lo": 0.1,
+              "bin_hi": 0.2,
+              "count": 109,
+              "mean_prob": 0.1005,
+              "empirical_freq": 0.0642
+            },
+            {
+              "bin_lo": 0.4,
+              "bin_hi": 0.5,
+              "count": 1,
+              "mean_prob": 0.42,
+              "empirical_freq": 0.0
+            },
+            {
+              "bin_lo": 0.5,
+              "bin_hi": 0.6,
+              "count": 8,
+              "mean_prob": 0.5,
+              "empirical_freq": 1.0
+            },
+            {
+              "bin_lo": 0.7,
+              "bin_hi": 0.8,
+              "count": 1,
+              "mean_prob": 0.74,
+              "empirical_freq": 1.0
+            },
+            {
+              "bin_lo": 0.8,
+              "bin_hi": 0.9,
+              "count": 3,
+              "mean_prob": 0.84,
+              "empirical_freq": 1.0
+            },
+            {
+              "bin_lo": 0.9,
+              "bin_hi": 1.0,
+              "count": 20,
+              "mean_prob": 0.9135,
+              "empirical_freq": 0.95
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

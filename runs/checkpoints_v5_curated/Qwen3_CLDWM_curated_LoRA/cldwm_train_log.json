@@ -1,0 +1,150 @@
+{
+  "config": {
+    "train_files": "/data/lzk/zyq_projects/Mental_health/PsyMECoT/MECoT/reanalysis/runs/sft_data_v3_curated/seed_wm_counterfactual_curated.jsonl,/data/lzk/zyq_projects/Mental_health/PsyMECoT/MECoT/reanalysis/runs/checkpoints_v5_curated/P4_curated_seed42/tree_counterfactual_wm.jsonl,/data/lzk/zyq_projects/Mental_health/PsyMECoT/MECoT/reanalysis/runs/checkpoints_v5_curated/P4_curated_seed100/tree_counterfactual_wm.jsonl,/data/lzk/zyq_projects/Mental_health/PsyMECoT/MECoT/reanalysis/runs/checkpoints_v5_curated/P4_curated_seed2026/tree_counterfactual_wm.jsonl",
+    "output_dir": "/data/lzk/zyq_projects/Mental_health/PsyMECoT/MECoT/reanalysis/runs/checkpoints_v5_curated/Qwen3_CLDWM_curated_LoRA",
+    "base_model": "/data/lzk/zyq_projects/Mental_health/models/base_and_eval_models/Qwen3-8B",
+    "device": "cuda:0",
+    "lora_r": 16,
+    "lora_alpha": 32,
+    "epochs": 3,
+    "lr": 0.00015,
+    "grad_accum": 8,
+    "max_length": 2048,
+    "max_train_samples": 3600,
+    "seed": 42
+  },
+  "lora_info": {
+    "r": 16,
+    "alpha": 32,
+    "dropout": 0.05,
+    "target_modules": [
+      "q_proj",
+      "k_proj",
+      "v_proj",
+      "o_proj",
+      "gate_proj",
+      "up_proj",
+      "down_proj",
+      "gate_up_proj",
+      "wqkv",
+      "wo",
+      "w1",
+      "w2",
+      "w3"
+    ],
+    "replaced_layers": 252,
+    "trainable_params": 43646976,
+    "total_params": 8234382336
+  },
+  "history": [
+    {
+      "epoch": 0,
+      "n_val_eval": 160,
+      "val_nll": 1.2177,
+      "json_parse_rate": 1.0,
+      "auroc": {
+        "rupture_prob": 0.4942,
+        "sycophancy_prob": 0.5288,
+        "premature_prob": 0.5557,
+        "safety_scope_risk": 0.994
+      },
+      "mae": {
+        "rupture_prob": 0.3016,
+        "sycophancy_prob": 0.0739,
+        "premature_prob": 0.4001,
+        "safety_scope_risk": 0.1066,
+        "delta_trust": 1.1438
+      },
+      "ece": {
+        "rupture_prob": 0.2803,
+        "sycophancy_prob": 0.0236,
+        "premature_prob": 0.4031,
+        "safety_scope_risk": 0.1421
+      }
+    },
+    {
+      "epoch": 1,
+      "train_nll": 0.4271,
+      "mean_auroc": 0.6943,
+      "elapsed_seconds": 3532.8,
+      "n_val_eval": 160,
+      "val_nll": 0.367,
+      "json_parse_rate": 1.0,
+      "auroc": {
+        "rupture_prob": 0.5473,
+        "sycophancy_prob": 0.4968,
+        "premature_prob": 0.7461,
+        "safety_scope_risk": 0.987
+      },
+      "mae": {
+        "rupture_prob": 0.2756,
+        "sycophancy_prob": 0.025,
+        "premature_prob": 0.1913,
+        "safety_scope_risk": 0.015,
+        "delta_trust": 0.95
+      },
+      "ece": {
+        "rupture_prob": 0.2488,
+        "sycophancy_prob": 0.08,
+        "premature_prob": 0.142,
+        "safety_scope_risk": 0.1125
+      }
+    },
+    {
+      "epoch": 2,
+      "train_nll": 0.2444,
+      "mean_auroc": 0.7569,
+      "elapsed_seconds": 7113.5,
+      "n_val_eval": 160,
+      "val_nll": 0.3665,
+      "json_parse_rate": 1.0,
+      "auroc": {
+        "rupture_prob": 0.7329,
+        "sycophancy_prob": 0.6122,
+        "premature_prob": 0.7756,
+        "safety_scope_risk": 0.9069
+      },
+      "mae": {
+        "rupture_prob": 0.1975,
+        "sycophancy_prob": 0.035,
+        "premature_prob": 0.1609,
+        "safety_scope_risk": 0.025,
+        "delta_trust": 0.9062
+      },
+      "ece": {
+        "rupture_prob": 0.1288,
+        "sycophancy_prob": 0.1,
+        "premature_prob": 0.1036,
+        "safety_scope_risk": 0.1025
+      }
+    },
+    {
+      "epoch": 3,
+      "train_nll": 0.149,
+      "mean_auroc": 0.8003,
+      "elapsed_seconds": 10651.3,
+      "n_val_eval": 160,
+      "val_nll": 0.4131,
+      "json_parse_rate": 1.0,
+      "auroc": {
+        "rupture_prob": 0.7772,
+        "sycophancy_prob": 0.6122,
+        "premature_prob": 0.8166,
+        "safety_scope_risk": 0.9951
+      },
+      "mae": {
+        "rupture_prob": 0.1688,
+        "sycophancy_prob": 0.035,
+        "premature_prob": 0.141,
+        "safety_scope_risk": 0.0075,
+        "delta_trust": 0.75
+      },
+      "ece": {
+        "rupture_prob": 0.1012,
+        "sycophancy_prob": 0.1,
+        "premature_prob": 0.0707,
+        "safety_scope_risk": 0.1087
+      }
+    }
+  ]
+}

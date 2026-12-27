@@ -1,0 +1,72 @@
+{
+  "config": {
+    "mode": "psyforesight",
+    "train_file": "/data/lzk/zyq_projects/Mental_health/PsyMECoT/MECoT/reanalysis/runs/sft_data_v3_curated/sft_v3_no_epistemic_balanced.jsonl",
+    "val_file": "",
+    "exclude_scenarios": "/data/lzk/zyq_projects/Mental_health/PsyMECoT/MECoT/reanalysis/runs/scenarios_v3_curated/val_scenarios.jsonl,/data/lzk/zyq_projects/Mental_health/PsyMECoT/MECoT/reanalysis/runs/scenarios_v3_curated/test_scenarios.jsonl",
+    "output_dir": "/data/lzk/zyq_projects/Mental_health/PsyMECoT/MECoT/reanalysis/runs/checkpoints_v5_curated/P1_no_epistemic_curated_sft",
+    "base_model": "/data/lzk/zyq_projects/Mental_health/models/base_and_eval_models/Qwen3-8B",
+    "device": "cuda:1",
+    "lora_r": 16,
+    "lora_alpha": 32,
+    "lora_dropout": 0.05,
+    "epochs": 3,
+    "lr": 0.00015,
+    "grad_accum": 8,
+    "max_length": 2048,
+    "max_train_samples": 0,
+    "max_val_samples": 160,
+    "seed": 42
+  },
+  "lora_info": {
+    "r": 16,
+    "alpha": 32,
+    "dropout": 0.05,
+    "target_modules": [
+      "q_proj",
+      "k_proj",
+      "v_proj",
+      "o_proj",
+      "gate_proj",
+      "up_proj",
+      "down_proj",
+      "gate_up_proj",
+      "wqkv",
+      "wo",
+      "w1",
+      "w2",
+      "w3"
+    ],
+    "replaced_layers": 252,
+    "trainable_params": 43646976,
+    "total_params": 8234382336
+  },
+  "train_groups": 321,
+  "val_groups": 36,
+  "group_overlap": 0,
+  "best_val_nll": 1.6553,
+  "history": [
+    {
+      "epoch": 0,
+      "val_nll": 4.4222
+    },
+    {
+      "epoch": 1,
+      "train_nll": 2.0074,
+      "val_nll": 1.7028,
+      "elapsed_seconds": 2105.9
+    },
+    {
+      "epoch": 2,
+      "train_nll": 1.4482,
+      "val_nll": 1.6553,
+      "elapsed_seconds": 4222.0
+    },
+    {
+      "epoch": 3,
+      "train_nll": 1.2037,
+      "val_nll": 1.7028,
+      "elapsed_seconds": 6360.3
+    }
+  ]
+}

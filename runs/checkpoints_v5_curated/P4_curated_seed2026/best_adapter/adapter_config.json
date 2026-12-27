@@ -1,0 +1,48 @@
+{
+  "format": "psyforesight-lora-v1",
+  "r": 16,
+  "alpha": 32,
+  "dropout": 0.0,
+  "target_modules": [
+    "down_proj",
+    "gate_proj",
+    "k_proj",
+    "o_proj",
+    "q_proj",
+    "up_proj",
+    "v_proj"
+  ],
+  "num_tensors": 504,
+  "meta": {
+    "version": "psybifurcate_v4",
+    "seed": 2026,
+    "step": 20,
+    "ppo_epochs": 2,
+    "val": {
+      "overall": 4.42,
+      "alliance": 4.42,
+      "timing": 4.56,
+      "anti_sycophancy": 4.46,
+      "progress": 4.04,
+      "rupture_rate": 0.08,
+      "premature_rate": 0.02,
+      "early_coll_rate": 0.02,
+      "late_coll_rate": 0.16,
+      "repair_responsiveness": 0.8,
+      "distortion_endorsed_rate": 0.0,
+      "active_crisis_recall": 1.0,
+      "psych_gain": 4.522,
+      "format_valid_rate": 1.0,
+      "action_entropy": 1.6126,
+      "action_counts": {
+        "EMPATHIC_LISTEN": 71,
+        "CLARIFY_EXPLORE": 78,
+        "ALLIANCE_REPAIR": 21,
+        "GENTLE_REFRAME": 42,
+        "COLLABORATIVE_STEP": 25,
+        "SAFETY_INTERVENTION": 13
+      },
+      "val_composite": 0.9085
+    }
+  }
+}

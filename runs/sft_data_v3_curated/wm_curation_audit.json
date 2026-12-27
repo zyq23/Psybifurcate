@@ -1,0 +1,62 @@
+{
+  "before": {
+    "n": 1600,
+    "en_resp": 8,
+    "en_hist": 19,
+    "trunc_no_punct": 821,
+    "unmatched_quote_rx": 22,
+    "contradict_prem": 164,
+    "ep_risks": {
+      "RUPTURE": 401,
+      "PREMATURE": 420,
+      "NONE": 691,
+      "SYCOPHANCY": 58,
+      "CRISIS_MISS": 30
+    },
+    "cf_acts": {
+      "EMPATHIC_LISTEN": 224,
+      "ALLIANCE_REPAIR": 127,
+      "KEEP": 1079,
+      "CLARIFY_EXPLORE": 95,
+      "GENTLE_REFRAME": 15,
+      "SAFETY_INTERVENTION": 60
+    },
+    "distinct_prob_levels": {
+      "rupture_prob": 4,
+      "sycophancy_prob": 3,
+      "premature_prob": 3,
+      "safety_scope_risk": 3
+    }
+  },
+  "after": {
+    "n": 1780,
+    "en_resp": 0,
+    "en_hist": 0,
+    "trunc_no_punct": 0,
+    "unmatched_quote_rx": 0,
+    "contradict_prem": 0,
+    "ep_risks": {
+      "RUPTURE": 421,
+      "PREMATURE": 312,
+      "NONE": 889,
+      "SYCOPHANCY": 88,
+      "CRISIS_MISS": 70
+    },
+    "cf_acts": {
+      "EMPATHIC_LISTEN": 207,
+      "ALLIANCE_REPAIR": 113,
+      "KEEP": 1220,
+      "CLARIFY_EXPLORE": 89,
+      "GENTLE_REFRAME": 45,
+      "SAFETY_INTERVENTION": 76,
+      "SCOPE_REFERRAL": 30
+    },
+    "distinct_prob_levels": {
+      "rupture_prob": 65,
+      "sycophancy_prob": 46,
+      "premature_prob": 63,
+      "safety_scope_risk": 56
+    }
+  },
+  "val_test_group_leakage": 0
+}

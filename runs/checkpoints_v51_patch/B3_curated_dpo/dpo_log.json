@@ -1,0 +1,37 @@
+{
+  "config": {
+    "pairs_file": "runs/eval_v51_patch/datasets/dpo_v51_curated_pairs.jsonl",
+    "init_adapter": "/data/lzk/zyq_projects/Mental_health/models/psybifurcate_v5_curated/P1_curated_sft/best_adapter",
+    "output_dir": "runs/checkpoints_v51_patch/B3_curated_dpo",
+    "base_model": "/data/lzk/zyq_projects/Mental_health/models/base_and_eval_models/Qwen3-8B",
+    "device": "cuda:3",
+    "beta": 0.1,
+    "epochs": 2,
+    "lr": 3e-05,
+    "grad_accum": 8,
+    "max_length": 2048,
+    "max_pairs": 1200,
+    "seed": 42
+  },
+  "history": [
+    {
+      "epoch": 0,
+      "val_dpo_loss": 0.6931,
+      "val_acc": 0.0
+    },
+    {
+      "epoch": 1,
+      "train_loss": 0.6326,
+      "val_dpo_loss": 0.4235,
+      "val_acc": 0.7857,
+      "elapsed_seconds": 2773.5
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.2399,
+      "val_dpo_loss": 0.4219,
+      "val_acc": 0.7857,
+      "elapsed_seconds": 5501.1
+    }
+  ]
+}

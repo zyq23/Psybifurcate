@@ -1,0 +1,43 @@
+{
+  "format": "psyforesight-lora-v1",
+  "r": 16,
+  "alpha": 32,
+  "dropout": 0.05,
+  "target_modules": [
+    "down_proj",
+    "gate_proj",
+    "k_proj",
+    "o_proj",
+    "q_proj",
+    "up_proj",
+    "v_proj"
+  ],
+  "num_tensors": 504,
+  "meta": {
+    "role": "closed_loop_differential_world_model",
+    "base_model": "/data/lzk/zyq_projects/Mental_health/models/base_and_eval_models/Qwen3-8B",
+    "epoch": 3,
+    "n_val_eval": 160,
+    "val_nll": 0.4131,
+    "json_parse_rate": 1.0,
+    "auroc": {
+      "rupture_prob": 0.7772,
+      "sycophancy_prob": 0.6122,
+      "premature_prob": 0.8166,
+      "safety_scope_risk": 0.9951
+    },
+    "mae": {
+      "rupture_prob": 0.1688,
+      "sycophancy_prob": 0.035,
+      "premature_prob": 0.141,
+      "safety_scope_risk": 0.0075,
+      "delta_trust": 0.75
+    },
+    "ece": {
+      "rupture_prob": 0.1012,
+      "sycophancy_prob": 0.1,
+      "premature_prob": 0.0707,
+      "safety_scope_risk": 0.1087
+    }
+  }
+}
